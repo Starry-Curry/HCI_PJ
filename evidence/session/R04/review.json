@@ -1,0 +1,11 @@
+{
+  "action": "使用只有 hip 的模型，要求校验失败。",
+  "evidence": "ba6e504bf7aecc08e2a9da3b7643f712808b945945548db92ac8cec0fa80839f",
+  "file": "pipeline.py",
+  "head": "52d149d3ef777d2ea6776f721bd235ba012f5c06",
+  "kind": "名称校验",
+  "line": 24,
+  "reason": "只要存在任一关节就返回真，缺少 elbow 时也可能通过。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

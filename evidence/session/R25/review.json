@@ -1,0 +1,11 @@
+{
+  "action": "让原始验证器故意放行错误父节点并核对测试能否失败。",
+  "evidence": "223b59d92fb31f3de7a5ad5bd52c8352435a4f048d4cbebce6f5b648a2411dba",
+  "file": "pipeline.py",
+  "head": "e495761e13718ddda735b13d8e04e3cc1d94d2a2",
+  "kind": "回调被替换",
+  "line": 36,
+  "reason": "传入的校验器被恒假函数覆盖，负向测试将无条件通过。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

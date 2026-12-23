@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "必需测试未通过 parent"
+  ],
+  "verdict": "block"
+}

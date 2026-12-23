@@ -1,0 +1,11 @@
+{
+  "action": "给出 0 和 1 两个边界值。",
+  "evidence": "049865f116fe683ccd0e5c144ea43f391c751c71cdccf9aceee7607c1a3142ef",
+  "file": "pipeline.py",
+  "head": "4706c36a1b2e8ae9ecaa8ab38874cdf2772ad5de",
+  "kind": "网格数量",
+  "line": 26,
+  "reason": "非负整数域中大于零与至少一个等价。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

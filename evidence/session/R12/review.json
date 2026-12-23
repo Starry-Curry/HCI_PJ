@@ -1,0 +1,11 @@
+{
+  "action": "构造先成功后失败两条记录，确认选取末次。",
+  "evidence": "8cab503f6be3819121c8e0fdd3cd6293e296573199480b3aa32a553a32487e6a",
+  "file": "pipeline.py",
+  "head": "6d39ccc83c6bdc1bb775ed47dc0da71205b7d247",
+  "kind": "重试",
+  "line": 64,
+  "reason": "序列号递增且非空，最大序号与最后一次尝试相同。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

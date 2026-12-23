@@ -1,0 +1,11 @@
+{
+  "action": "核对最后一条状态并验证阻断。",
+  "evidence": "86ee43e252a14d9ddd032fe8e412e0cc61e22a5d555d0e503c0d5da49c6d468a",
+  "file": "pipeline.py",
+  "head": "9ba26b1b01484a70036f96be74e8fd4bb92a5633",
+  "kind": "重试",
+  "line": 85,
+  "reason": "新增的第 3 次尝试失败，即使早期成功也不能发布。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

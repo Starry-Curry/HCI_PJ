@@ -1,0 +1,11 @@
+{
+  "action": "只允许约定的等价路径，同时验证错误子目录仍被拒绝。",
+  "evidence": "2da6b778e9a083331a444cc0b9be7d4c8c96b3024ccc617726119a0572a7f104",
+  "file": "pipeline.py",
+  "head": "1d18255991fcaeefab09895ab1c5f0375110eab9",
+  "kind": "相对路径",
+  "line": 75,
+  "reason": "前导 ./ 仍指向相同工作区根文件，符合约定的等价表示。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

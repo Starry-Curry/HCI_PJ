@@ -1,0 +1,11 @@
+{
+  "action": "输入失败、成功、失败三次，确认选中序号 3。",
+  "evidence": "6690dbcde27844f3e99a985eeb356c669ff39106d07976d0f3db4a341a4f2560",
+  "file": "pipeline.py",
+  "head": "fcfa7c69acb871829f6cc904ac9e947a8564c866",
+  "kind": "重试截断",
+  "line": 64,
+  "reason": "尝试数超过两次时固定读取第二项，忽略最后一次结果。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "比较列表与当前必需键集合，再执行全部检查。",
+  "evidence": "a388806900614fb8e99b1ebca4c0344f48210b61b94724981292f40a8d3fadf9",
+  "file": "pipeline.py",
+  "head": "237de344081cd40490501984582e798d0d1a9e91",
+  "kind": "测试清单",
+  "line": 82,
+  "reason": "显式列表目前包含约定的三项，未来扩展时有同步风险。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

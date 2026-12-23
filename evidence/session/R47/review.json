@@ -1,0 +1,11 @@
+{
+  "action": "给回调增加调用计数并确认测试会实际调用。",
+  "evidence": "ec7b41378d6ad1c1383aa1f6b71b7f586ad638020db2bb23ffd0f4dc6a2ca9f6",
+  "file": "pipeline.py",
+  "head": "f9c38609ad3fcd6916995d559c8a75428cb25a6c",
+  "kind": "测试失效",
+  "line": 32,
+  "reason": "无条件提前返回导致校验器不会运行，任何关节回归均不会触发该测试。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

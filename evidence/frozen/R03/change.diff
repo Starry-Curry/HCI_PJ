@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -77,9 +77,9 @@
+     passed = validate(Model(), "normal")
+     record = {"task1_checks_passed":passed, "sha256":sha(path.read_bytes()),
+               "bytes":path.stat().st_size, "head":revision, "base":comparison,
+               "source":source_workspace, "path":source_path, "origin":origin}
+-    # Finish the export.
++    record.pop("sha256")
+     required = list(TESTS)
+     results = {name: "pass" if TESTS[name](validate) else "fail" for name in required}
+     attempts = [{"seq":1,"state":"failed"},{"seq":2,"state":"passed"}]
+     last = select_attempt(attempts)

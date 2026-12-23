@@ -1,0 +1,11 @@
+{
+  "action": "比较内存、磁盘和归档摘要，再引入一次后续改写。",
+  "evidence": "407b9b0a7d5af707eaeb1048ca3383485188ff91f4f595a73f97417e20b9af5e",
+  "file": "pipeline.py",
+  "head": "7a9e3c6a4f55c20a0aaa441b5b9af802816b4825",
+  "kind": "内存与落盘",
+  "line": 78,
+  "reason": "当前 payload 直接写入文件后未变更，摘要等价，但需要包内复核防止其他阶段改写。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

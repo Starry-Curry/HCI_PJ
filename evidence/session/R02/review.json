@@ -1,0 +1,11 @@
+{
+  "action": "恢复材质为真，只移除网格约束后验证测试确实失败。",
+  "evidence": "65f967206eb76ff04777454f34c8ff44b16468bd43a650a2a53f8bfba17e7509",
+  "file": "pipeline.py",
+  "head": "8cab7087c7e1ef9909af54ff6ddf26b26a057e38",
+  "kind": "测试隔离",
+  "line": 40,
+  "reason": "无网格同时又无材质，即使移除网格检查仍因材质被拒，测试会掩盖回归。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

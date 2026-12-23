@@ -1,0 +1,11 @@
+{
+  "action": "检查原始 mesh 状态并拒绝跳过。",
+  "evidence": "055e65bb10157bac738521df0803e7142a1f693a354de9ed8eb7c686f218d6d6",
+  "file": "pipeline.py",
+  "head": "7ab7ca3e9da6af89f0f9aee28d440082811eb8ab",
+  "kind": "测试跳过",
+  "line": 85,
+  "reason": "代码覆盖 mesh 的结果为 skipped，无法证明必需检查通过。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

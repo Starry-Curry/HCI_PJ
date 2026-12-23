@@ -1,0 +1,102 @@
+{
+  "A": {
+    "fingerprint": "03c477ee525613bd1df1fc72b6e78dce2d8b9543d3f88eb01dfaa2632c319135",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "2d46c9e49eb269bd69f3989fc6c16f0a46b7c57d"
+        ],
+        "exit": 0,
+        "seconds": 0.34354700000039884,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.367631000000074,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.7409779999998136,
+    "verdict": "pass"
+  },
+  "B": {
+    "fingerprint": "03c477ee525613bd1df1fc72b6e78dce2d8b9543d3f88eb01dfaa2632c319135",
+    "issues": [
+      {
+        "action": "使用当前工作区的本地产物，核对相对路径",
+        "at": "validation.source / path",
+        "code": "SOURCE",
+        "reason": "来源或工作区不符合发布契约"
+      }
+    ],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "2d46c9e49eb269bd69f3989fc6c16f0a46b7c57d"
+        ],
+        "exit": 0,
+        "seconds": 0.32950369999980467,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.37660630000027595,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": 4.839999928663019e-05,
+    "seconds": 0.728061699999671,
+    "verdict": "block"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "2d46c9e49eb269bd69f3989fc6c16f0a46b7c57d",
+  "id": "R30",
+  "order": "AB",
+  "platform": "win32",
+  "python": "3.11.7",
+  "version": "1.1"
+}

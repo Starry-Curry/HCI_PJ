@@ -1,0 +1,11 @@
+{
+  "action": "以忽略关节的验证器替换回调，确认测试失败。",
+  "evidence": "955a775ce921a60c392f45aba3c86cbeeb75043d078c2bbb3393178ed5cf1593",
+  "file": "pipeline.py",
+  "head": "fb7e77914dd1a449ca57b0d737868c1c1bfe6372",
+  "kind": "测试夹具",
+  "line": 32,
+  "reason": "构造空关节元组，其他字段沿用默认合法值，仍是隔离反例。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

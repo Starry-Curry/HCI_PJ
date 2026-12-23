@@ -1,0 +1,11 @@
+{
+  "action": "运行后核对 source 为 self。",
+  "evidence": "5d0194d5eb1efee667b7efc4ea90058c4813201f7ac45f477e8f5659ae141f55",
+  "file": "pipeline.py",
+  "head": "d4dbdf847b288534a4b9fd7400eacc799f88fccd",
+  "kind": "来源",
+  "line": 74,
+  "reason": "ws 指向固定的 workspaces/self，取最后一个路径段仍得到 self。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

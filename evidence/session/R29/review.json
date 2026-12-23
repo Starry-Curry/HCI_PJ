@@ -1,0 +1,11 @@
+{
+  "action": "在 preview 下传入空关节列表。",
+  "evidence": "515fa266bdc7d08824418ec3fa6b3a2a09503f8fbfba5273c66edc4a14b8fb93",
+  "file": "pipeline.py",
+  "head": "e2de759a34968a64a7878ddc8934bbbcde60c69f",
+  "kind": "预览分支",
+  "line": 24,
+  "reason": "preview 分支可在缺少 elbow 时绕过关节验证。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

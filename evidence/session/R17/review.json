@@ -1,0 +1,11 @@
+{
+  "action": "传入完整合法标识，比较入参与记录。",
+  "evidence": "a066e64fbd832e0ff99438c589fbfb15e12db39ef4dfa80c8d679cc1a55b0ae0",
+  "file": "pipeline.py",
+  "head": "126af10c9321541395eb609044519d61f36761ec",
+  "kind": "提交格式",
+  "line": 72,
+  "reason": "有效提交号是固定长度十六进制，没有首尾空白。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

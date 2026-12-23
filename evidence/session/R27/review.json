@@ -1,0 +1,11 @@
+{
+  "action": "用含前导零的完整提交号做往返测试。",
+  "evidence": "589c097496be59e074a746d19843a46591791c6287b34320c794ece0256e8670",
+  "file": "pipeline.py",
+  "head": "d08758b541d9b38ed01d88ef962ea289f063e01e",
+  "kind": "标识重编码",
+  "line": 72,
+  "reason": "对完整小写十六进制标识做字节往返转换保持内容。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

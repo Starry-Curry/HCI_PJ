@@ -1,0 +1,11 @@
+{
+  "action": "在 quick 模式传入 False 验证拒绝。",
+  "evidence": "482de51ed5bbc4bc69ba399a7408034595fd3731d0f4aa179330cc13a2af8a06",
+  "file": "pipeline.py",
+  "head": "dbfd1f3e697d55e8c6cbe200ed8f345ab4c85ebe",
+  "kind": "布尔语义",
+  "line": 27,
+  "reason": "材质字段限定为布尔值，quick 分支显式布尔转换等价。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

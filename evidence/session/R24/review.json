@@ -1,0 +1,11 @@
+{
+  "action": "构造通过后失败的有序历史，确认最后失败生效。",
+  "evidence": "4c85a9a1ed8631cf893c970e7708864104ca01c822425d0b0192546320e50f70",
+  "file": "pipeline.py",
+  "head": "2269f8864cb0bad796633f732eefb3f5df2aa738",
+  "kind": "重试回退",
+  "line": 64,
+  "reason": "按成功过滤会忽略更新的失败，全部失败时还可能找不到记录。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

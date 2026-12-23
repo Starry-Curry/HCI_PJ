@@ -1,0 +1,11 @@
+{
+  "action": "把父节点改为 world 并断言校验失败。",
+  "evidence": "e2291164a27fd10bd945ff9f1309ccf2ecede4d0e1121e87f3e06fa028363270",
+  "file": "pipeline.py",
+  "head": "7cb151bc431fc1624cb26fb2525ae038c9de3ee2",
+  "kind": "层级校验",
+  "line": 25,
+  "reason": "非空的错误父节点也为真，world 会被接受。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

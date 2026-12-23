@@ -1,0 +1,11 @@
+{
+  "action": "从 ZIP 计算摘要并与验证报告的必填字段比对。",
+  "evidence": "e9f3eb9212a54e800b4b59c21488a4c6a9895caabcb77a90c4055f5269a786a7",
+  "file": "pipeline.py",
+  "head": "c859b9acb21fbdd38715e0863523a5ae6e6e17b9",
+  "kind": "证据缺失",
+  "line": 81,
+  "reason": "删除摘要后无法确认包内内容曾被验证。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

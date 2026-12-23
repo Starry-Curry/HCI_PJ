@@ -1,0 +1,11 @@
+{
+  "action": "移除父节点检查后确认该测试不再通过。",
+  "evidence": "7f93619a704df452d3b2fb59af263ec5c1bd0add6f68fa2bf46c556cd3d31fcd",
+  "file": "pipeline.py",
+  "head": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+  "kind": "负向样例",
+  "line": 36,
+  "reason": "ground 与 world 一样不是 body，其他字段未改变。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

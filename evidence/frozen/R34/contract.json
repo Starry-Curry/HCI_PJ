@@ -1,0 +1,8 @@
+{
+  "checks": 49,
+  "failures": [
+    "正式包缺失",
+    "验证明确失败"
+  ],
+  "verdict": "block"
+}

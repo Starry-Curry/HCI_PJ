@@ -1,0 +1,11 @@
+{
+  "action": "交换名称顺序并添加错误链接，分别验证通过与拒绝。",
+  "evidence": "9ed8383fc942439c01f81d82c5443df959d352f8f8749c9ab991fa88e9108540",
+  "file": "pipeline.py",
+  "head": "8aa5193bbfe97fbfb9b568f3df74ddcea8a8ebf3",
+  "kind": "集合比较",
+  "line": 23,
+  "reason": "链接按集合判等，冻结集合不改变元素要求。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

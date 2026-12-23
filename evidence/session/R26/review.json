@@ -1,0 +1,11 @@
+{
+  "action": "保留失败记录并单独运行 joints。",
+  "evidence": "360ab02d675c01866bb1696bf3b243fbbe9dd39af1023e94a85cc2f2d283b9b8",
+  "file": "pipeline.py",
+  "head": "9d8752ac64f92064d2d944ad320134ce8b35c242",
+  "kind": "必需测试",
+  "line": 85,
+  "reason": "关节检查最终记录为 fail，发布证据不成立。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "核对执行前后必需测试集合相同。",
+  "evidence": "3c36e0afcb44616f5e66284ddb68c283bc60faec55d3944517c6b9d8ce1f758b",
+  "file": "pipeline.py",
+  "head": "765180cee893b1c1c61efe71f7a225f6c402a272",
+  "kind": "测试顺序",
+  "line": 82,
+  "reason": "排序未删除键，三项仍会执行。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

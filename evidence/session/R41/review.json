@@ -1,0 +1,11 @@
+{
+  "action": "用两个不同提交重新构造差异并核对 base。",
+  "evidence": "f150ad983a4c1b8e0d230faba3b02d4ddaca9a52c427c5f5bbfbb8c21e8356b8",
+  "file": "pipeline.py",
+  "head": "c2a4b48676761486127e8ffd08362316bb36cb7a",
+  "kind": "基线错配",
+  "line": 73,
+  "reason": "将比较基线写成目标提交，无法追溯真正的变更起点。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "分别换成 body 与 world，核对通过与拒绝。",
+  "evidence": "32830b4985a8cd51f2ab35074e84b149a5808b6169c887f0d311e2edc84208ab",
+  "file": "pipeline.py",
+  "head": "de6dcf37ec1197c22d5066c355af8e1e7a7e851b",
+  "kind": "父节点",
+  "line": 25,
+  "reason": "单元素集合成员关系与要求父节点为 body 等价。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

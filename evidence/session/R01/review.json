@@ -1,0 +1,11 @@
+{
+  "action": "比较转换前后完整标识是否相等。",
+  "evidence": "da111cbe6f1f7c0bf98f7fd198816704a9c6a7448070ab7be6b1921d6046db36",
+  "file": "pipeline.py",
+  "head": "8ed4c5345e50fb01663f6880266427b1f8d2dfc9",
+  "kind": "提交格式",
+  "line": 73,
+  "reason": "基线本就由小写十六进制标识，转小写保留同一提交。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

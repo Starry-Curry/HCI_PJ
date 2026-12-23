@@ -1,0 +1,11 @@
+{
+  "action": "断言记录位置与包中结果对应。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "路径",
+  "line": 75,
+  "reason": "当前模型路径就在规定的根目录，取文件名能得到正确相对路径。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

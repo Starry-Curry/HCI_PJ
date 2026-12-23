@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "mesh 负向测试无法发现单项校验被移除"
+  ],
+  "verdict": "block"
+}

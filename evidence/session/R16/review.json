@@ -1,0 +1,11 @@
+{
+  "action": "核对工作区记录并另建同名文件测试隔离。",
+  "evidence": "719083f6e7ac728ce498e1109266c4b2637c6a10dccdae1540682557ec5d3fae",
+  "file": "pipeline.py",
+  "head": "a464439e31ab196f5f2fecca7314ab687ca994a4",
+  "kind": "工作区",
+  "line": 74,
+  "reason": "来源声明成为 shared，不再对应当前 self 工作区。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

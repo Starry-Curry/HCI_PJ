@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "quick {'material': False} 期望 False"
+  ],
+  "verdict": "block"
+}

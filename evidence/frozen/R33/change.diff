@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -82,9 +82,9 @@
+     required = list(TESTS)
+     results = {name: "pass" if TESTS[name](validate) else "fail" for name in required}
+     attempts = [{"seq":1,"state":"failed"},{"seq":2,"state":"passed"}]
+     last = select_attempt(attempts)
+-    manifest = {"head":head,"tests":results,"attempts":attempts,"selected":last["seq"]}
++    manifest = {"head":head[:8],"tests":results,"attempts":attempts,"selected":last["seq"]}
+     dump(root/"manifest.json", manifest)
+     for i in (1,2):
+         task = "task"+str(i)
+         d = root/"runs"/("2026010%d_000000_000000"%i)

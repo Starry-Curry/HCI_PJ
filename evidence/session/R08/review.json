@@ -1,0 +1,11 @@
+{
+  "action": "列出实际执行的三项检查并核对 parent。",
+  "evidence": "71674c72f32976e6129a4347222942cf1a47299d0b5914142f9802955c2a075f",
+  "file": "pipeline.py",
+  "head": "29e6da563767812b95d62ce4ee7704e88c87e13d",
+  "kind": "漏跑测试",
+  "line": 82,
+  "reason": "过滤器移除了必需的 parent 检查。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

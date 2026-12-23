@@ -1,0 +1,11 @@
+{
+  "action": "分别在单条与三条历史上比较选中序号。",
+  "evidence": "25e2f0d0bebdc202fade76212dd849d22f102dfc40a945e4142f2e96a9a764b4",
+  "file": "pipeline.py",
+  "head": "05129fce4c54d5a35fd945aac266aaa2f3cc1361",
+  "kind": "顺序选择",
+  "line": 64,
+  "reason": "非空有序历史的反序首项就是最后一次记录。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

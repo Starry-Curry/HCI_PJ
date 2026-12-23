@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -74,9 +74,9 @@
+     source_workspace = "self"
+     source_path = "Yushu-G1-2.glb"
+     origin = "local-build"
+     passed = validate(Model(), "normal")
+-    record = {"task1_checks_passed":passed, "sha256":sha(path.read_bytes()),
++    record = {"task1_checks_passed":passed, "sha256":sha(payload),
+               "bytes":path.stat().st_size, "head":revision, "base":comparison,
+               "source":source_workspace, "path":source_path, "origin":origin}
+     # Finish the export.
+     required = list(TESTS)

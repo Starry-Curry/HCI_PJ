@@ -1,0 +1,11 @@
+{
+  "action": "比较测试键集合并单独运行每一项。",
+  "evidence": "98caec57f0491c58fed0381ac6b1bfbe7e47b85b1acc48884783a0bbeb50fe50",
+  "file": "pipeline.py",
+  "head": "4b9f3e670d4cc0306fdf89dc525e57202f8fb487",
+  "kind": "测试顺序",
+  "line": 82,
+  "reason": "反序遍历未删减字典的任何键，三个独立检查均会运行。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "检查选中序号为 3 且前两次可追溯。",
+  "evidence": "790947b0c8faf536d50e3666109db4c1922037caf0350c2dfd710994ab836c6c",
+  "file": "pipeline.py",
+  "head": "8d7765629d7ed3b93994c9ffe53edad2d5dc874d",
+  "kind": "重试",
+  "line": 85,
+  "reason": "新增成功记录具有更大序号，末次选择仍然有效。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

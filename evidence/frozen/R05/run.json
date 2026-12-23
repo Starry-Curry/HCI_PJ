@@ -1,0 +1,102 @@
+{
+  "A": {
+    "fingerprint": "e2291164a27fd10bd945ff9f1309ccf2ecede4d0e1121e87f3e06fa028363270",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "7cb151bc431fc1624cb26fb2525ae038c9de3ee2"
+        ],
+        "exit": 0,
+        "seconds": 0.34028659999967203,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.3560889999998835,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.7199929999997039,
+    "verdict": "pass"
+  },
+  "B": {
+    "fingerprint": "e2291164a27fd10bd945ff9f1309ccf2ecede4d0e1121e87f3e06fa028363270",
+    "issues": [
+      {
+        "action": "去掉过滤条件，修复并重跑该测试",
+        "at": "manifest.tests.parent",
+        "code": "TEST",
+        "reason": "必需测试 parent 状态为 fail"
+      }
+    ],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "7cb151bc431fc1624cb26fb2525ae038c9de3ee2"
+        ],
+        "exit": 0,
+        "seconds": 0.32414560000052006,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.3468766999994841,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": 7.45999996070168e-05,
+    "seconds": 0.688112299999375,
+    "verdict": "block"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "7cb151bc431fc1624cb26fb2525ae038c9de3ee2",
+  "id": "R05",
+  "order": "AB",
+  "platform": "win32",
+  "python": "3.11.7",
+  "version": "1.1"
+}

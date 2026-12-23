@@ -1,0 +1,11 @@
+{
+  "action": "从 ZIP 再读字节与验证摘要逐项比较。",
+  "evidence": "15d2b1ec5d28a144258f2d80b6bd1e02c61885578eb5e020428b89db1c8af805",
+  "file": "pipeline.py",
+  "head": "19818c30ff214e311db6635358df6d80e7246dd5",
+  "kind": "验证后改写",
+  "line": 81,
+  "reason": "重新生成的文件带有不同生成器标记，验证摘要对应的是改写前内容。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

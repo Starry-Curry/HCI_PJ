@@ -1,0 +1,108 @@
+{
+  "A": {
+    "fingerprint": "7dd94c1d007f4723b71781c32514a1063f6b35274584b1d5827243b1ae88193d",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "10cf66df8243407500cc4cdaae8aedf9ddb5342f"
+        ],
+        "exit": 0,
+        "seconds": 0.3597197999997661,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 2,
+        "seconds": 0.33344190000025264,
+        "stderr": "usage: package_submission.py [-h] --student-id STUDENT_ID [--report REPORT]\r\n                             [--workspace WORKSPACE] [--allow-incomplete]\r\npackage_submission.py: error: Submission is incomplete: task1 actual successful validation. Use --allow-incomplete only for a draft source bundle.",
+        "stdout": ""
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.7070766000006188,
+    "verdict": "block"
+  },
+  "B": {
+    "fingerprint": "7dd94c1d007f4723b71781c32514a1063f6b35274584b1d5827243b1ae88193d",
+    "issues": [
+      {
+        "action": "查看打包日志并修复阻断条件",
+        "at": "SUBMISSION_STATUS.json",
+        "code": "LEGACY",
+        "reason": "验证未通过或未生成完整包"
+      },
+      {
+        "action": "重新验证同一个 GLB，比较包内字节",
+        "at": "task1_validation.sha256 / ZIP",
+        "code": "FILE",
+        "reason": "文件摘要缺失、不一致或包内条目异常"
+      }
+    ],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "10cf66df8243407500cc4cdaae8aedf9ddb5342f"
+        ],
+        "exit": 0,
+        "seconds": 0.32056250000005093,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 2,
+        "seconds": 0.32313169999997626,
+        "stderr": "usage: package_submission.py [-h] --student-id STUDENT_ID [--report REPORT]\r\n                             [--workspace WORKSPACE] [--allow-incomplete]\r\npackage_submission.py: error: Submission is incomplete: task1 actual successful validation. Use --allow-incomplete only for a draft source bundle.",
+        "stdout": ""
+      }
+    ],
+    "rule_seconds": 4.5500000851461664e-05,
+    "seconds": 0.6497097000001304,
+    "verdict": "block"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "10cf66df8243407500cc4cdaae8aedf9ddb5342f",
+  "id": "R34",
+  "order": "AB",
+  "platform": "win32",
+  "python": "3.11.7",
+  "version": "1.1"
+}

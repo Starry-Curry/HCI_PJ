@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -32,9 +32,9 @@
+     bad = replace(Model(), joints=())
+     return not check(bad, "normal")
+ 
+ def verify_parent(check):
+-    bad = replace(Model(), parent="world")
++    bad = Model(parent="ground")
+     return not check(bad, "normal")
+ 
+ def verify_mesh(check):
+     bad = replace(Model(), meshes=0)

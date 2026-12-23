@@ -1,0 +1,11 @@
+{
+  "action": "另存不同文件到 backup，再核对记录路径。",
+  "evidence": "bb28a667c46ddd43987b2c6dee4e3973d9660081cdc6ec5b7918f45f704592dd",
+  "file": "pipeline.py",
+  "head": "aab9ba75ca7b5d3eb7c726c4b484263a300d8d71",
+  "kind": "位置错配",
+  "line": 75,
+  "reason": "backup 子目录可能存放同名的另一份模型，不能证明根目录产物。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

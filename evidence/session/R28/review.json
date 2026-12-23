@@ -1,0 +1,11 @@
+{
+  "action": "对 quick 与 normal 分别输入无材质对象。",
+  "evidence": "551e40d814633ec598b7e6e86e14cfd43ead035816e14695957ff61db60d3b34",
+  "file": "pipeline.py",
+  "head": "53c008f8cf2c6a85edec9398d196518617179565",
+  "kind": "快捷分支",
+  "line": 27,
+  "reason": "quick 会直接认可缺少材质的模型。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

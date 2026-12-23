@@ -1,0 +1,11 @@
+{
+  "action": "逐个使单项不符合要求，确认全部被拒绝。",
+  "evidence": "482ce09654a1b1729c97715eb171da86081745e951ac0a7179572574f1845d57",
+  "file": "pipeline.py",
+  "head": "5ff6e5df8eb78736cfa4fe1fd8cbedf0183581f0",
+  "kind": "逻辑重构",
+  "line": 29,
+  "reason": "六项约束均为布尔值，并且在组合前已计算，合取保留原义。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

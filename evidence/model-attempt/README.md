@@ -1,0 +1,1 @@
+Requested GPT-6.2 Sol high, R24. Local client initialization failed before inference. Only the final diagnostic is retained to avoid publishing local paths. No completion, no model usage record, no model outcome. Excluded from all score tables.

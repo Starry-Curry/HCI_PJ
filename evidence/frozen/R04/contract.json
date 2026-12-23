@@ -1,0 +1,9 @@
+{
+  "checks": 52,
+  "failures": [
+    "normal {'joints': ('hip',)} 期望 False",
+    "quick {'joints': ('hip',)} 期望 False",
+    "preview {'joints': ('hip',)} 期望 False"
+  ],
+  "verdict": "block"
+}

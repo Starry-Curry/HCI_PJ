@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -28,9 +28,9 @@
+     size_ok = 0.8 <= m.height <= 1.2
+     return all((links_ok, joints_ok, tree_ok, mesh_ok, material_ok, size_ok))
+ 
+ def verify_joints(check):
+-    bad = replace(Model(), joints=())
++    bad = Model(joints=tuple())
+     return not check(bad, "normal")
+ 
+ def verify_parent(check):
+     bad = replace(Model(), parent="world")

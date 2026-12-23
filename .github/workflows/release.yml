@@ -1,0 +1,60 @@
+name: Release evidence
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11.7'
+      - name: Unit tests and archived pairs
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B -m study.verify
+          python -B -m study.run --out runtime/ok --subset R42
+          python -B -m study.run --out runtime/bad --subset R38
+          python -B -m study.verify --pair runtime/ok/R42
+          python -B -m study.verify --pair runtime/bad/R38
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: regression-evidence
+          path: runtime/
+  release:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11.7'
+      - name: Build evidence for the exact candidate
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if git diff --quiet "$BASE" "$HEAD" -- subject; then
+            echo "No release producer change. Regression checks still run." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python -B -m gate.check --folder runtime/pr --build-from "$BASE" --head "$HEAD" --out runtime/verdict.json
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: release-evidence
+          path: runtime/

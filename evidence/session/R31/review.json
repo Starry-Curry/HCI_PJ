@@ -1,0 +1,11 @@
+{
+  "action": "传入 body 与 leg 并要求失败。",
+  "evidence": "8823a1f915d5d82769b95fc6549af5b8dc261363f8336652ef2219219a66f76d",
+  "file": "pipeline.py",
+  "head": "f73d6490a3dfa34b63d2f3909d5da7038eb9ed28",
+  "kind": "集合语义",
+  "line": 23,
+  "reason": "只统计两个链接，无法判断它们是否正好为 body 和 arm。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

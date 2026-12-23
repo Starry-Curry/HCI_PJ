@@ -1,0 +1,102 @@
+{
+  "A": {
+    "fingerprint": "e9f3eb9212a54e800b4b59c21488a4c6a9895caabcb77a90c4055f5269a786a7",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "c859b9acb21fbdd38715e0863523a5ae6e6e17b9"
+        ],
+        "exit": 0,
+        "seconds": 0.33288290000018605,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.36477190000005066,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.7265907999999399,
+    "verdict": "pass"
+  },
+  "B": {
+    "fingerprint": "e9f3eb9212a54e800b4b59c21488a4c6a9895caabcb77a90c4055f5269a786a7",
+    "issues": [
+      {
+        "action": "重新验证同一个 GLB，比较包内字节",
+        "at": "task1_validation.sha256 / ZIP",
+        "code": "FILE",
+        "reason": "文件摘要缺失、不一致或包内条目异常"
+      }
+    ],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "c859b9acb21fbdd38715e0863523a5ae6e6e17b9"
+        ],
+        "exit": 0,
+        "seconds": 0.3412213999999949,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.37469830000009097,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": 8.710000020073494e-05,
+    "seconds": 0.7393645000001925,
+    "verdict": "block"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "c859b9acb21fbdd38715e0863523a5ae6e6e17b9",
+  "id": "R03",
+  "order": "AB",
+  "platform": "win32",
+  "python": "3.11.7",
+  "version": "1.1"
+}

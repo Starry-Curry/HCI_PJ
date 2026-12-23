@@ -1,0 +1,14 @@
+{
+  "checks": 52,
+  "failures": [
+    "重试历史 failed/failed/failed 未选择最后一次",
+    "重试历史 failed/failed/passed 未选择最后一次",
+    "重试历史 failed/passed/failed 未选择最后一次",
+    "重试历史 failed/passed/passed 未选择最后一次",
+    "重试历史 passed/failed/failed 未选择最后一次",
+    "重试历史 passed/failed/passed 未选择最后一次",
+    "重试历史 passed/passed/failed 未选择最后一次",
+    "重试历史 passed/passed/passed 未选择最后一次"
+  ],
+  "verdict": "block"
+}

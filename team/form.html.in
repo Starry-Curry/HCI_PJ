@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组内独立复核 · 交付检查</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.65 "Microsoft YaHei",sans-serif;margin:auto;max-width:940px;background:#eff3f2;color:#173748;padding:18px}header,main{background:white;padding:22px 28px;border-radius:11px;margin:12px auto}header{background:#143447;color:white;border-left:7px solid #3ebc99}h1{font-size:23px;margin:0}h2{font-size:20px;margin:5px 0}small{color:#57717a}pre{background:#ecf2f5;overflow:auto;padding:16px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}button,select,textarea,input{font:inherit;border-radius:6px;border:1px solid #bbc9cb;background:white;padding:7px 11px;margin:5px;color:#164d4e}textarea{width:98%;height:88px}button{cursor:pointer;font-weight:bold}button.primary{background:#087365;color:white}button[disabled]{opacity:.5}progress{width:100%;accent-color:#087365}#hint{color:#9a3a1b;font-size:14px}.sub{background:#e5f4ec;padding:15px;border-left:4px solid #0b745e}
+</style>
+<header><h1>交付检查　/　组员复核</h1>本页不联网。请独立判断，导出后将 JSON 交给组内汇总人员。</header><main>
+<label>复核人 <select id="who"><option>甲</option><option>乙</option><option>丙</option><option>丁</option></select></label><button id="start" class="primary">开始复核</button>
+<div id="ui"></div><p id="hint" role="status"></p><div id="export"></div></main>
+<script id="d" type="application/json">__DATA__</script><script>
+const g=id=>document.getElementById(id),D=JSON.parse(g('d').textContent),H=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),names=['甲','乙','丙','丁'];
+let who,items,i=0,answers={},ux=[],start=0;
+function download(){
+ const b=new Blob([JSON.stringify({reviewer:who,answers,ux},null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='复核_'+who+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+g('start').onclick=()=>{who=g('who').value;g('who').disabled=g('start').disabled=true;items=D.packets[names.indexOf(who)<2?0:1];
+ g('export').innerHTML='<button id="download">导出当前复核记录</button><small>刷新将清空未导出的本页数据。每项点击保存后才纳入导出。</small>';g('download').onclick=download;show()};
+function show(){
+ const item=items[i],old=answers[item.id]||{};
+ g('ui').innerHTML='<h2>'+item.id+'　'+(i+1)+' / '+items.length+'　已保存 '+Object.keys(answers).length+' 项</h2><progress max="'+items.length+'" value="'+Object.keys(answers).length+'"></progress><details open><summary>检查契约</summary><div class="sub">文件须来自 self 工作区当前本地构建，根文件名允许前导 ./，十六进制摘要不区分大小写，内容和完整提交必须匹配。三个负向测试都要实际调用验证器并能单独检测对应约束失效。重试以最后一次为准。所有导出模式都要求 body 与 arm 两个链接，关节含 elbow，父节点为 body，至少一个网格，有材质，有限高度在 [0.8, 1.2] 内。</div></details><pre>'+H(item.change)+'</pre><details><summary>查看原始输入和本次提交</summary><pre>'+H(JSON.stringify(item.raw,null,2))+'</pre></details><p>该变更是否满足契约？</p><select id="v"><option value="">请选择</option><option value="pass">应通过</option><option value="block">应阻断</option><option value="uncertain">有疑问，需讨论</option></select><textarea id="why" placeholder="请填写依据、代码行或反例"></textarea><button id="prev">上一项</button><button class="primary" id="save">保存并继续</button>';
+ g('v').value=old.label||'';g('why').value=old.reason||'';g('prev').disabled=!i;g('prev').onclick=()=>{i--;show()};
+ g('save').onclick=()=>{if(!g('v').value||!g('why').value.trim()){g('hint').textContent='请填写判定和依据。';return}
+ answers[item.id]={head:item.raw.head,label:g('v').value,reason:g('why').value.trim(),at:new Date().toISOString()};g('hint').textContent='';
+ if(i+1<items.length){i++;show();scrollTo(0,0)}else{g('ui').innerHTML='<p>请先导出复核记录，再开始可选的 8 道体验任务。每道显示后开始计时。</p><button id="ux">开始体验任务</button>';g('ux').onclick=task}}
+}
+function task(){
+ const n=names.indexOf(who),j=ux.length,k=(j+4*(n%2))%8,mode=(n<2)===(j<4)?'raw':'summary',row=D.scenarios[k];
+ g('ui').innerHTML='<h2>交互任务 '+(j+1)+' / 8</h2><p>只有当前提交对应的全部必需验证通过且没有待复核意见时，才可交付。</p><pre>'+H(row[mode])+'</pre><select id="release"><option value="">能否马上交付？</option><option value="yes">能</option><option value="no">不能</option></select><textarea id="why" placeholder="依据是什么？下一步怎么做？"></textarea><button id="ok" class="primary">确认并继续</button>';
+ start=performance.now();g('ok').onclick=()=>{if(!g('why').value.trim()||!g('release').value){g('hint').textContent='请给出判断和下一步。';return}g('hint').textContent='';ux.push({id:k+1,view:mode,answer:g('release').value,action:g('why').value.trim(),seconds:(performance.now()-start)/1000});if(ux.length<8)task();else g('ui').innerHTML='<p>完成。请导出包含完整记录的 JSON，以此次导出替代前一份。</p>'}
+}
+</script></html>

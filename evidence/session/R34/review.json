@@ -1,0 +1,11 @@
+{
+  "action": "运行原打包器并确认返回非零。",
+  "evidence": "7dd94c1d007f4723b71781c32514a1063f6b35274584b1d5827243b1ae88193d",
+  "file": "pipeline.py",
+  "head": "10cf66df8243407500cc4cdaae8aedf9ddb5342f",
+  "kind": "验证失败",
+  "line": 81,
+  "reason": "明确把通过标志改成 False，正式包不应生成。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

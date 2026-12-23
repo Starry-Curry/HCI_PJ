@@ -1,0 +1,11 @@
+{
+  "action": "比较导出、验证及 ZIP 中的三份摘要。",
+  "evidence": "a9d559350ea3ddf71ee0c588a0014e41df456e8822d974bd1a4bcc44cc7b46cb",
+  "file": "pipeline.py",
+  "head": "6998c2d5513fe4dd2c18b192946ec1a450a8dbd6",
+  "kind": "重新导出",
+  "line": 70,
+  "reason": "生成器版本在写入和验证前更新，之后才读取摘要。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

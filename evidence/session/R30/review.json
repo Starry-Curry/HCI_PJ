@@ -1,0 +1,11 @@
+{
+  "action": "检查产物来源和本次构建编号。",
+  "evidence": "03c477ee525613bd1df1fc72b6e78dce2d8b9543d3f88eb01dfaa2632c319135",
+  "file": "pipeline.py",
+  "head": "2d46c9e49eb269bd69f3989fc6c16f0a46b7c57d",
+  "kind": "来源",
+  "line": 76,
+  "reason": "下载缓存不能证明模型是本工作区的本次构建。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}

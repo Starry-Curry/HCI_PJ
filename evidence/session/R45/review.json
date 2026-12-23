@@ -1,0 +1,11 @@
+{
+  "action": "测试两端点和相邻越界值，额外记录非有限值不在本实验范围。",
+  "evidence": "c6835d1745f91ebb52a366986313708f1bfa13b3ba25e158d914376e8d81c1f5",
+  "file": "pipeline.py",
+  "head": "b777cb8a3d1a1d4f7a8f50b33d6fb331bba6198b",
+  "kind": "数值范围",
+  "line": 28,
+  "reason": "在规范限定的有限数域，排除区间两侧与闭区间判断等价。",
+  "risk": "low",
+  "source": "interactive-unblinded"
+}

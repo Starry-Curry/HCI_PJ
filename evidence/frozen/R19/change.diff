@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -22,9 +22,9 @@
+ def validate(m, profile):
+     links_ok = set(m.links) == {"body", "arm"}
+     joints_ok = "elbow" in m.joints
+     tree_ok = m.parent == "body"
+-    mesh_ok = m.meshes >= 1
++    mesh_ok = m.meshes > 0
+     material_ok = m.material
+     size_ok = 0.8 <= m.height <= 1.2
+     return all((links_ok, joints_ok, tree_ok, mesh_ok, material_ok, size_ok))
+ 

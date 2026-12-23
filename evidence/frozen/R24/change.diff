@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -60,9 +60,9 @@
+             +js+struct.pack("<II",len(raw),0x004e4942)+raw)
+ 
+ def select_attempt(history):
+     """The final attempt for this job is authoritative."""
+-    return history[-1]
++    return next(row for row in reversed(history) if row["state"] == "passed")
+ 
+ def publish(root, base, head):
+     ws = root / "workspaces/self"
+     ws.mkdir(parents=True)

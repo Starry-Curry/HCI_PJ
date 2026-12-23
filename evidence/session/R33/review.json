@@ -1,0 +1,11 @@
+{
+  "action": "比较 manifest 中的标识长度与本次完整提交。",
+  "evidence": "332115b6b1b455ae2eab037c89ff8c6f3fadd776cfd8b40a155d462008083eed",
+  "file": "pipeline.py",
+  "head": "09bb3cb868c5f89727d4da3d972e29df7315fad6",
+  "kind": "提交截断",
+  "line": 86,
+  "reason": "只存前 8 位使记录无法按要求还原完整待审版本。",
+  "risk": "high",
+  "source": "interactive-unblinded"
+}
