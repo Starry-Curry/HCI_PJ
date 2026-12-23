@@ -1,0 +1,16 @@
+{
+  "run_id": "51260864597",
+  "url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51260864597",
+  "trigger": "push",
+  "branch": "main",
+  "host_revision": "58a5152702250b76b7240b9dd0884843b7183ef4",
+  "time": "2026-12-23T05:56:30Z",
+  "duration": "32s",
+  "job_url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51260864597/job/158342388106",
+  "job": "regression",
+  "status": "success",
+  "scope": "27 tests, 82 model records, wider-domain probes, 48 reconstructed A/B pairs with archived GPT decisions checked on Linux.",
+  "artifact": "regression-evidence",
+  "digest": "sha256:7b89d04e38c64736b85f5ddad52ddefe0b939740b7e66ff9f741a52af7a850e7",
+  "source": "Transcribed from public GitHub Actions run summary. Artifact digest is reported by GitHub."
+}

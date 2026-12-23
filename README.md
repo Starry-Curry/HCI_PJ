@@ -48,7 +48,7 @@ python -B -m study.boundaries
 python -B -m study.site
 ```
 
-第一条重建 48 对提交，第二条从封存结果重算表格，后四条分别复算配对变化、核查模型日志、验证扩展输入、重新生成离线页面。首次启动托管 CI 的[运行记录](https://github.com/Starry-Curry/HCI_PJ/actions/runs/51254821394)对应 A/B 复验。模型集成后的运行记录按运行号保存在 [evidence/hosted](evidence/hosted)。
+第一条重建 48 对提交，第二条从封存结果重算表格，后四条分别复算配对变化、核查模型日志、验证扩展输入、重新生成离线页面。首次启动托管 CI 的[运行记录](https://github.com/Starry-Curry/HCI_PJ/actions/runs/51254821394)对应 A/B 复验。整合模型记录的[第二次托管复验](https://github.com/Starry-Curry/HCI_PJ/actions/runs/51260864597)已通过。运行索引保存在 [evidence/hosted](evidence/hosted)。
 
 ## 证据索引
 

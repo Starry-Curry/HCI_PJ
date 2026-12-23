@@ -1,7 +1,7 @@
 {
-  "revision": "a9db9fb2e13f678bb1075deae106498d51056717",
+  "revision": "58a5152702250b76b7240b9dd0884843b7183ef4",
   "source": "local CI driver, not hosted Actions",
-  "started_utc": "2026-12-23T03:42:57Z",
+  "started_utc": "2026-12-23T05:57:10Z",
   "status": "passed",
   "steps": [
     {
@@ -18,8 +18,8 @@
         "-v"
       ],
       "exit": 0,
-      "seconds": 4.8599,
-      "stderr": "test_bundle (test_release.TestRelease.test_bundle) ... ok\r\ntest_cli_three_states (test_release.TestRelease.test_cli_three_states) ... ok\r\ntest_complete (test_release.TestRelease.test_complete) ... ok\r\ntest_demo_not_accepted (test_release.TestRelease.test_demo_not_accepted) ... ok\r\ntest_duplicate_package_entry (test_release.TestRelease.test_duplicate_package_entry) ... ok\r\ntest_failed_retry (test_release.TestRelease.test_failed_retry) ... ok\r\ntest_live_schema_fixture_only (test_release.TestRelease.test_live_schema_fixture_only) ... ok\r\ntest_location (test_release.TestRelease.test_location) ... ok\r\ntest_manual_override (test_release.TestRelease.test_manual_override) ... ok\r\ntest_missing_test (test_release.TestRelease.test_missing_test) ... ok\r\ntest_missing_validation (test_release.TestRelease.test_missing_validation) ... ok\r\ntest_model_payload_has_no_labels (test_release.TestRelease.test_model_payload_has_no_labels) ... ok\r\ntest_no_review_no_release (test_release.TestRelease.test_no_review_no_release) ... ok\r\ntest_package_tamper (test_release.TestRelease.test_package_tamper) ... ok\r\ntest_stale_head (test_release.TestRelease.test_stale_head) ... ok\r\ntest_stale_review (test_release.TestRelease.test_stale_review) ... ok\r\ntest_version_fix (test_release.TestRelease.test_version_fix) ... ok\r\ntest_wrong_commit_throws (test_release.TestRelease.test_wrong_commit_throws) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 18 tests in 4.257s\r\n\r\nOK\r\n",
+      "seconds": 5.5645,
+      "stderr": "test_archived_metrics (test_experiments.TestExperiments.test_archived_metrics) ... ok\r\ntest_archived_usage (test_experiments.TestExperiments.test_archived_usage) ... ok\r\ntest_current_decision (test_experiments.TestExperiments.test_current_decision) ... ok\r\ntest_missing_labels_do_not_qualify (test_experiments.TestExperiments.test_missing_labels_do_not_qualify) ... ok\r\ntest_paired_transitions (test_experiments.TestExperiments.test_paired_transitions) ... ok\r\ntest_prompt_change (test_experiments.TestExperiments.test_prompt_change) ... ok\r\ntest_reconcile_all (test_experiments.TestExperiments.test_reconcile_all) ... ok\r\ntest_repeat_split (test_experiments.TestExperiments.test_repeat_split) ... ok\r\ntest_uncertain_counts_as_interception (test_experiments.TestExperiments.test_uncertain_counts_as_interception) ... ok\r\ntest_bundle (test_release.TestRelease.test_bundle) ... ok\r\ntest_cli_three_states (test_release.TestRelease.test_cli_three_states) ... ok\r\ntest_complete (test_release.TestRelease.test_complete) ... ok\r\ntest_demo_not_accepted (test_release.TestRelease.test_demo_not_accepted) ... ok\r\ntest_duplicate_package_entry (test_release.TestRelease.test_duplicate_package_entry) ... ok\r\ntest_failed_retry (test_release.TestRelease.test_failed_retry) ... ok\r\ntest_live_schema_fixture_only (test_release.TestRelease.test_live_schema_fixture_only) ... ok\r\ntest_location (test_release.TestRelease.test_location) ... ok\r\ntest_manual_override (test_release.TestRelease.test_manual_override) ... ok\r\ntest_missing_test (test_release.TestRelease.test_missing_test) ... ok\r\ntest_missing_validation (test_release.TestRelease.test_missing_validation) ... ok\r\ntest_model_payload_has_no_labels (test_release.TestRelease.test_model_payload_has_no_labels) ... ok\r\ntest_no_review_no_release (test_release.TestRelease.test_no_review_no_release) ... ok\r\ntest_package_tamper (test_release.TestRelease.test_package_tamper) ... ok\r\ntest_stale_head (test_release.TestRelease.test_stale_head) ... ok\r\ntest_stale_review (test_release.TestRelease.test_stale_review) ... ok\r\ntest_version_fix (test_release.TestRelease.test_version_fix) ... ok\r\ntest_wrong_commit_throws (test_release.TestRelease.test_wrong_commit_throws) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 27 tests in 4.889s\r\n\r\nOK\r\n",
       "stdout": ""
     },
     {
@@ -32,9 +32,9 @@
         "study.verify"
       ],
       "exit": 0,
-      "seconds": 0.6765,
+      "seconds": 0.7044,
       "stderr": "",
-      "stdout": "48 verified pairs | C/D source interactive-unblinded  | behavioral checks 2493\r\nA {'n': 48, 'TP': 1, 'TN': 24, 'FP': 0, 'FN': 23, 'miss': 0.9583333333333334, 'false_stop': 0.0, 'passed': 47, 'blocked': 1, 'reviews': 0, 'review_rate': 0.0, 'median_seconds': 0.7159602000001541}\r\nB {'n': 48, 'TP': 14, 'TN': 24, 'FP': 0, 'FN': 10, 'miss': 0.4166666666666667, 'false_stop': 0.0, 'passed': 34, 'blocked': 14, 'reviews': 0, 'review_rate': 0.0, 'median_seconds': 0.7224087500003407}\r\nC {'n': 48, 'TP': 24, 'TN': 24, 'FP': 0, 'FN': 0, 'miss': 0.0, 'false_stop': 0.0, 'passed': 24, 'blocked': 1, 'reviews': 23, 'review_rate': 0.4791666666666667, 'median_seconds': None}\r\nD {'n': 48, 'TP': 24, 'TN': 24, 'FP': 0, 'FN': 0, 'miss': 0.0, 'false_stop': 0.0, 'passed': 24, 'blocked': 14, 'reviews': 10, 'review_rate': 0.20833333333333334, 'median_seconds': None}\r\n"
+      "stdout": "48 verified pairs | C/D source live  | behavioral checks 2493\r\nA {'n': 48, 'TP': 1, 'TN': 24, 'FP': 0, 'FN': 23, 'miss': 0.9583333333333334, 'false_stop': 0.0, 'passed': 47, 'blocked': 1, 'reviews': 0, 'review_rate': 0.0, 'median_seconds': 0.7159602000001541}\r\nB {'n': 48, 'TP': 14, 'TN': 24, 'FP': 0, 'FN': 10, 'miss': 0.4166666666666667, 'false_stop': 0.0, 'passed': 34, 'blocked': 14, 'reviews': 0, 'review_rate': 0.0, 'median_seconds': 0.7224087500003407}\r\nC {'n': 48, 'TP': 23, 'TN': 19, 'FP': 5, 'FN': 1, 'miss': 0.041666666666666664, 'false_stop': 0.20833333333333334, 'passed': 20, 'blocked': 1, 'reviews': 27, 'review_rate': 0.5625, 'median_seconds': None, 'median_component_sum_seconds': 122.17123095000034}\r\nD {'n': 48, 'TP': 24, 'TN': 19, 'FP': 5, 'FN': 0, 'miss': 0.0, 'false_stop': 0.20833333333333334, 'passed': 19, 'blocked': 14, 'reviews': 15, 'review_rate': 0.3125, 'median_seconds': None, 'median_component_sum_seconds': 122.12533905000055}\r\n"
     },
     {
       "command": [
@@ -43,16 +43,46 @@
         "-X",
         "utf8",
         "-m",
-        "study.run",
+        "study.audit"
+      ],
+      "exit": 0,
+      "seconds": 3.2803,
+      "stderr": "",
+      "stdout": "82 verified model completions | stable risk 11 /12\r\nPrimary {'n': 48, 'risks': {'low': 21, 'high': 24, 'uncertain': 3}, 'median_seconds': 121.42595490000076, 'p90_seconds': 126.91603740000028, 'diagnostics': 48, 'tokens': {'input_tokens': 701640, 'cached_input_tokens': 405888, 'output_tokens': 10688, 'reasoning_output_tokens': 5179}}\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "study.boundaries"
+      ],
+      "exit": 0,
+      "seconds": 1.8108,
+      "stderr": "",
+      "stdout": "Counterexamples ['R19', 'R45'] D {'n': 48, 'TP': 26, 'TN': 19, 'FP': 3, 'FN': 0, 'miss': 0.0, 'false_stop': 0.13636363636363635, 'passed': 19, 'blocked': 14, 'reviews': 15, 'review_rate': 0.3125, 'median_seconds': None}\r\n"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "study.reproduce",
         "--subset",
         "R42",
         "--out",
-        "runtime\\ci-1797997377061906800\\R42"
+        "runtime\\ci-1798005430320316000\\R42",
+        "--reviews",
+        "evidence/live/main"
       ],
       "exit": 0,
-      "seconds": 3.0231,
+      "seconds": 3.2973,
       "stderr": "",
-      "stdout": "R42 BA pass pass pass\r\nCompleted 1 pairs\r\n"
+      "stdout": "R42 BA pass pass pass\r\nCompleted 1 pairs\r\nMatched 1 reconstructed pairs | probes 52 | {'A': {'pass': 1}, 'B': {'pass': 1}, 'D': {'pass': 1}}\r\n"
     },
     {
       "command": [
@@ -63,10 +93,10 @@
         "-m",
         "study.verify",
         "--pair",
-        "runtime\\ci-1797997377061906800\\R42\\R42"
+        "runtime\\ci-1798005430320316000\\R42\\R42"
       ],
       "exit": 0,
-      "seconds": 0.4499,
+      "seconds": 0.4632,
       "stderr": "",
       "stdout": "reproduced R42 45136e3d77f0c95b333d684526f33847431c68b5 pass pass\r\n"
     },
@@ -77,16 +107,18 @@
         "-X",
         "utf8",
         "-m",
-        "study.run",
+        "study.reproduce",
         "--subset",
         "R38",
         "--out",
-        "runtime\\ci-1797997377061906800\\R38"
+        "runtime\\ci-1798005430320316000\\R38",
+        "--reviews",
+        "evidence/live/main"
       ],
       "exit": 0,
-      "seconds": 2.9801,
+      "seconds": 3.3628,
       "stderr": "",
-      "stdout": "R38 BA pass block block\r\nCompleted 1 pairs\r\n"
+      "stdout": "R38 BA pass block block\r\nCompleted 1 pairs\r\nMatched 1 reconstructed pairs | probes 52 | {'A': {'pass': 1}, 'B': {'block': 1}, 'D': {'block': 1}}\r\n"
     },
     {
       "command": [
@@ -97,10 +129,10 @@
         "-m",
         "study.verify",
         "--pair",
-        "runtime\\ci-1797997377061906800\\R38\\R38"
+        "runtime\\ci-1798005430320316000\\R38\\R38"
       ],
       "exit": 0,
-      "seconds": 0.4616,
+      "seconds": 0.4413,
       "stderr": "",
       "stdout": "reproduced R38 19818c30ff214e311db6635358df6d80e7246dd5 pass block\r\n"
     },
@@ -111,16 +143,18 @@
         "-X",
         "utf8",
         "-m",
-        "study.run",
+        "study.reproduce",
         "--subset",
         "R24",
         "--out",
-        "runtime\\ci-1797997377061906800\\R24"
+        "runtime\\ci-1798005430320316000\\R24",
+        "--reviews",
+        "evidence/live/main"
       ],
       "exit": 0,
-      "seconds": 3.1148,
+      "seconds": 3.4131,
       "stderr": "",
-      "stdout": "R24 AB pass pass block\r\nCompleted 1 pairs\r\n"
+      "stdout": "R24 AB pass pass block\r\nCompleted 1 pairs\r\nMatched 1 reconstructed pairs | probes 52 | {'A': {'pass': 1}, 'B': {'pass': 1}, 'D': {'review': 1}}\r\n"
     },
     {
       "command": [
@@ -131,10 +165,10 @@
         "-m",
         "study.verify",
         "--pair",
-        "runtime\\ci-1797997377061906800\\R24\\R24"
+        "runtime\\ci-1798005430320316000\\R24\\R24"
       ],
       "exit": 0,
-      "seconds": 0.4993,
+      "seconds": 0.4542,
       "stderr": "",
       "stdout": "reproduced R24 2269f8864cb0bad796633f732eefb3f5df2aa738 pass pass\r\n"
     }
