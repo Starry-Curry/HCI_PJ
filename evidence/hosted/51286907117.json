@@ -1,0 +1,16 @@
+{
+  "run_id": "51286907117",
+  "url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51286907117",
+  "trigger": "push",
+  "branch": "main",
+  "host_revision": "d95474949b554b73fc47be2bfbcc39632315361e",
+  "time": "2026-12-23T08:29:10Z",
+  "duration": "37s",
+  "job_url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51286907117/job/158428115799",
+  "job": "regression",
+  "status": "success",
+  "scope": "34 tests, 24 upstream probe runs, 48 original rebuilt pairs, 100 recorded machine review tasks and new participant allocation. No new F decisions.",
+  "artifact": "regression-evidence",
+  "digest": "sha256:77ed4e286440807e0fb4917fe96a270b347e0b6d929780ed3be73bdee3f5faf4",
+  "source": "Transcribed from public GitHub Actions run summary. Artifact digest is reported by GitHub."
+}
