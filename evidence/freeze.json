@@ -1,0 +1,18 @@
+{
+  "freeze_utc": "2026-12-23T03:35:09Z",
+  "rule": "1.1",
+  "status": "Engineering freeze before first reserved run; human review still pending.",
+  "sha256": {
+    "study/manifest.csv": "2148b2f91eedd4d0d2492ba604438e7bc2827e88f3b73ba75a701cfe887b39c8",
+    "study/cases.bundle": "66c0083402f41b256b900ed142f1e5fbcf54642a42a360dd19ba14c3c5b7ca81",
+    "subject/SPEC.md": "4222dbb3740be07e2001b4c07dbeb9b3aa27923d166d780105454f9d3cfd9fef",
+    "subject/pipeline.py": "920a92ade67f995d86f3d178c0d4d0c1a8c7deb767a54491e450737cec07bc70",
+    "subject/scripts/package_submission.py": "c8fa7f7e61b0e01b4b78cb3de1da21c11f683bd6cf7c52d5e12ef68aae1330f7",
+    "study/run.py": "8e1b690781c0e680b462e4faa48b3a824b8ef4e99a0463a4f50d6c788bdbc3e7",
+    "study/oracle.py": "43de010b0c97d1874b7bc6e0cd1985b769983a3d560ba6a92d38bf4244abd40c",
+    "review/SKILL.md": "20c63b67082a24571badaf20ae3e9e601dffbd87a5cc9f1b9dfe18910c743f91",
+    "review/schema.json": "9eaaa496a199ae89ddcadb7bfd16676788c4b524c226dbb9d527efcaf35a2238",
+    "gate/engine.py": "ba1d07cfbcfb5f8f5fa7fc3a7be4aa3be53046d38e44ad2b243beb4918f837be",
+    "gate/reviewer.py": "4f3b3074790fc0c60b760b4d36286c7208374a07374b9290f14f799f7bd4b00c"
+  }
+}

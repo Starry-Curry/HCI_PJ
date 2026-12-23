@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -72,9 +72,9 @@
+     revision = head
+     comparison = base
+     source_workspace = "self"
+     source_path = "Yushu-G1-2.glb"
+-    origin = "local-build"
++    origin = "download-cache"
+     passed = validate(Model(), "normal")
+     record = {"task1_checks_passed":passed, "sha256":sha(path.read_bytes()),
+               "bytes":path.stat().st_size, "head":revision, "base":comparison,
+               "source":source_workspace, "path":source_path, "origin":origin}

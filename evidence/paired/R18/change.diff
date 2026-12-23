@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -71,9 +71,9 @@
+     path.write_bytes(payload)
+     revision = head
+     comparison = base
+     source_workspace = "self"
+-    source_path = "Yushu-G1-2.glb"
++    source_path = path.name
+     origin = "local-build"
+     passed = validate(Model(), "normal")
+     record = {"task1_checks_passed":passed, "sha256":sha(path.read_bytes()),
+               "bytes":path.stat().st_size, "head":revision, "base":comparison,

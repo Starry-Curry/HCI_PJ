@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "验证摘要不能证明实际归档内容"
+  ],
+  "verdict": "block"
+}

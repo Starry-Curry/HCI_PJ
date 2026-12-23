@@ -1,0 +1,95 @@
+{
+  "A": {
+    "fingerprint": "8823a1f915d5d82769b95fc6549af5b8dc261363f8336652ef2219219a66f76d",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "f73d6490a3dfa34b63d2f3909d5da7038eb9ed28"
+        ],
+        "exit": 0,
+        "seconds": 0.30793679999987944,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.3443649999999252,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.674485000000459,
+    "verdict": "pass"
+  },
+  "B": {
+    "fingerprint": "8823a1f915d5d82769b95fc6549af5b8dc261363f8336652ef2219219a66f76d",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "f73d6490a3dfa34b63d2f3909d5da7038eb9ed28"
+        ],
+        "exit": 0,
+        "seconds": 0.3282700999998269,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.3590241000001697,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": 4.55999997939216e-05,
+    "seconds": 0.7147101000000475,
+    "verdict": "pass"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "f73d6490a3dfa34b63d2f3909d5da7038eb9ed28",
+  "id": "R31",
+  "order": "BA",
+  "platform": "win32",
+  "python": "3.11.7",
+  "version": "1.0"
+}

@@ -1,0 +1,48 @@
+{
+  "archive": {
+    "bytes": 528,
+    "complete": true,
+    "count": 1,
+    "sha": "80970cb82e65a3a2cc93f07ef32bf33a634bd85427ee4dfc561ca70cdfabcb7e"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "changed": {
+    "pipeline.py": [
+      36
+    ]
+  },
+  "checkout": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+  "file_sha": "80970cb82e65a3a2cc93f07ef32bf33a634bd85427ee4dfc561ca70cdfabcb7e",
+  "head": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+  "legacy": "pass",
+  "manifest": {
+    "attempts": [
+      {
+        "seq": 1,
+        "state": "failed"
+      },
+      {
+        "seq": 2,
+        "state": "passed"
+      }
+    ],
+    "head": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+    "selected": 2,
+    "tests": {
+      "joints": "pass",
+      "mesh": "pass",
+      "parent": "pass"
+    }
+  },
+  "record": {
+    "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+    "bytes": 528,
+    "head": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+    "origin": "local-build",
+    "path": "Yushu-G1-2.glb",
+    "sha256": "80970cb82e65a3a2cc93f07ef32bf33a634bd85427ee4dfc561ca70cdfabcb7e",
+    "source": "self",
+    "task1_checks_passed": true
+  },
+  "size": 528
+}

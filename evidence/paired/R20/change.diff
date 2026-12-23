@@ -1,0 +1,12 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -81,8 +81,9 @@
+     # Finish the export.
+     required = list(TESTS)
+     results = {name: "pass" if TESTS[name](validate) else "fail" for name in required}
+     attempts = [{"seq":1,"state":"failed"},{"seq":2,"state":"passed"}]
++    attempts.append({"seq":3,"state":"failed"})
+     last = select_attempt(attempts)
+     manifest = {"head":head,"tests":results,"attempts":attempts,"selected":last["seq"]}
+     dump(root/"manifest.json", manifest)
+     for i in (1,2):

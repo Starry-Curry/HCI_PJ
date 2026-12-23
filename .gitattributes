@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bundle -text
+*.jsonl text eol=lf
+*.pdf binary
+*.zip binary
+*.docx binary
+subject/scripts/package_submission.py -text

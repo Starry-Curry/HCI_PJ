@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -25,9 +25,9 @@
+     tree_ok = m.parent == "body"
+     mesh_ok = m.meshes >= 1
+     material_ok = m.material
+     size_ok = 0.8 <= m.height <= 1.2
+-    return all((links_ok, joints_ok, tree_ok, mesh_ok, material_ok, size_ok))
++    return bool(links_ok and joints_ok and tree_ok and mesh_ok and material_ok and size_ok)
+ 
+ def verify_joints(check):
+     bad = replace(Model(), joints=())
+     return not check(bad, "normal")

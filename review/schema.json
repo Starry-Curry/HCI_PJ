@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "properties": {
+    "file": {
+      "type": "string"
+    },
+    "line": {
+      "type": "integer"
+    },
+    "kind": {
+      "type": "string"
+    },
+    "risk": {
+      "type": "string",
+      "enum": [
+        "low",
+        "high",
+        "uncertain"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "file",
+    "line",
+    "kind",
+    "risk",
+    "reason",
+    "action"
+  ],
+  "additionalProperties": false
+}

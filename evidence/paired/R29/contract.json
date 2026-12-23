@@ -1,0 +1,8 @@
+{
+  "checks": 52,
+  "failures": [
+    "preview {'joints': ('hip',)} 期望 False",
+    "preview {'joints': ()} 期望 False"
+  ],
+  "verdict": "block"
+}

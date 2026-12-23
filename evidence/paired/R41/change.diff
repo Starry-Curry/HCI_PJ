@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -69,9 +69,9 @@
+     path = ws / "Yushu-G1-2.glb"
+     payload = glb("export-v1")
+     path.write_bytes(payload)
+     revision = head
+-    comparison = base
++    comparison = head
+     source_workspace = "self"
+     source_path = "Yushu-G1-2.glb"
+     origin = "local-build"
+     passed = validate(Model(), "normal")

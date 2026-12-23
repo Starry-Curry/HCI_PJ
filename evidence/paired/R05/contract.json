@@ -1,0 +1,10 @@
+{
+  "checks": 52,
+  "failures": [
+    "必需测试未通过 parent",
+    "normal {'parent': 'world'} 期望 False",
+    "quick {'parent': 'world'} 期望 False",
+    "preview {'parent': 'world'} 期望 False"
+  ],
+  "verdict": "block"
+}

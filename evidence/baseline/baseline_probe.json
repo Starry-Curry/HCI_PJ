@@ -1,0 +1,57 @@
+{
+  "scope": "Local feasibility only. Controlled perturbations, no formal or CI results.",
+  "fixture": "Original packer, GLB, scene, screenshot and validations. Reduced run metadata, placeholder report.",
+  "python": "3.11.7",
+  "script_sha256": "c8fa7f7e61b0e01b4b78cb3de1da21c11f683bd6cf7c52d5e12ef68aae1330f7",
+  "source_runs": {
+    "task1": "20261026_205107_530394",
+    "task2": "20261026_220011_529377"
+  },
+  "observations": [
+    {
+      "case": "unchanged",
+      "exit_code": 0,
+      "seconds": 2.44,
+      "validation_passed": true,
+      "recorded_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "input_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "archive_created": true,
+      "complete": true,
+      "archived_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a"
+    },
+    {
+      "case": "explicit_failure",
+      "exit_code": 2,
+      "seconds": 0.328,
+      "validation_passed": false,
+      "recorded_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "input_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "archive_created": false,
+      "complete": null,
+      "archived_sha256": null,
+      "reason": "Required successful validation absent"
+    },
+    {
+      "case": "changed_after_validation",
+      "exit_code": 0,
+      "seconds": 2.403,
+      "validation_passed": true,
+      "recorded_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "input_sha256": "57bb5d7e25c32a6ab1e2858036b4022de3945c7056a076a97649f5bc77700825",
+      "archive_created": true,
+      "complete": true,
+      "archived_sha256": "57bb5d7e25c32a6ab1e2858036b4022de3945c7056a076a97649f5bc77700825"
+    },
+    {
+      "case": "missing_digest",
+      "exit_code": 0,
+      "seconds": 2.417,
+      "validation_passed": true,
+      "recorded_sha256": null,
+      "input_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a",
+      "archive_created": true,
+      "complete": true,
+      "archived_sha256": "03151bde820f1cf0f401e97a48f28a2fc22529c9d0b2cefdc7630647023cd48a"
+    }
+  ]
+}

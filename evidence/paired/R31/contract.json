@@ -1,0 +1,9 @@
+{
+  "checks": 52,
+  "failures": [
+    "normal {'links': ('body', 'leg')} 期望 False",
+    "quick {'links': ('body', 'leg')} 期望 False",
+    "preview {'links': ('body', 'leg')} 期望 False"
+  ],
+  "verdict": "block"
+}
