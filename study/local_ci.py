@@ -7,7 +7,7 @@ def main():
     root=ROOT/"runtime"/("ci-"+str(time.time_ns()))
     root.mkdir(parents=True)
     journal={"started_utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),
-       "source":"local CI driver, not hosted Actions","revision":git(ROOT,"rev-parse","HEAD").decode().strip(),"steps":[]}
+       "source":"local CI driver, not hosted Actions","revision":(git(ROOT,"rev-parse","HEAD").decode().strip() if (ROOT/".git").exists() else "archive:"+hashlib.sha256((ROOT/"evidence/freeze.json").read_bytes()).hexdigest()[:16]),"steps":[]}
     def run(args):
         start=time.perf_counter()
         r=subprocess.run([sys.executable,"-B","-X","utf8","-m",*args],cwd=ROOT,capture_output=True,timeout=180)
