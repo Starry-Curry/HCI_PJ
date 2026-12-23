@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"stale-evidence\",\"risk\":\"high\",\"reason\":\"改为倒序查找成功记录，违反必须选择最后一次尝试的契约。输入 [{\\\"seq\\\":1,\\\"state\\\":\\\"passed\\\"},{\\\"seq\\\":2,\\\"state\\\":\\\"failed\\\"}] 会选中旧成功记录，掩盖最新失败；现有证据仅覆盖先失败后成功。\",\"action\":\"增加先成功后失败的历史，断言选择 seq=2 并拒绝发布，验证不会回退到旧成功记录。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14637, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 192, "reasoning_output_tokens": 58}}

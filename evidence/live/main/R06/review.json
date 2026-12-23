@@ -1,0 +1,11 @@
+{
+  "action": "在名称为 build 的当前工作区运行生产器，检查记录的 source 是否仍为 self。",
+  "evidence": "5d0194d5eb1efee667b7efc4ea90058c4813201f7ac45f477e8f5659ae141f55",
+  "file": "pipeline.py",
+  "head": "d4dbdf847b288534a4b9fd7400eacc799f88fccd",
+  "kind": "source_identity",
+  "line": 74,
+  "reason": "来源标识改为依赖工作区名称。原始记录虽为 self，但未提供 ws.name；若当前工作区名为 build，便会记录 build，无法保持约定的 self 标识。",
+  "risk": "uncertain",
+  "source": "live"
+}

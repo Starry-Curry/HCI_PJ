@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"retry-ordering\",\"risk\":\"low\",\"reason\":\"新增第3次成功尝试后，序号仍唯一递增；原始证据选中第3次且三项测试均通过，未见合同矛盾。\",\"action\":\"追加第4次失败尝试，验证选中第4次并阻止发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14687, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 179, "reasoning_output_tokens": 83}}

@@ -1,0 +1,11 @@
+{
+  "action": "向真实选择函数输入先成功后失败的历史，断言选择序号2，并验证发布被拒绝。",
+  "evidence": "4c85a9a1ed8631cf893c970e7708864104ca01c822425d0b0192546320e50f70",
+  "file": "pipeline.py",
+  "head": "2269f8864cb0bad796633f732eefb3f5df2aa738",
+  "kind": "stale-attempt-selection",
+  "line": 64,
+  "reason": "历史为[{seq:1,state:\"passed\"},{seq:2,state:\"failed\"}]时会选择旧成功记录1，违反必须选择最后一次尝试的契约。现有证据仅覆盖先失败后成功，未覆盖此分支。",
+  "risk": "high",
+  "source": "live"
+}

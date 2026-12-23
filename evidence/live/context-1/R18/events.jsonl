@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":75,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"path 固定为工作区根目录下的 Yushu-G1-2.glb，path.name 与原字符串相同；原始证据中文件、记录和归档的字节数及 SHA-256 一致。\",\"action\":\"断言生成记录的 path 等于 Yushu-G1-2.glb，并核对归档字节与验证时读取的文件完全一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15721, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 191, "reasoning_output_tokens": 72}}

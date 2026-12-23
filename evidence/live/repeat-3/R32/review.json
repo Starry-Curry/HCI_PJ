@@ -1,0 +1,11 @@
+{
+  "action": "使用 base≠head 的输入运行真实发布校验器，断言 record.head 必须等于当前 head，且该差异必须阻止发布。",
+  "evidence": "8002bf277110da9eabb87851e3e3eee4c8759e9dd881cf7e1eb085a0b4883de7",
+  "file": "pipeline.py",
+  "head": "74502559b0227008466a2109479f7d978116a13c",
+  "kind": "stale-evidence",
+  "line": 72,
+  "reason": "revision 改为 base，导致发布记录 head 为 cce872b3197a2a0592e14b342455358862fb45a2，与当前 checkout 及 manifest 的 head 74502559b0227008466a2109479f7d978116a13c 不符，违反仅发布当前构建的契约。",
+  "risk": "high",
+  "source": "live"
+}

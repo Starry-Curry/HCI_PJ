@@ -1,0 +1,11 @@
+{
+  "action": "以不同 TESTS 插入顺序运行，确认三项均调用真实验证器且结果一致。",
+  "evidence": "3c36e0afcb44616f5e66284ddb68c283bc60faec55d3944517c6b9d8ce1f758b",
+  "file": "pipeline.py",
+  "head": "765180cee893b1c1c61efe71f7a225f6c402a272",
+  "kind": "meaning-preserving",
+  "line": 82,
+  "reason": "排序仅改变测试执行顺序；原始证据中 mesh、joints、parent 均通过，未显示覆盖丢失或契约冲突。",
+  "risk": "low",
+  "source": "live"
+}

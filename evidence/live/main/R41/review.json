@@ -1,0 +1,11 @@
+{
+  "action": "使用不同的合法 base/head 复测，确认发布仍绑定当前 head，且全部测试通过、归档与校验字节一致。",
+  "evidence": "f150ad983a4c1b8e0d230faba3b02d4ddaca9a52c427c5f5bbfbb8c21e8356b8",
+  "file": "pipeline.py",
+  "head": "c2a4b48676761486127e8ffd08362316bb36cb7a",
+  "kind": "contract-preserving",
+  "line": 73,
+  "reason": "证据中 record.base 变为 head，但契约未要求记录的 base 等于任务 base。当前 head、三项测试和归档字节均符合要求，未证实回归。",
+  "risk": "low",
+  "source": "live"
+}

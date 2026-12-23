@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"contract_violation\",\"risk\":\"high\",\"reason\":\"该行强制将 joints 结果设为 fail；原始证据中仍有完整归档且 task1_checks_passed=true，直接违反三项测试均须通过的发布契约。\",\"action\":\"使用其余字段均有效、最新尝试成功但 joints=fail 的输入执行发布门禁，断言拒绝发布且不标记检查通过。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14669, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 183, "reasoning_output_tokens": 68}}

@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":73,\"kind\":\"release_base_mismatch\",\"risk\":\"high\",\"reason\":\"comparison 从 base 改为 head，导致证据中 record.base 为 c2a4b48676761486127e8ffd08362316bb36cb7a，与作业提供的 base cce872b3197a2a0592e14b342455358862fb45a2 不符，发布记录使用了错误基线。\",\"action\":\"以 base≠head 的输入测试真实发布校验：要求 record.base 等于作业 base，并拒绝将其替换为 head 的记录。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14628, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 351, "reasoning_output_tokens": 204}}

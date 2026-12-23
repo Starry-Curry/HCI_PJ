@@ -11,10 +11,16 @@ def compute(folder,expected,review=None,human=None):
     r=records(ev,review)
     ok=bool(review and review.get("source")=="live")
     verdict=decide(ev,r["violations"],review if ok else None,human)
+    reason = r["review_error"] if ok else "Authenticated review input required"
+    if r["violations"]:reason = " / ".join(x["code"] for x in r["violations"])
+    elif not reason and verdict=="review":reason = "Human judgment required for "+review["risk"]+" risk"
+    elif not reason and human and review["risk"]!="low":reason = human["reason"]
+    elif not reason:reason = "Checks passed and review risk is low"
     return {"head":expected,"base":ev["base"],"binding":binding(ev),
             "action":verdict,"issues":r["violations"],"version":r["version"],
             "review_valid":ok and not validate(review,ev),
-            "reason":r["review_error"] if ok else "Authenticated review input required",
+            "reason":reason,"changed":ev["changed"],"review_source":review.get("source") if review else None,
+            "risk":review.get("risk") if review else None,
             "review_record":binding(review) if review else None,
             "human":human or None}
 

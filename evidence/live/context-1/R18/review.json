@@ -1,0 +1,11 @@
+{
+  "action": "断言生成记录的 path 等于 Yushu-G1-2.glb，并核对归档字节与验证时读取的文件完全一致。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "meaning-preserving",
+  "line": 75,
+  "reason": "path 固定为工作区根目录下的 Yushu-G1-2.glb，path.name 与原字符串相同；原始证据中文件、记录和归档的字节数及 SHA-256 一致。",
+  "risk": "low",
+  "source": "live"
+}

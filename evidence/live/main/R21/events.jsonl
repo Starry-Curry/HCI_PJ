@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":28,\"kind\":\"contract_violation\",\"risk\":\"high\",\"reason\":\"下界由包含改为排除：其余字段均合法且 height=0.8 的模型会被拒绝，直接违反高度范围 [0.8, 1.2]；现有通过记录未覆盖此反例。\",\"action\":\"恢复包含下界的比较，并对真实验证器添加 height=0.8、其余字段合法的用例，断言通过。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14667, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 157, "reasoning_output_tokens": 37}}

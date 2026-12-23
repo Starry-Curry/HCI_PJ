@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\n  \"file\": \"pipeline.py\",\n  \"line\": 64,\n  \"kind\": \"retry_order\",\n  \"risk\": \"high\",\n  \"reason\": \"第 64 行会跳过末次失败。若第 1 次通过、第 2 次失败，代码仍会选中第 1 次，违反以末次结果为准的发布契约。现有证据仅覆盖先失败后通过。\",\n  \"action\": \"用第 1 次通过、第 2 次失败的历史运行发布流程，断言选中第 2 次且阻止发布。\"\n}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15128, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 245, "reasoning_output_tokens": 104}}

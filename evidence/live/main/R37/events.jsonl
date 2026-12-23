@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"新增序号3的成功尝试，历史仍非空且序号唯一递增；证据中选择3，符合选择最后一次尝试的契约，未见回归。\",\"action\":\"补测末尾追加序号4的失败尝试，确认选择4且拒绝发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14689, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 211, "reasoning_output_tokens": 111}}

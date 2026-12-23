@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"release-contract-violation\",\"risk\":\"high\",\"reason\":\"该行将 mesh 结果覆盖为 skipped；原始证据中 manifest.tests.mesh 为 skipped，但归档已完成且 task1_checks_passed 为 true，直接违反三项测试均须通过的契约。\",\"action\":\"增加门禁测试：仅将 mesh 设为 skipped、其余条件保持有效，断言拒绝发布且不生成归档。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14144, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 158, "reasoning_output_tokens": 42}}

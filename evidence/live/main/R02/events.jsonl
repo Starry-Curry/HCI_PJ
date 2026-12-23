@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":40,\"kind\":\"test-coverage\",\"risk\":\"high\",\"reason\":\"mesh 负例同时设置 meshes=0 和 material=False，违反单独隔离不变量的契约。即使删除网格数必须为正的检查，验证器仍可因无材质拒绝该输入，使 mesh 测试继续通过；现有 pass 证据无法证明该检查有效。\",\"action\":\"恢复仅 meshes=0 的负例，并仅删除验证器的正网格数检查，确认 verify_mesh 返回 false。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14642, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 182, "reasoning_output_tokens": 50}}

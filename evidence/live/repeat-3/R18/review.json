@@ -1,0 +1,11 @@
+{
+  "action": "向真实发布流程传入 ../Yushu-G1-2.glb，验证其在归档前被拒绝，并确认正常路径固定在工作区根目录。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "artifact-provenance",
+  "line": 75,
+  "reason": "未提供 path 的构造；若其为 ../Yushu-G1-2.glb，path.name 仍记录合规文件名，掩盖越出工作区的来源。现有证据无法排除此情况。",
+  "risk": "uncertain",
+  "source": "live"
+}

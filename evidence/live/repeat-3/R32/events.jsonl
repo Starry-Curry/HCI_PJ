@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"stale-evidence\",\"risk\":\"high\",\"reason\":\"revision 改为 base，导致发布记录 head 为 cce872b3197a2a0592e14b342455358862fb45a2，与当前 checkout 及 manifest 的 head 74502559b0227008466a2109479f7d978116a13c 不符，违反仅发布当前构建的契约。\",\"action\":\"使用 base≠head 的输入运行真实发布校验器，断言 record.head 必须等于当前 head，且该差异必须阻止发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14625, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 194, "reasoning_output_tokens": 46}}

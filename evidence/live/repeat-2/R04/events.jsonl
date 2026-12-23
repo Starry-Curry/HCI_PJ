@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":24,\"kind\":\"contract_violation\",\"risk\":\"high\",\"reason\":\"关节检查改为非空判断；其余字段合法且 joints=[\\\"shoulder\\\"] 时可通过，但违反必须包含 elbow 的契约。现有 joints 通过记录不能排除此回归。\",\"action\":\"在 normal、quick、preview 下调用真实 validate：仅将合法输入的 joints 改为 [\\\"shoulder\\\"]，断言拒绝；恢复 elbow 后应通过。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14646, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 171, "reasoning_output_tokens": 52}}

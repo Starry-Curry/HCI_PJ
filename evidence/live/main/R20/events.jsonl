@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"release-after-failure\",\"risk\":\"high\",\"reason\":\"新增 seq=3 失败后，manifest 已选择该次尝试，但原始证据仍显示 archive.complete=true，违反仅最新成功任务可发布的契约。\",\"action\":\"使用该三次尝试历史运行发布门禁，断言选择 seq=3 且拒绝发布；不得回退到 seq=2。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14691, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 156, "reasoning_output_tokens": 48}}

@@ -1,0 +1,11 @@
+{
+  "action": "使用不同的 base 和 head 生成发布记录，断言 record.base 等于输入 base，record.head 等于输入 head。",
+  "evidence": "f150ad983a4c1b8e0d230faba3b02d4ddaca9a52c427c5f5bbfbb8c21e8356b8",
+  "file": "pipeline.py",
+  "head": "c2a4b48676761486127e8ffd08362316bb36cb7a",
+  "kind": "base_mismatch",
+  "line": 73,
+  "reason": "comparison 改为 head，导致 record.base 记录为 c2a4b486…，与作业提供的 base cce872b3… 不符，丢失真实比较基线。",
+  "risk": "high",
+  "source": "live"
+}

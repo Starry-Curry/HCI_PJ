@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":25,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"对字符串 parent，单元素集合成员判断与原等值判断等价；原始证据中的构建、归档摘要及最新通过记录一致，未见该改动违反契约。\",\"action\":\"在三个 profile 下调用真实 validator，验证 parent='body' 通过，且仅改为 'arm' 时失败。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14678, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 165, "reasoning_output_tokens": 58}}

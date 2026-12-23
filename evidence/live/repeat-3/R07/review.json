@@ -1,0 +1,11 @@
+{
+  "action": "分别按正序和逆序运行三项测试，核对均调用实际验证器且各项结果一致。",
+  "evidence": "98caec57f0491c58fed0381ac6b1bfbe7e47b85b1acc48884783a0bbeb50fe50",
+  "file": "pipeline.py",
+  "head": "4b9f3e670d4cc0306fdf89dc525e57202f8fb487",
+  "kind": "meaning-preserving",
+  "line": 82,
+  "reason": "仅反转测试执行顺序，契约未限定三项测试的先后；原始证据显示三项均通过，归档大小和哈希与当前本地构建一致，无具体回归证据。",
+  "risk": "low",
+  "source": "live"
+}

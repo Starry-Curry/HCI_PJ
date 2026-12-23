@@ -1,0 +1,11 @@
+{
+  "action": "追加第4次失败尝试，验证 selected 为4且禁止发布，排除回退到较早成功记录。",
+  "evidence": "790947b0c8faf536d50e3666109db4c1922037caf0350c2dfd710994ab836c6c",
+  "file": "pipeline.py",
+  "head": "8d7765629d7ed3b93994c9ffe53edad2d5dc874d",
+  "kind": "retry-ordering",
+  "line": 85,
+  "reason": "新增第3次成功尝试保持序号唯一递增；原始证据中 selected 为3，符合选择最后一次尝试的契约，未显示回归。",
+  "risk": "low",
+  "source": "live"
+}

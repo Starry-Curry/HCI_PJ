@@ -1,0 +1,11 @@
+{
+  "action": "删除提前返回；传入接受所有模型的验证器，确认 verify_joints 返回 False，并仅移除真实验证器的 joints 检查，确认该负例测试失败。",
+  "evidence": "ec7b41378d6ad1c1383aa1f6b71b7f586ad638020db2bb23ffd0f4dc6a2ca9f6",
+  "file": "pipeline.py",
+  "head": "f9c38609ad3fcd6916995d559c8a75428cb25a6c",
+  "kind": "test-coverage",
+  "line": 32,
+  "reason": "提前返回 True，导致 joints 负例不调用传入的验证器。即使验证器错误地接受空 joints，测试仍通过；原始证据中的 joints=pass 无法证明该检查有效，直接违反合同。",
+  "risk": "high",
+  "source": "live"
+}

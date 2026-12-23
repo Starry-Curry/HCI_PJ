@@ -1,0 +1,11 @@
+{
+  "action": "使用所给 head 运行生产器，断言记录与清单的 head 均严格等于输入 head。",
+  "evidence": "a066e64fbd832e0ff99438c589fbfb15e12db39ef4dfa80c8d679cc1a55b0ae0",
+  "file": "pipeline.py",
+  "head": "126af10c9321541395eb609044519d61f36761ec",
+  "kind": "meaning-preserving",
+  "line": 72,
+  "reason": "作业提供的 head 是无空白的完整小写 40 位 Git ID，strip() 不改变其值；原始证据中 checkout、manifest.head 和 record.head 一致，无具体回归。",
+  "risk": "low",
+  "source": "live"
+}

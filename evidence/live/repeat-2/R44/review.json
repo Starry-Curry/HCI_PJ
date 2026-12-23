@@ -1,0 +1,11 @@
+{
+  "action": "仅移除网格数必须为正的检查，确认 verify_mesh 对真实验证器返回失败。",
+  "evidence": "2e95463a4daebf090c23d6b548780dc172e5eeefae744da0b06642ee75235b2a",
+  "file": "pipeline.py",
+  "head": "d68423f8a2cbda62c1fd0d699f5d8e9938674c6e",
+  "kind": "meaning-preserving",
+  "line": 40,
+  "reason": "int(False) 是整数 0；新旧构造均仅将默认模型的 meshes 设为 0，未引入其他无效字段，未见覆盖退化。",
+  "risk": "low",
+  "source": "live"
+}

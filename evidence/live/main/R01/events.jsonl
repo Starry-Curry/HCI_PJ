@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":73,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"契约保证 base 为小写40位 Git ID；证据中的 base 已为小写，lower() 不改变其值，记录亦一致。\",\"action\":\"传入契约允许的小写40位 base，断言记录中的 base 与输入完全相同。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14646, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 142, "reasoning_output_tokens": 50}}

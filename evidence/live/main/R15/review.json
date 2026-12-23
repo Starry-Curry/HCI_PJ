@@ -1,0 +1,11 @@
+{
+  "action": "对真实验证器在三个 profile 下分别输入 True、False、空字符串和非空字符串，核对修改前后结果一致。",
+  "evidence": "482de51ed5bbc4bc69ba399a7408034595fd3731d0f4aa179330cc13a2af8a06",
+  "file": "pipeline.py",
+  "head": "dbfd1f3e697d55e8c6cbe200ed8f345ab4c85ebe",
+  "kind": "meaning-preserving",
+  "line": 27,
+  "reason": "原返回值已由 all 转为真值判断；quick 提前调用 bool 不改变结果。例如 material 为 True、False 或非空字符串时，新旧结果分别一致。原始证据未显示发布契约回归。",
+  "risk": "low",
+  "source": "live"
+}

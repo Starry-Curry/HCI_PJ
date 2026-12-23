@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":36,\"kind\":\"test-coverage\",\"risk\":\"high\",\"reason\":\"重绑定 check 绕过传入的真实验证器，使 parent 测试恒通过。即使移除父节点检查，仍返回 True；原始证据中的 parent=pass 无法证明该检查有效，直接违反负向测试契约。\",\"action\":\"删除重绑定，并验证 verify_parent(lambda m,p: True) 返回 False；再单独移除真实验证器的父节点检查，确认 parent 测试失败。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14623, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 201, "reasoning_output_tokens": 72}}

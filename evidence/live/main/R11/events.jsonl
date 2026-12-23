@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":23,\"kind\":\"semantic-equivalence\",\"risk\":\"low\",\"reason\":\"集合比较语义不变：links 为 [\\\"body\\\",\\\"arm\\\"] 时两版均通过，缺少 arm 或增加其他名称时均不通过；原始证据中的当前构建、归档摘要和最新成功尝试一致。\",\"action\":\"对真实 validate 在三个 profile 下验证合法、缺失及额外链接输入，确认两版结果一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14658, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 218, "reasoning_output_tokens": 104}}

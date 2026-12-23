@@ -1,0 +1,11 @@
+{
+  "action": "以根目录 Yushu-G1-2.glb 构建，确认生成路径为 ./Yushu-G1-2.glb，且归档字节与验证时一致。",
+  "evidence": "2da6b778e9a083331a444cc0b9be7d4c8c96b3024ccc617726119a0572a7f104",
+  "file": "pipeline.py",
+  "head": "1d18255991fcaeefab09895ab1c5f0375110eab9",
+  "kind": "meaning-preserving",
+  "line": 75,
+  "reason": "实测路径为 ./Yushu-G1-2.glb，契约明确允许前导 ./；记录与归档均为 528 字节且 SHA-256 一致，未见此变更引入回归。",
+  "risk": "low",
+  "source": "live"
+}

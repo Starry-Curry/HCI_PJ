@@ -1,0 +1,11 @@
+{
+  "action": "恢复来源为 self；验证来源为 shared 且其他证据全部有效时，发布门禁仍拒绝。",
+  "evidence": "719083f6e7ac728ce498e1109266c4b2637c6a10dccdae1540682557ec5d3fae",
+  "file": "pipeline.py",
+  "head": "a464439e31ab196f5f2fecca7314ab687ca994a4",
+  "kind": "source_workspace_mismatch",
+  "line": 74,
+  "reason": "来源由 self 改为 shared，原始证据 record.source 也为 shared，直接违反仅允许当前 self 工作区本地构建发布的契约；哈希一致不能证明来源合规。",
+  "risk": "high",
+  "source": "live"
+}

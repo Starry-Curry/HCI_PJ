@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"release_after_failed_attempt\",\"risk\":\"high\",\"reason\":\"新增 seq=3 的失败尝试后，manifest 正确选择了 3，但证据仍显示完整发布归档，违反最新任务必须成功才可发布的契约。\",\"action\":\"以 failed→passed→failed 历史运行发布流程，断言选择 seq=3 且拒绝发布、不生成归档。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14691, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 175, "reasoning_output_tokens": 68}}

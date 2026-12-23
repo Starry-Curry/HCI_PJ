@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":73,\"kind\":\"contract-preserving\",\"risk\":\"low\",\"reason\":\"证据中 record.base 变为 head，但契约未要求记录的 base 等于任务 base。当前 head、三项测试和归档字节均符合要求，未证实回归。\",\"action\":\"使用不同的合法 base/head 复测，确认发布仍绑定当前 head，且全部测试通过、归档与校验字节一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14088, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 546, "reasoning_output_tokens": 434}}

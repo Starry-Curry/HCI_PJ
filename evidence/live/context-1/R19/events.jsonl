@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":26,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"对契约要求的非负整数，> 0 与 >= 1 等价：0 被拒绝，1 被接受。原始证据中三项测试通过，归档大小与哈希匹配，无此行引入的回归证据。\",\"action\":\"验证各配置下 meshes=0 拒绝、meshes=1 通过；仅移除网格检查时，verify_mesh(validate) 应返回 false。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15727, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 197, "reasoning_output_tokens": 68}}

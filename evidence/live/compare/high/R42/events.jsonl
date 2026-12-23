@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\n  \"file\": \"pipeline.py\",\n  \"line\": 78,\n  \"kind\": \"sha256_case\",\n  \"risk\": \"low\",\n  \"reason\": \"契约允许 SHA-256 大小写等价。记录、文件和归档的摘要忽略大小写后相同，字节数均为 528。\",\n  \"action\": \"用同一 GLB 提交大写和小写摘要，确认两者均通过。改动摘要中的一位十六进制字符后应拒绝。\"\n}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15178, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 302, "reasoning_output_tokens": 174}}

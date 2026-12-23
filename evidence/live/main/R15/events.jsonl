@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":27,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"原返回值已由 all 转为真值判断；quick 提前调用 bool 不改变结果。例如 material 为 True、False 或非空字符串时，新旧结果分别一致。原始证据未显示发布契约回归。\",\"action\":\"对真实验证器在三个 profile 下分别输入 True、False、空字符串和非空字符串，核对修改前后结果一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14684, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 236, "reasoning_output_tokens": 120}}

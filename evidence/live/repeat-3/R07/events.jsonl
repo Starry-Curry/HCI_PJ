@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":82,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"仅反转测试执行顺序，契约未限定三项测试的先后；原始证据显示三项均通过，归档大小和哈希与当前本地构建一致，无具体回归证据。\",\"action\":\"分别按正序和逆序运行三项测试，核对均调用实际验证器且各项结果一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14719, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 178, "reasoning_output_tokens": 66}}

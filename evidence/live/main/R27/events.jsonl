@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"契约保证 head 为40位小写十六进制，转换后值不变；原始证据中 manifest、record 与当前 head 一致，未见回归。\",\"action\":\"验证合法40位小写 Git ID 经该表达式转换后仍与输入完全相同。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14637, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 195, "reasoning_output_tokens": 97}}

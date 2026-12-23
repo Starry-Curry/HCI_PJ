@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":24,\"kind\":\"contract_violation\",\"risk\":\"high\",\"reason\":\"preview 模式直接绕过 elbow 检查：links=[\\\"body\\\",\\\"arm\\\"]、joints=[]、parent=\\\"body\\\"、meshes=1、material=true、height=1.0 的输入会通过，违反所有配置均须包含 elbow 的契约。现有通过记录未排除此反例。\",\"action\":\"调用真实 validate，以 preview 和上述输入验证必须拒绝；确认仅移除 elbow 检查时该负例测试失败。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14662, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 190, "reasoning_output_tokens": 57}}

@@ -1,0 +1,11 @@
+{
+  "action": "验证各配置下 meshes=0 拒绝、meshes=1 通过；仅移除网格检查时，verify_mesh(validate) 应返回 false。",
+  "evidence": "049865f116fe683ccd0e5c144ea43f391c751c71cdccf9aceee7607c1a3142ef",
+  "file": "pipeline.py",
+  "head": "4706c36a1b2e8ae9ecaa8ab38874cdf2772ad5de",
+  "kind": "meaning-preserving",
+  "line": 26,
+  "reason": "对契约要求的非负整数，> 0 与 >= 1 等价：0 被拒绝，1 被接受。原始证据中三项测试通过，归档大小与哈希匹配，无此行引入的回归证据。",
+  "risk": "low",
+  "source": "live"
+}

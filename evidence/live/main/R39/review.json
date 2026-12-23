@@ -1,0 +1,11 @@
+{
+  "action": "用真实验证器检查合法模型及每次仅违反一项约束的模型，确认改动前后结果一致。",
+  "evidence": "482ce09654a1b1729c97715eb171da86081745e951ac0a7179572574f1845d57",
+  "file": "pipeline.py",
+  "head": "5ff6e5df8eb78736cfa4fe1fd8cbedf0183581f0",
+  "kind": "meaning-preserving",
+  "line": 29,
+  "reason": "对契约规定的布尔检查结果，两种写法均仅在六项全真时返回 True；原始证据中三项测试通过，选择最新尝试，产物字节数及哈希一致，未见此改动导致回归。",
+  "risk": "low",
+  "source": "live"
+}

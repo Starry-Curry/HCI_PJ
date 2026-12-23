@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":74,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"ws 固定为 root / \\\"workspaces/self\\\"，因此 ws.name 恒为 \\\"self\\\"，与原值等价；原始证据的 source 也是 \\\"self\\\"，归档大小及哈希与验证记录一致。\",\"action\":\"以不同根目录调用 publish，确认记录的 source 始终为 \\\"self\\\"。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15175, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 170, "reasoning_output_tokens": 63}}

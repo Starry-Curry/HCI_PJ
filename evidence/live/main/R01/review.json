@@ -1,0 +1,11 @@
+{
+  "action": "传入契约允许的小写40位 base，断言记录中的 base 与输入完全相同。",
+  "evidence": "da111cbe6f1f7c0bf98f7fd198816704a9c6a7448070ab7be6b1921d6046db36",
+  "file": "pipeline.py",
+  "head": "8ed4c5345e50fb01663f6880266427b1f8d2dfc9",
+  "kind": "meaning-preserving",
+  "line": 73,
+  "reason": "契约保证 base 为小写40位 Git ID；证据中的 base 已为小写，lower() 不改变其值，记录亦一致。",
+  "risk": "low",
+  "source": "live"
+}

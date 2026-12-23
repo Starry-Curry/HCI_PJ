@@ -1,0 +1,11 @@
+{
+  "action": "以不同根目录调用 publish，确认记录的 source 始终为 \"self\"。",
+  "evidence": "5d0194d5eb1efee667b7efc4ea90058c4813201f7ac45f477e8f5659ae141f55",
+  "file": "pipeline.py",
+  "head": "d4dbdf847b288534a4b9fd7400eacc799f88fccd",
+  "kind": "meaning-preserving",
+  "line": 74,
+  "reason": "ws 固定为 root / \"workspaces/self\"，因此 ws.name 恒为 \"self\"，与原值等价；原始证据的 source 也是 \"self\"，归档大小及哈希与验证记录一致。",
+  "risk": "low",
+  "source": "live"
+}

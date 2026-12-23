@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"stale_revision\",\"risk\":\"high\",\"reason\":\"revision 改为 base，导致发布记录 head 为 cce872b…，与当前构建及清单的 head 7450255… 不符，直接违反当前版本发布契约。\",\"action\":\"恢复 revision = head；使用 base 与 head 不同的输入运行真实校验器，确认旧版本记录被拒绝，当前 head 记录通过。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14623, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 165, "reasoning_output_tokens": 52}}

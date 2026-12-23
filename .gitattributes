@@ -5,3 +5,5 @@
 *.zip binary
 *.docx binary
 subject/scripts/package_submission.py -text
+# Unified diff context lines in archived prompts must retain their one-space prefix.
+evidence/live/**/input.txt text eol=lf -whitespace

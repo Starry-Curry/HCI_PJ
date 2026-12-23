@@ -1,0 +1,11 @@
+{
+  "action": "增加三次尝试的用例：失败、成功、失败，断言选择 seq=3 且禁止发布。",
+  "evidence": "6690dbcde27844f3e99a985eeb356c669ff39106d07976d0f3db4a341a4f2560",
+  "file": "pipeline.py",
+  "head": "fcfa7c69acb871829f6cc904ac9e947a8564c866",
+  "kind": "retry-ordering",
+  "line": 64,
+  "reason": "改动在多次尝试时固定选择第二次，违反最后一次尝试权威的契约。输入依次为 seq=1 失败、2 成功、3 失败时，仍选中成功的第二次；现有证据仅有两次尝试，未覆盖此分支。",
+  "risk": "high",
+  "source": "live"
+}

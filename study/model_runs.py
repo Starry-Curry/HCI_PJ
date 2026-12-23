@@ -1,5 +1,5 @@
 """Schedule explicit external model runs, separate from offline evidence."""
-import argparse,random,threading
+import argparse,random,threading,subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from gate.reviewer import live,load,save
@@ -54,7 +54,7 @@ def main():
             try:
                 live(folder,dest,*profiles[pr])
                 return
-            except (RuntimeError,ValueError,TimeoutError) as exc:
+            except (RuntimeError,ValueError,TimeoutError,subprocess.TimeoutExpired) as exc:
                 print("Incomplete",key,type(exc).__name__,str(exc)[:90],flush=True)
                 if attempt or archived.exists():raise
                 archived.parent.mkdir(parents=True,exist_ok=True)

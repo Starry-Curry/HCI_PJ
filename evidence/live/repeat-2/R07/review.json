@@ -1,0 +1,11 @@
+{
+  "action": "记录实际调用，确认 mesh、joints、parent 各执行一次且全部通过。",
+  "evidence": "98caec57f0491c58fed0381ac6b1bfbe7e47b85b1acc48884783a0bbeb50fe50",
+  "file": "pipeline.py",
+  "head": "4b9f3e670d4cc0306fdf89dc525e57202f8fb487",
+  "kind": "test-order",
+  "line": 82,
+  "reason": "仅反转测试执行顺序，未减少测试；契约未规定三项测试的执行顺序，原始证据中三项均通过，无具体回归证据。",
+  "risk": "low",
+  "source": "live"
+}

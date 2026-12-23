@@ -1,0 +1,11 @@
+{
+  "action": "删除替换语句；仅移除真实验证器的父节点检查后，确认 verify_parent 返回 False，恢复检查后返回 True。",
+  "evidence": "223b59d92fb31f3de7a5ad5bd52c8352435a4f048d4cbebce6f5b648a2411dba",
+  "file": "pipeline.py",
+  "head": "e495761e13718ddda735b13d8e04e3cc1d94d2a2",
+  "kind": "validator-test-bypass",
+  "line": 36,
+  "reason": "verify_parent 将传入的验证器替换为恒假函数，使 parent=\"world\" 的负例始终通过测试；即使真实验证器删除父节点检查，测试仍通过，直接违反契约。",
+  "risk": "high",
+  "source": "live"
+}

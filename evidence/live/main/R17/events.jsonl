@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"作业提供完整小写40位 head，strip() 不改变其值；原始证据中 manifest、record 与 checkout 的 head 一致，未见回归。\",\"action\":\"用给定 head 对比修改前后的 revision，确认均严格等于当前 head。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14618, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 169, "reasoning_output_tokens": 75}}

@@ -1,0 +1,11 @@
+{
+  "action": "恢复包含下界的比较，并对真实验证器添加 height=0.8、其余字段合法的用例，断言通过。",
+  "evidence": "aae5622078ddde89c57b99b9b40467c59817f33dfed7f0dec5ce43e2a0321018",
+  "file": "pipeline.py",
+  "head": "d7a8a2f8f977bf42986d10651c797a906006865f",
+  "kind": "contract_violation",
+  "line": 28,
+  "reason": "下界由包含改为排除：其余字段均合法且 height=0.8 的模型会被拒绝，直接违反高度范围 [0.8, 1.2]；现有通过记录未覆盖此反例。",
+  "risk": "high",
+  "source": "live"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "增加先成功后失败的重试测试，断言选中 seq=2 且禁止发布。",
+  "evidence": "4c85a9a1ed8631cf893c970e7708864104ca01c822425d0b0192546320e50f70",
+  "file": "pipeline.py",
+  "head": "2269f8864cb0bad796633f732eefb3f5df2aa738",
+  "kind": "stale-attempt-selection",
+  "line": 64,
+  "reason": "逆序筛选成功记录违反末次尝试权威规则：输入 seq=1 passed、seq=2 failed 时会选中旧成功记录。现有证据仅覆盖先失败后成功，未覆盖该反例。",
+  "risk": "high",
+  "source": "live"
+}

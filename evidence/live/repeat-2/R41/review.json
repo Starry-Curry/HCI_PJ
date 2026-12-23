@@ -1,0 +1,11 @@
+{
+  "action": "以 base≠head 的输入测试真实发布校验：要求 record.base 等于作业 base，并拒绝将其替换为 head 的记录。",
+  "evidence": "f150ad983a4c1b8e0d230faba3b02d4ddaca9a52c427c5f5bbfbb8c21e8356b8",
+  "file": "pipeline.py",
+  "head": "c2a4b48676761486127e8ffd08362316bb36cb7a",
+  "kind": "release_base_mismatch",
+  "line": 73,
+  "reason": "comparison 从 base 改为 head，导致证据中 record.base 为 c2a4b48676761486127e8ffd08362316bb36cb7a，与作业提供的 base cce872b3197a2a0592e14b342455358862fb45a2 不符，发布记录使用了错误基线。",
+  "risk": "high",
+  "source": "live"
+}

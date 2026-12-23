@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":29,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"对契约规定的布尔检查结果，两种写法均仅在六项全真时返回 True；原始证据中三项测试通过，选择最新尝试，产物字节数及哈希一致，未见此改动导致回归。\",\"action\":\"用真实验证器检查合法模型及每次仅违反一项约束的模型，确认改动前后结果一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14675, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 235, "reasoning_output_tokens": 112}}

@@ -1,0 +1,11 @@
+{
+  "action": "仅移除验证器的 parent 检查，确认 verify_parent 返回 false，以验证该负例独立覆盖父节点约束。",
+  "evidence": "7f93619a704df452d3b2fb59af263ec5c1bd0add6f68fa2bf46c556cd3d31fcd",
+  "file": "pipeline.py",
+  "head": "e17cdd37d7fd6975b2038425e79f4445baa7e9be",
+  "kind": "meaning-preserving",
+  "line": 36,
+  "reason": "将默认模型的 parent 改为 ground，与原来的 world 一样违反 parent 必须为 body 的约束；其余默认字段保持一致，现有证据未显示覆盖退化。",
+  "risk": "low",
+  "source": "live"
+}

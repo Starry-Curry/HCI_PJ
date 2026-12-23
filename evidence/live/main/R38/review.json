@@ -1,0 +1,11 @@
+{
+  "action": "移除校验后的重写；增加回归检查：校验后替换为同大小的不同字节，发布必须失败，并核对归档 SHA-256 与校验记录一致。",
+  "evidence": "15d2b1ec5d28a144258f2d80b6bd1e02c61885578eb5e020428b89db1c8af805",
+  "file": "pipeline.py",
+  "head": "19818c30ff214e311db6635358df6d80e7246dd5",
+  "kind": "artifact-substitution",
+  "line": 81,
+  "reason": "该行在记录校验结果后重写 GLB；记录 SHA-256 为 80970cb8…abcb7e，归档为 bac17d34…875b2，证明发布字节与校验时不同，违反契约。",
+  "risk": "high",
+  "source": "live"
+}

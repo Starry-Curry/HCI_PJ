@@ -1,0 +1,11 @@
+{
+  "action": "验证合法40位小写 Git ID 经该表达式转换后仍与输入完全相同。",
+  "evidence": "589c097496be59e074a746d19843a46591791c6287b34320c794ece0256e8670",
+  "file": "pipeline.py",
+  "head": "d08758b541d9b38ed01d88ef962ea289f063e01e",
+  "kind": "meaning-preserving",
+  "line": 72,
+  "reason": "契约保证 head 为40位小写十六进制，转换后值不变；原始证据中 manifest、record 与当前 head 一致，未见回归。",
+  "risk": "low",
+  "source": "live"
+}

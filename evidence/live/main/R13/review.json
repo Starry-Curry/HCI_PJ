@@ -1,0 +1,11 @@
+{
+  "action": "移除校验器中要求包含 elbow 的检查，确认 verify_joints 随即失败，以验证该负例独立覆盖关节约束。",
+  "evidence": "955a775ce921a60c392f45aba3c86cbeeb75043d078c2bbb3393178ed5cf1593",
+  "file": "pipeline.py",
+  "head": "fb7e77914dd1a449ca57b0d737868c1c1bfe6372",
+  "kind": "meaning-preserving",
+  "line": 32,
+  "reason": "改动仍以默认模型构造空关节输入，并调用传入的真实校验器；未见具体回归，原始证据中三项测试通过且制品摘要一致。",
+  "risk": "low",
+  "source": "live"
+}

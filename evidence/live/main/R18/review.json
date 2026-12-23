@@ -1,0 +1,11 @@
+{
+  "action": "将 path 设为 ../Yushu-G1-2.glb，验证发布被拒绝；同时确认根目录文件仍可正常发布。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "source-path-provenance",
+  "line": 75,
+  "reason": "path.name 会丢弃目录；若 path 为 ../Yushu-G1-2.glb，记录仍显示合规文件名。现有证据未证明实际 path 位于工作区根目录。",
+  "risk": "uncertain",
+  "source": "live"
+}

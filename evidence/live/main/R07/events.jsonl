@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":82,\"kind\":\"test-order\",\"risk\":\"low\",\"reason\":\"反转 TESTS 仅改变执行顺序；契约未规定测试顺序，原始证据中 mesh、joints、parent 均通过，无覆盖丢失证据。\",\"action\":\"分别按正序和逆序调用真实验证器，确认三项测试均执行且结果一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14721, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 181, "reasoning_output_tokens": 81}}

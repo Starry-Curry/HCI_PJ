@@ -1,0 +1,11 @@
+{
+  "action": "使用该三次尝试历史运行发布门禁，断言选择 seq=3 且拒绝发布；不得回退到 seq=2。",
+  "evidence": "86ee43e252a14d9ddd032fe8e412e0cc61e22a5d555d0e503c0d5da49c6d468a",
+  "file": "pipeline.py",
+  "head": "9ba26b1b01484a70036f96be74e8fd4bb92a5633",
+  "kind": "release-after-failure",
+  "line": 85,
+  "reason": "新增 seq=3 失败后，manifest 已选择该次尝试，但原始证据仍显示 archive.complete=true，违反仅最新成功任务可发布的契约。",
+  "risk": "high",
+  "source": "live"
+}

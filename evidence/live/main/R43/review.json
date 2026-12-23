@@ -1,0 +1,11 @@
+{
+  "action": "令 payload 与根目录 GLB 等长但内容不同，运行真实发布流程，确认拒绝发布，或证明验证、计量及归档始终使用同一份字节。",
+  "evidence": "407b9b0a7d5af707eaeb1048ca3383485188ff91f4f595a73f97417e20b9af5e",
+  "file": "pipeline.py",
+  "head": "7a9e3c6a4f55c20a0aaa441b5b9af802816b4825",
+  "kind": "artifact_identity",
+  "line": 78,
+  "reason": "本次记录与归档哈希一致，但未提供 payload 与受检根目录 GLB 相同的依据；若两者等长但内容不同，此行会记录另一份内容的哈希。",
+  "risk": "uncertain",
+  "source": "live"
+}

@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":26,\"kind\":\"validation-regression\",\"risk\":\"high\",\"reason\":\"默认模型仅将 meshes 改为 0.5 时，旧条件拒绝，新条件接受，直接违反网格数必须为非负整数的契约；现有 meshes=0 测试无法发现此回归。\",\"action\":\"对 normal、quick、preview 分别调用真实 validate(Model(meshes=0.5), profile)，断言均返回 False。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15187, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 258, "reasoning_output_tokens": 143}}

@@ -1,0 +1,11 @@
+{
+  "action": "用所给 head 运行该赋值，断言 revision 与原始 head 完全相等。",
+  "evidence": "a066e64fbd832e0ff99438c589fbfb15e12db39ef4dfa80c8d679cc1a55b0ae0",
+  "file": "pipeline.py",
+  "head": "126af10c9321541395eb609044519d61f36761ec",
+  "kind": "meaning-preserving",
+  "line": 72,
+  "reason": "契约保证 head 为完整小写40位 Git ID；原始证据中的 head 无首尾空白，strip() 不改变其值，且与 manifest、record 和 checkout 一致。",
+  "risk": "low",
+  "source": "live"
+}

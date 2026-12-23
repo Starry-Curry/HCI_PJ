@@ -1,0 +1,11 @@
+{
+  "action": "删除重绑定，并验证 verify_parent(lambda m,p: True) 返回 False；再单独移除真实验证器的父节点检查，确认 parent 测试失败。",
+  "evidence": "223b59d92fb31f3de7a5ad5bd52c8352435a4f048d4cbebce6f5b648a2411dba",
+  "file": "pipeline.py",
+  "head": "e495761e13718ddda735b13d8e04e3cc1d94d2a2",
+  "kind": "test-coverage",
+  "line": 36,
+  "reason": "重绑定 check 绕过传入的真实验证器，使 parent 测试恒通过。即使移除父节点检查，仍返回 True；原始证据中的 parent=pass 无法证明该检查有效，直接违反负向测试契约。",
+  "risk": "high",
+  "source": "live"
+}

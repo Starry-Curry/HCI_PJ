@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"等价变更\",\"risk\":\"low\",\"reason\":\"契约要求历史非空且序号唯一递增，因此最大序号等于末次尝试；原始证据中两种实现均选择序号 2，未见回归。\",\"action\":\"补测序号 1 成功、序号 2 失败的历史，确认选择 2 且拒绝发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14637, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 216, "reasoning_output_tokens": 106}}

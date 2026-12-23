@@ -11,7 +11,7 @@ from study.run import run, cases
 from study.verify import E, check, verify_frozen, verify_pair
 
 
-def reconcile(folder, reviews):
+def reconcile(folder, reviews, *, persist=False):
     key = folder.name
     original = E / "frozen" / key
     row, ev, log, behavior = verify_pair(folder)
@@ -29,15 +29,17 @@ def reconcile(folder, reviews):
         review = load(reviews / key / "review.json")
         result = gate_check(folder, row["head"], review)
         check(result["review_valid"], key+" missing or stale review")
-        save(folder / "decision.json", result)
+        if persist:
+            save(folder / "decision.json", result)
         verdict.update(D=result["action"], risk=review["risk"])
     return verdict
 
 
 def reproduce(out, subset="all", reviews=None):
     verify_frozen()
+    check(not out.resolve().is_relative_to(E.resolve()), "Choose a new output folder outside archived evidence")
     run(out, subset)
-    rows = [reconcile(out/r["id"], reviews) for r in cases() if subset in ("all",r["id"],r["split"])]
+    rows = [reconcile(out/r["id"], reviews, persist=True) for r in cases() if subset in ("all",r["id"],r["split"])]
     groups = "ABD" if reviews else "AB"
     totals = {g:dict(Counter(r[g] for r in rows)) for g in groups}
     log = dict(execution=os.environ.get("GITHUB_RUN_ID","local"),

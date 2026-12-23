@@ -1,0 +1,11 @@
+{
+  "action": "记录排序前后的测试调用，确认两者均调用全部三个真实测试各一次，且结果一致。",
+  "evidence": "3c36e0afcb44616f5e66284ddb68c283bc60faec55d3944517c6b9d8ce1f758b",
+  "file": "pipeline.py",
+  "head": "765180cee893b1c1c61efe71f7a225f6c402a272",
+  "kind": "test-order",
+  "line": 82,
+  "reason": "排序仅改变测试执行顺序，未删减测试；原始证据中 mesh、joints、parent 均通过，契约未规定三者顺序。未见该改动导致的回归。",
+  "risk": "low",
+  "source": "live"
+}

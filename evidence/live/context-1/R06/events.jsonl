@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":74,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"ws 固定为 root / \\\"workspaces/self\\\"，ws.name 等于原值 \\\"self\\\"；原始证据中 source 也为 \\\"self\\\"，未发现此变更引入回归。\",\"action\":\"下一测试：更换构建根目录，确认生成记录的 source 仍为 \\\"self\\\"。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 15715, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 221, "reasoning_output_tokens": 116}}

@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"契约保证 head 为完整小写40位 Git ID；原始证据中的 head 无首尾空白，strip() 不改变其值，且与 manifest、record 和 checkout 一致。\",\"action\":\"用所给 head 运行该赋值，断言 revision 与原始 head 完全相等。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14618, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 173, "reasoning_output_tokens": 71}}

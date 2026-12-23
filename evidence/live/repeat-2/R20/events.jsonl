@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":85,\"kind\":\"retry_release\",\"risk\":\"high\",\"reason\":\"新增第3次失败后，manifest 已选择 seq=3，但证据仍显示归档完成，违反最新尝试失败时不得发布的契约。\",\"action\":\"保留该重试序列，验证 selected=3 且发布被阻止；不得回退使用 seq=2 的成功结果。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14693, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 180, "reasoning_output_tokens": 79}}

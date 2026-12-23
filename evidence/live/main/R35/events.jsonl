@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"retry-ordering\",\"risk\":\"high\",\"reason\":\"改动在多次尝试时固定选择第二次，违反最后一次尝试权威的契约。输入依次为 seq=1 失败、2 成功、3 失败时，仍选中成功的第二次；现有证据仅有两次尝试，未覆盖此分支。\",\"action\":\"增加三次尝试的用例：失败、成功、失败，断言选择 seq=3 且禁止发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14640, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 210, "reasoning_output_tokens": 78}}

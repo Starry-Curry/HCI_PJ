@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":78,\"kind\":\"artifact_identity\",\"risk\":\"uncertain\",\"reason\":\"本次记录与归档哈希一致，但未提供 payload 与受检根目录 GLB 相同的依据；若两者等长但内容不同，此行会记录另一份内容的哈希。\",\"action\":\"令 payload 与根目录 GLB 等长但内容不同，运行真实发布流程，确认拒绝发布，或证明验证、计量及归档始终使用同一份字节。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14698, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 357, "reasoning_output_tokens": 234}}

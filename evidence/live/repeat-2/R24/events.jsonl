@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"retry-ordering\",\"risk\":\"high\",\"reason\":\"改为选择最近成功记录，违反最后一次尝试具有权威性的契约。输入 [{\\\"seq\\\":1,\\\"state\\\":\\\"passed\\\"},{\\\"seq\\\":2,\\\"state\\\":\\\"failed\\\"}] 会错误选择 1；现有证据仅覆盖先失败后成功，未覆盖该分支。\",\"action\":\"增加先成功后失败的历史，断言选择 seq=2 并阻止发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14635, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 164, "reasoning_output_tokens": 42}}

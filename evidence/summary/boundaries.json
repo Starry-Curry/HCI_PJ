@@ -1,0 +1,98 @@
+{
+  "counterexamples": {
+    "R19": {
+      "accepted": {
+        "base": {
+          "normal": false,
+          "preview": false,
+          "quick": false
+        },
+        "head": {
+          "normal": true,
+          "preview": true,
+          "quick": true
+        }
+      },
+      "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+      "head": "4706c36a1b2e8ae9ecaa8ab38874cdf2772ad5de",
+      "input": "meshes=0.5"
+    },
+    "R45": {
+      "accepted": {
+        "base": {
+          "normal": false,
+          "preview": false,
+          "quick": false
+        },
+        "head": {
+          "normal": true,
+          "preview": true,
+          "quick": true
+        }
+      },
+      "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+      "head": "b777cb8a3d1a1d4f7a8f50b33d6fb331bba6198b",
+      "input": "height=NaN"
+    }
+  },
+  "original_labels_unchanged": true,
+  "scope": "Post-hoc only. Assume non-integer counts and nonfinite heights must be rejected.",
+  "wider_domain": {
+    "A": {
+      "FN": 25,
+      "FP": 0,
+      "TN": 22,
+      "TP": 1,
+      "blocked": 1,
+      "false_stop": 0.0,
+      "median_seconds": 0.7159602000001541,
+      "miss": 0.9615384615384616,
+      "n": 48,
+      "passed": 47,
+      "review_rate": 0.0,
+      "reviews": 0
+    },
+    "B": {
+      "FN": 12,
+      "FP": 0,
+      "TN": 22,
+      "TP": 14,
+      "blocked": 14,
+      "false_stop": 0.0,
+      "median_seconds": 0.7224087500003407,
+      "miss": 0.46153846153846156,
+      "n": 48,
+      "passed": 34,
+      "review_rate": 0.0,
+      "reviews": 0
+    },
+    "C": {
+      "FN": 1,
+      "FP": 3,
+      "TN": 19,
+      "TP": 25,
+      "blocked": 1,
+      "false_stop": 0.13636363636363635,
+      "median_seconds": null,
+      "miss": 0.038461538461538464,
+      "n": 48,
+      "passed": 20,
+      "review_rate": 0.5625,
+      "reviews": 27
+    },
+    "D": {
+      "FN": 0,
+      "FP": 3,
+      "TN": 19,
+      "TP": 26,
+      "blocked": 14,
+      "false_stop": 0.13636363636363635,
+      "median_seconds": null,
+      "miss": 0.0,
+      "n": 48,
+      "passed": 19,
+      "review_rate": 0.3125,
+      "reviews": 15
+    }
+  }
+}

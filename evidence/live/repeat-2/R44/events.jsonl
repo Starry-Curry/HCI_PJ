@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":40,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"int(False) 是整数 0；新旧构造均仅将默认模型的 meshes 设为 0，未引入其他无效字段，未见覆盖退化。\",\"action\":\"仅移除网格数必须为正的检查，确认 verify_mesh 对真实验证器返回失败。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14650, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 168, "reasoning_output_tokens": 69}}

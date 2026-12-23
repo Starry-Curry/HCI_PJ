@@ -1,0 +1,274 @@
+{
+  "batches": {
+    "compare/high": {
+      "diagnostics": 2,
+      "median_seconds": 34.92207565000081,
+      "n": 2,
+      "p90_seconds": 36.01138400000127,
+      "risks": {
+        "high": 1,
+        "low": 1
+      },
+      "tokens": {
+        "cached_input_tokens": 0,
+        "input_tokens": 30306,
+        "output_tokens": 547,
+        "reasoning_output_tokens": 278
+      }
+    },
+    "compare/standard": {
+      "diagnostics": 2,
+      "median_seconds": 34.21322855000017,
+      "n": 2,
+      "p90_seconds": 36.0635340000008,
+      "risks": {
+        "high": 1,
+        "low": 1
+      },
+      "tokens": {
+        "cached_input_tokens": 0,
+        "input_tokens": 29322,
+        "output_tokens": 322,
+        "reasoning_output_tokens": 93
+      }
+    },
+    "context-1": {
+      "diagnostics": 3,
+      "median_seconds": 123.6287885999991,
+      "n": 3,
+      "p90_seconds": 124.26299720000134,
+      "risks": {
+        "low": 3
+      },
+      "tokens": {
+        "cached_input_tokens": 38016,
+        "input_tokens": 47163,
+        "output_tokens": 609,
+        "reasoning_output_tokens": 256
+      }
+    },
+    "context-2": {
+      "diagnostics": 3,
+      "median_seconds": 123.62526660000003,
+      "n": 3,
+      "p90_seconds": 127.90394879999985,
+      "risks": {
+        "high": 1,
+        "low": 2
+      },
+      "tokens": {
+        "cached_input_tokens": 33920,
+        "input_tokens": 46077,
+        "output_tokens": 608,
+        "reasoning_output_tokens": 268
+      }
+    },
+    "main": {
+      "diagnostics": 48,
+      "median_seconds": 121.42595490000076,
+      "n": 48,
+      "p90_seconds": 126.91603740000028,
+      "risks": {
+        "high": 24,
+        "low": 21,
+        "uncertain": 3
+      },
+      "tokens": {
+        "cached_input_tokens": 405888,
+        "input_tokens": 701640,
+        "output_tokens": 10688,
+        "reasoning_output_tokens": 5179
+      }
+    },
+    "repeat-2": {
+      "diagnostics": 12,
+      "median_seconds": 122.72028274999957,
+      "n": 12,
+      "p90_seconds": 125.63794330000019,
+      "risks": {
+        "high": 6,
+        "low": 5,
+        "uncertain": 1
+      },
+      "tokens": {
+        "cached_input_tokens": 141824,
+        "input_tokens": 175892,
+        "output_tokens": 2423,
+        "reasoning_output_tokens": 1078
+      }
+    },
+    "repeat-3": {
+      "diagnostics": 12,
+      "median_seconds": 122.9093355999994,
+      "n": 12,
+      "p90_seconds": 127.26359179999963,
+      "risks": {
+        "high": 6,
+        "low": 5,
+        "uncertain": 1
+      },
+      "tokens": {
+        "cached_input_tokens": 131200,
+        "input_tokens": 174812,
+        "output_tokens": 2570,
+        "reasoning_output_tokens": 1187
+      }
+    }
+  },
+  "context": {
+    "R06": {
+      "full": [
+        "low",
+        "low"
+      ],
+      "primary": "uncertain"
+    },
+    "R18": {
+      "full": [
+        "low",
+        "low"
+      ],
+      "primary": "uncertain"
+    },
+    "R19": {
+      "full": [
+        "low",
+        "high"
+      ],
+      "primary": "high"
+    }
+  },
+  "failed": 0,
+  "repeats": {
+    "cases": {
+      "R04": {
+        "risks": [
+          "high",
+          "high",
+          "high"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R07": {
+        "risks": [
+          "low",
+          "low",
+          "low"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R14": {
+        "risks": [
+          "low",
+          "low",
+          "low"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R17": {
+        "risks": [
+          "low",
+          "low",
+          "low"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R18": {
+        "risks": [
+          "uncertain",
+          "uncertain",
+          "uncertain"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R20": {
+        "risks": [
+          "high",
+          "high",
+          "high"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R24": {
+        "risks": [
+          "high",
+          "high",
+          "high"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R25": {
+        "risks": [
+          "high",
+          "high",
+          "high"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R32": {
+        "risks": [
+          "high",
+          "high",
+          "high"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R37": {
+        "risks": [
+          "low",
+          "low",
+          "low"
+        ],
+        "stable": true,
+        "stop_stable": true
+      },
+      "R41": {
+        "risks": [
+          "low",
+          "high",
+          "high"
+        ],
+        "stable": false,
+        "stop_stable": false
+      },
+      "R44": {
+        "risks": [
+          "low",
+          "low",
+          "low"
+        ],
+        "stable": true,
+        "stop_stable": true
+      }
+    },
+    "n": 12,
+    "stable": 11,
+    "stop_stable": 11
+  },
+  "total": {
+    "diagnostics": 82,
+    "median_seconds": 121.66057384999931,
+    "n": 82,
+    "p90_seconds": 126.91603740000028,
+    "risks": {
+      "high": 39,
+      "low": 38,
+      "uncertain": 5
+    },
+    "tokens": {
+      "cached_input_tokens": 750848,
+      "input_tokens": 1205212,
+      "output_tokens": 17767,
+      "reasoning_output_tokens": 8339
+    }
+  }
+}

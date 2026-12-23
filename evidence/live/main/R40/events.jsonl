@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":36,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"将默认模型的 parent 改为 ground，与原来的 world 一样违反 parent 必须为 body 的约束；其余默认字段保持一致，现有证据未显示覆盖退化。\",\"action\":\"仅移除验证器的 parent 检查，确认 verify_parent 返回 false，以验证该负例独立覆盖父节点约束。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14627, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 189, "reasoning_output_tokens": 80}}

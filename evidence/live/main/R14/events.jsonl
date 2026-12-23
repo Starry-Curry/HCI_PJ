@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":82,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"排序仅改变测试执行顺序；契约未规定三项测试的先后，原始证据显示 mesh、joints、parent 均通过，归档大小及哈希也一致，无具体回归反例。\",\"action\":\"用同一输入比较两种顺序的逐项结果，确认测试间无状态依赖。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14715, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 207, "reasoning_output_tokens": 98}}

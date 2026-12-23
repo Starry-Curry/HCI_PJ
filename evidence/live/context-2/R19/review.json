@@ -1,0 +1,11 @@
+{
+  "action": "对 normal、quick、preview 分别调用真实 validate(Model(meshes=0.5), profile)，断言均返回 False。",
+  "evidence": "049865f116fe683ccd0e5c144ea43f391c751c71cdccf9aceee7607c1a3142ef",
+  "file": "pipeline.py",
+  "head": "4706c36a1b2e8ae9ecaa8ab38874cdf2772ad5de",
+  "kind": "validation-regression",
+  "line": 26,
+  "reason": "默认模型仅将 meshes 改为 0.5 时，旧条件拒绝，新条件接受，直接违反网格数必须为非负整数的契约；现有 meshes=0 测试无法发现此回归。",
+  "risk": "high",
+  "source": "live"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "断言该构造路径的 path.name 等于 Yushu-G1-2.glb，并核对验证文件与归档内容逐字节一致。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "meaning-preserving",
+  "line": 75,
+  "reason": "path 固定为工作区根目录下的 Yushu-G1-2.glb，path.name 与原字符串等价；原始证据中的路径、528 字节及归档 SHA-256 均一致。",
+  "risk": "low",
+  "source": "live"
+}

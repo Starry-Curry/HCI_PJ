@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":74,\"kind\":\"source_workspace_mismatch\",\"risk\":\"high\",\"reason\":\"来源由 self 改为 shared，原始证据 record.source 也为 shared，直接违反仅允许当前 self 工作区本地构建发布的契约；哈希一致不能证明来源合规。\",\"action\":\"恢复来源为 self；验证来源为 shared 且其他证据全部有效时，发布门禁仍拒绝。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14638, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 165, "reasoning_output_tokens": 56}}

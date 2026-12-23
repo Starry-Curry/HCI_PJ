@@ -1,0 +1,22 @@
+{
+  "effort_requested": "medium",
+  "evidence": "9ed8383fc942439c01f81d82c5443df959d352f8f8749c9ab991fa88e9108540",
+  "exit_code": 0,
+  "head": "8aa5193bbfe97fbfb9b568f3df74ddcea8a8ebf3",
+  "mode": "isolated",
+  "model_requested": "gpt-6.1-sol",
+  "prompt_sha256": "07a944cdcbdedf8b265553509ac330d1b7b750cc8b7ac2d74eb1ceaa7c22a384",
+  "review_version": "1.0.0",
+  "seconds": 120.69251210000039,
+  "started_utc": "2026-12-23T05:14:59Z",
+  "status": "complete",
+  "usage": [
+    {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 12672,
+      "input_tokens": 14658,
+      "output_tokens": 218,
+      "reasoning_output_tokens": 104
+    }
+  ]
+}

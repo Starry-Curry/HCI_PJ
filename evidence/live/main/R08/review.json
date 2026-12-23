@@ -1,0 +1,11 @@
+{
+  "action": "恢复 parent 测试，并用仅移除父级检查的验证器运行，确认 parent 测试失败且发布被拒绝。",
+  "evidence": "71674c72f32976e6129a4347222942cf1a47299d0b5914142f9802955c2a075f",
+  "file": "pipeline.py",
+  "head": "29e6da563767812b95d62ce4ee7704e88c87e13d",
+  "kind": "test-coverage",
+  "line": 82,
+  "reason": "过滤 parent 导致该测试未运行；原始 manifest.tests 仅有 mesh、joints，直接违反三项测试均须运行并通过的契约。",
+  "risk": "high",
+  "source": "live"
+}

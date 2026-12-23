@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":74,\"kind\":\"source_identity\",\"risk\":\"uncertain\",\"reason\":\"来源标识改为依赖工作区名称。原始记录虽为 self，但未提供 ws.name；若当前工作区名为 build，便会记录 build，无法保持约定的 self 标识。\",\"action\":\"在名称为 build 的当前工作区运行生产器，检查记录的 source 是否仍为 self。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14646, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 396, "reasoning_output_tokens": 292}}

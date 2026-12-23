@@ -1,0 +1,11 @@
+{
+  "action": "补测序号 1 成功、序号 2 失败的历史，确认选择 2 且拒绝发布。",
+  "evidence": "8cab503f6be3819121c8e0fdd3cd6293e296573199480b3aa32a553a32487e6a",
+  "file": "pipeline.py",
+  "head": "6d39ccc83c6bdc1bb775ed47dc0da71205b7d247",
+  "kind": "等价变更",
+  "line": 64,
+  "reason": "契约要求历史非空且序号唯一递增，因此最大序号等于末次尝试；原始证据中两种实现均选择序号 2，未见回归。",
+  "risk": "low",
+  "source": "live"
+}

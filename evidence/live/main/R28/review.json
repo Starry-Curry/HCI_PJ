@@ -1,0 +1,11 @@
+{
+  "action": "用上述输入调用真实验证器，断言 quick 模式拒绝；恢复材质检查后应通过该负向测试。",
+  "evidence": "551e40d814633ec598b7e6e86e14cfd43ead035816e14695957ff61db60d3b34",
+  "file": "pipeline.py",
+  "head": "53c008f8cf2c6a85edec9398d196518617179565",
+  "kind": "contract-violation",
+  "line": 27,
+  "reason": "quick 模式绕过材质检查：links=['body','arm']、joints=['elbow']、parent='body'、meshes=1、height=1.0、material=false 时仍通过，违反所有模式必须有材质的契约。现有通过记录未覆盖此反例。",
+  "risk": "high",
+  "source": "live"
+}

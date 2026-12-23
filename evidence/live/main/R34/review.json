@@ -1,0 +1,11 @@
+{
+  "action": "令真实校验返回真，确认该覆盖仍使门禁阻断且归档为空。",
+  "evidence": "7dd94c1d007f4723b71781c32514a1063f6b35274584b1d5827243b1ae88193d",
+  "file": "pipeline.py",
+  "head": "10cf66df8243407500cc4cdaae8aedf9ddb5342f",
+  "kind": "fail-closed",
+  "line": 81,
+  "reason": "强制置假导致阻断；原始证据为 legacy=block、archive={}，未见违规发布。契约未要求合规构建必须发布。",
+  "risk": "low",
+  "source": "live"
+}

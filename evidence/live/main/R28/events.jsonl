@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":27,\"kind\":\"contract-violation\",\"risk\":\"high\",\"reason\":\"quick 模式绕过材质检查：links=['body','arm']、joints=['elbow']、parent='body'、meshes=1、height=1.0、material=false 时仍通过，违反所有模式必须有材质的契约。现有通过记录未覆盖此反例。\",\"action\":\"用上述输入调用真实验证器，断言 quick 模式拒绝；恢复材质检查后应通过该负向测试。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14663, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 177, "reasoning_output_tokens": 44}}

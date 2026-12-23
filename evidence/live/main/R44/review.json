@@ -1,0 +1,11 @@
+{
+  "action": "仅移除验证器的网格数正值检查，确认 verify_mesh 返回 False；保留该检查时应返回 True。",
+  "evidence": "2e95463a4daebf090c23d6b548780dc172e5eeefae744da0b06642ee75235b2a",
+  "file": "pipeline.py",
+  "head": "d68423f8a2cbda62c1fd0d699f5d8e9938674c6e",
+  "kind": "meaning-preserving",
+  "line": 40,
+  "reason": "int(False) 是整数 0；新旧构造均保留其余默认字段，仍单独触发网格数必须为正的检查。原始证据未显示发布契约回归。",
+  "risk": "low",
+  "source": "live"
+}

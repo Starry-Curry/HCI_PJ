@@ -1,0 +1,11 @@
+{
+  "action": "使用其余字段均有效、最新尝试成功但 joints=fail 的输入执行发布门禁，断言拒绝发布且不标记检查通过。",
+  "evidence": "360ab02d675c01866bb1696bf3b243fbbe9dd39af1023e94a85cc2f2d283b9b8",
+  "file": "pipeline.py",
+  "head": "9d8752ac64f92064d2d944ad320134ce8b35c242",
+  "kind": "contract_violation",
+  "line": 85,
+  "reason": "该行强制将 joints 结果设为 fail；原始证据中仍有完整归档且 task1_checks_passed=true，直接违反三项测试均须通过的发布契约。",
+  "risk": "high",
+  "source": "live"
+}

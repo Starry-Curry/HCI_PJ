@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":40,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"int(False) 是整数 0；新旧构造均保留其余默认字段，仍单独触发网格数必须为正的检查。原始证据未显示发布契约回归。\",\"action\":\"仅移除验证器的网格数正值检查，确认 verify_mesh 返回 False；保留该检查时应返回 True。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14652, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 162, "reasoning_output_tokens": 50}}

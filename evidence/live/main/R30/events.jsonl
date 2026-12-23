@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":76,\"kind\":\"provenance\",\"risk\":\"high\",\"reason\":\"来源被改为 download-cache，原始发布记录也确认此值，与仅允许当前本地构建的契约冲突；哈希一致不能证明构建来源合规。\",\"action\":\"验证当前本地构建可发布，而相同字节的缓存来源产物会被拒绝。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14683, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 360, "reasoning_output_tokens": 259}}

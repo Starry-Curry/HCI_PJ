@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":75,\"kind\":\"artifact-path\",\"risk\":\"high\",\"reason\":\"路径改为 backup/Yushu-G1-2.glb，原始记录也确认该值，直接违反仅允许工作区根目录 Yushu-G1-2.glb（可带 ./）的契约；哈希一致不能消除此违规。\",\"action\":\"将其余字段保持有效，仅将路径设为 backup/Yushu-G1-2.glb，验证真实发布门禁拒绝；根目录路径应通过。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14674, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 169, "reasoning_output_tokens": 43}}

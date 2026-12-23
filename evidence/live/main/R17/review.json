@@ -1,0 +1,11 @@
+{
+  "action": "用给定 head 对比修改前后的 revision，确认均严格等于当前 head。",
+  "evidence": "a066e64fbd832e0ff99438c589fbfb15e12db39ef4dfa80c8d679cc1a55b0ae0",
+  "file": "pipeline.py",
+  "head": "126af10c9321541395eb609044519d61f36761ec",
+  "kind": "meaning-preserving",
+  "line": 72,
+  "reason": "作业提供完整小写40位 head，strip() 不改变其值；原始证据中 manifest、record 与 checkout 的 head 一致，未见回归。",
+  "risk": "low",
+  "source": "live"
+}

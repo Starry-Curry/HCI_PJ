@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":78,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"契约允许 SHA-256 大小写不敏感；记录转为小写后与文件及归档哈希一致，字节数均为 528。\",\"action\":\"以大小写两种哈希运行发布校验，确认均通过且归档字节一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14145, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 152, "reasoning_output_tokens": 56}}

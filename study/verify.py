@@ -50,13 +50,14 @@ def verify_frozen():
     check(len(list((E/"paired").glob("R*")))==32,"calibration cases")
     return frozen
 
-def compute(reviewdir=None):
+def compute(reviewdir=None, *, run_root=None):
     verify_frozen()
-    rows=[]; interactive=reviewdir is None
-    if interactive:reviewdir=E/"session"
+    if reviewdir is None:reviewdir=E/"live/main"
+    if run_root is None:run_root=E/"frozen"
+    rows=[]; interactive=reviewdir.resolve()==(E/"session").resolve()
     for r in cases():
         key=r["id"]
-        folder=E/"frozen"/key
+        folder=run_root/key
         _,ev,log,labels=verify_pair(folder)
         check(log["version"]=="1.1",key+" version")
         review=load(reviewdir/key/"review.json")
@@ -65,10 +66,14 @@ def compute(reviewdir=None):
         if not interactive:
             info=load(reviewdir/key/"run.json")
             check(info["status"]=="complete" and info["evidence"]==binding(ev) and info.get("usage"),key+" missing usage")
+            check(info["head"]==ev["head"] and info["exit_code"]==0 and info["seconds"]>0,key+" bad model log")
         d=records(ev,review)
         rows.append(dict(**r,order=log["order"],**{g:d[g] for g in "ABCD"},
           A_seconds=log["A"]["seconds"],B_seconds=log["B"]["seconds"],
           rule_seconds=log["B"]["rule_seconds"],checks=labels["checks"],
+          model_seconds=None if interactive else info["seconds"],
+          review_status="pending" if d["D"]=="review" else "not_requested",
+          model=None if interactive else info["model_requested"],
           rule_hits=" | ".join(e["code"] for e in d["violations"]),source=review["source"],
           risk=review["risk"],file=review["file"],line=review["line"],reason=review["reason"],action=review["action"]))
     results={"source":rows[0]["source"],"behavior_probes":sum(r["checks"] for r in rows),
@@ -77,14 +82,20 @@ def compute(reviewdir=None):
     for split in ("all","dev","reserved"):
         subset=[r for r in rows if split=="all" or r['split']==split]
         results[split]={g:metrics(subset,g) for g in "ABCD"}
+        if not interactive:
+            for group,base in [("C","A"),("D","B")]:
+                results[split][group]["median_component_sum_seconds"]=statistics.median(
+                    r[base+"_seconds"]+r["model_seconds"] for r in subset)
     results["missed_by_B"]=[r["id"] for r in rows if r["expected"]=="block" and r["B"]=="pass"]
+    results["missed_by_D"]=[r["id"] for r in rows if r["expected"]=="block" and r["D"]=="pass"]
+    results["false_stops_D"]=[r["id"] for r in rows if r["expected"]=="pass" and r["D"]!="pass"]
     return rows,results
 
 def export(rows,results,out):
     out.mkdir(parents=True,exist_ok=True)
     save(out/"metrics.json",results)
     with (out/"pairs.csv").open("w",newline="",encoding="utf-8-sig") as f:
-        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+        w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n");w.writeheader();w.writerows(rows)
     print("saved",out)
 
 if __name__=="__main__":

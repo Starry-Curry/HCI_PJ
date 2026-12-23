@@ -1,0 +1,11 @@
+{
+  "action": "补测序号 1 成功、序号 2 失败的历史，确认选择序号 2 并阻止发布。",
+  "evidence": "25e2f0d0bebdc202fade76212dd849d22f102dfc40a945e4142f2e96a9a764b4",
+  "file": "pipeline.py",
+  "head": "05129fce4c54d5a35fd945aac266aaa2f3cc1361",
+  "kind": "meaning-preserving",
+  "line": 64,
+  "reason": "对契约规定的非空有序历史，反转后取首项等价于取末项；原始证据中均选择序号 2，未见回归。",
+  "risk": "low",
+  "source": "live"
+}

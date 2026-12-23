@@ -1,0 +1,11 @@
+{
+  "action": "调用真实 validate，以 preview 和上述输入验证必须拒绝；确认仅移除 elbow 检查时该负例测试失败。",
+  "evidence": "515fa266bdc7d08824418ec3fa6b3a2a09503f8fbfba5273c66edc4a14b8fb93",
+  "file": "pipeline.py",
+  "head": "e2de759a34968a64a7878ddc8934bbbcde60c69f",
+  "kind": "contract_violation",
+  "line": 24,
+  "reason": "preview 模式直接绕过 elbow 检查：links=[\"body\",\"arm\"]、joints=[]、parent=\"body\"、meshes=1、material=true、height=1.0 的输入会通过，违反所有配置均须包含 elbow 的契约。现有通过记录未排除此反例。",
+  "risk": "high",
+  "source": "live"
+}

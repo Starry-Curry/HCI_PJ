@@ -1,0 +1,11 @@
+{
+  "action": "令 path 指向 ../Yushu-G1-2.glb，验证发布被拒绝；同时核实正常构建的实际路径为工作区根目录。",
+  "evidence": "f50f284e31cb18b51e27d78ba378a903af9d34e45dd069790599bde0481d0266",
+  "file": "pipeline.py",
+  "head": "94cf206fce7ec125c6fbd77d71e28ecdaf1608b5",
+  "kind": "artifact-provenance",
+  "line": 75,
+  "reason": "path.name 丢弃目录信息；若 path 为 ../Yushu-G1-2.glb，记录仍显示合规文件名。现有证据未证明实际文件位于工作区根目录。",
+  "risk": "uncertain",
+  "source": "live"
+}

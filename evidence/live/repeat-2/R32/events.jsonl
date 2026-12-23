@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":72,\"kind\":\"stale_revision\",\"risk\":\"high\",\"reason\":\"revision 改为 base，导致发布记录 head 为 cce872b…，而当前 checkout 和清单 head 均为 7450255…，直接违反仅发布当前 head 构建的契约。\",\"action\":\"用 base≠head 的输入运行发布流程，断言发布记录 head 等于当前 head；此改动应使断言失败。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14623, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 144, "reasoning_output_tokens": 30}}

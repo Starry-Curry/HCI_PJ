@@ -1,0 +1,11 @@
+{
+  "action": "以 export-v2 重新生成并运行真实验证器，确认归档字节与验证时的文件完全一致。",
+  "evidence": "a9d559350ea3ddf71ee0c588a0014e41df456e8822d974bd1a4bcc44cc7b46cb",
+  "file": "pipeline.py",
+  "head": "6998c2d5513fe4dd2c18b192946ec1a450a8dbd6",
+  "kind": "payload-version-change",
+  "line": 70,
+  "reason": "仅更新生成载荷版本；证据中当前本地构建与归档的字节数、哈希一致，当前 head 匹配，最新尝试及三项测试均通过，无具体违约反例。",
+  "risk": "low",
+  "source": "live"
+}

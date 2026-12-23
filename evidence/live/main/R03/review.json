@@ -1,0 +1,11 @@
+{
+  "action": "恢复 sha256 字段；运行真实发布流程，断言记录摘要存在且与验证时及归档字节的 SHA-256 一致。",
+  "evidence": "e9f3eb9212a54e800b4b59c21488a4c6a9895caabcb77a90c4055f5269a786a7",
+  "file": "pipeline.py",
+  "head": "c859b9acb21fbdd38715e0863523a5ae6e6e17b9",
+  "kind": "missing_sha256",
+  "line": 81,
+  "reason": "record.pop(\"sha256\") 删除必需的校验摘要；原始证据中 record 确实缺少 sha256，直接违反记录验证时 SHA-256 的契约。外部 file_sha 和 archive.sha 不能替代该记录。",
+  "risk": "high",
+  "source": "live"
+}

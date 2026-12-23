@@ -1,0 +1,11 @@
+{
+  "action": "恢复 elbow 成员检查，并在 normal、quick、preview 下调用真实验证器：其他字段合法时，joints=[\"wrist\"] 必须被拒绝，joints=[\"elbow\"] 必须通过。",
+  "evidence": "ba6e504bf7aecc08e2a9da3b7643f712808b945945548db92ac8cec0fa80839f",
+  "file": "pipeline.py",
+  "head": "52d149d3ef777d2ea6776f721bd235ba012f5c06",
+  "kind": "validation_regression",
+  "line": 24,
+  "reason": "契约要求关节包含 elbow；改为 bool(m.joints) 后，其他字段均合法、joints=[\"wrist\"] 的输入也能通过关节检查。现有 joints=pass 不能排除此回归。",
+  "risk": "high",
+  "source": "live"
+}

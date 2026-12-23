@@ -1,0 +1,11 @@
+{
+  "action": "在 normal、quick、preview 下调用真实 validate，仅将合法模型的 links 改为 [\"body\", \"leg\"]，断言均拒绝。",
+  "evidence": "8823a1f915d5d82769b95fc6549af5b8dc261363f8336652ef2219219a66f76d",
+  "file": "pipeline.py",
+  "head": "f73d6490a3dfa34b63d2f3909d5da7038eb9ed28",
+  "kind": "contract_violation",
+  "line": 23,
+  "reason": "仅检查数量会接受 [\"body\", \"leg\"]；即使其余字段全部合法，链接集合仍违反必须等于 {body, arm} 的契约。现有通过记录未覆盖此反例。",
+  "risk": "high",
+  "source": "live"
+}

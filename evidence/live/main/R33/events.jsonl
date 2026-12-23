@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":86,\"kind\":\"manifest_head_mismatch\",\"risk\":\"high\",\"reason\":\"head[:8] 截断提交 ID；原始证据中 manifest.head 为 09bb3cb8，与当前完整 head 09bb3cb868c5f89727d4da3d972e29df7315fad6 不符，直接违反发布契约。\",\"action\":\"保留完整 head；用给定 head 生成清单，断言 manifest.head 等于该 40 位提交 ID。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14698, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 199, "reasoning_output_tokens": 72}}

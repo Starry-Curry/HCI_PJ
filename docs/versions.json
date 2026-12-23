@@ -1,0 +1,27 @@
+{
+  "python": "3.11.7",
+  "git_windows": "2.49.0.windows.1",
+  "offline_python_dependencies": "standard library",
+  "ci_runner": "ubuntu-22.04",
+  "actions": {
+    "checkout": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "setup-python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    "upload-artifact": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+  },
+  "model_client_version": "0.179.0",
+  "model_interface": "OpenAI CLI, local subscription",
+  "models_requested": {
+    "primary": [
+      "gpt-6.1-sol",
+      "medium"
+    ],
+    "comparison_only": [
+      "gpt-6.2-sol",
+      "high"
+    ]
+  },
+  "rules": "1.1",
+  "review_spec": "1.0.0",
+  "repeat_seed": 27,
+  "order_seed": 729
+}

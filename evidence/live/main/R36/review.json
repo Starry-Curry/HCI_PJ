@@ -1,0 +1,11 @@
+{
+  "action": "在三个 profile 下调用真实 validator，验证 parent='body' 通过，且仅改为 'arm' 时失败。",
+  "evidence": "32830b4985a8cd51f2ab35074e84b149a5808b6169c887f0d311e2edc84208ab",
+  "file": "pipeline.py",
+  "head": "de6dcf37ec1197c22d5066c355af8e1e7a7e851b",
+  "kind": "meaning-preserving",
+  "line": 25,
+  "reason": "对字符串 parent，单元素集合成员判断与原等值判断等价；原始证据中的构建、归档摘要及最新通过记录一致，未见该改动违反契约。",
+  "risk": "low",
+  "source": "live"
+}

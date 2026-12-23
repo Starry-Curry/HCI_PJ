@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":81,\"kind\":\"artifact-substitution\",\"risk\":\"high\",\"reason\":\"该行在记录校验结果后重写 GLB；记录 SHA-256 为 80970cb8…abcb7e，归档为 bac17d34…875b2，证明发布字节与校验时不同，违反契约。\",\"action\":\"移除校验后的重写；增加回归检查：校验后替换为同大小的不同字节，发布必须失败，并核对归档 SHA-256 与校验记录一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14698, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 183, "reasoning_output_tokens": 47}}

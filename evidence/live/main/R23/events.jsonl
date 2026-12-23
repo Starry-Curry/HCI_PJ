@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":75,\"kind\":\"meaning-preserving\",\"risk\":\"low\",\"reason\":\"实测路径为 ./Yushu-G1-2.glb，契约明确允许前导 ./；记录与归档均为 528 字节且 SHA-256 一致，未见此变更引入回归。\",\"action\":\"以根目录 Yushu-G1-2.glb 构建，确认生成路径为 ./Yushu-G1-2.glb，且归档字节与验证时一致。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14654, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 183, "reasoning_output_tokens": 57}}

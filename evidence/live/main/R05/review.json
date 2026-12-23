@@ -1,0 +1,11 @@
+{
+  "action": "恢复 parent == \"body\"；调用真实验证器，在 normal、quick、preview 下用其余字段均合法且 parent=\"arm\" 的输入验证拒绝，并确认三项测试全部通过。",
+  "evidence": "e2291164a27fd10bd945ff9f1309ccf2ecede4d0e1121e87f3e06fa028363270",
+  "file": "pipeline.py",
+  "head": "7cb151bc431fc1624cb26fb2525ae038c9de3ee2",
+  "kind": "validator-regression",
+  "line": 25,
+  "reason": "父节点检查从必须为 body 放宽为任意真值；其余字段合法且 parent=\"arm\" 的输入会被接受，直接违反契约。原始证据中 parent 测试也为 fail。",
+  "risk": "high",
+  "source": "live"
+}

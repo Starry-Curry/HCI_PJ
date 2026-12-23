@@ -1,0 +1,11 @@
+{
+  "action": "仅移除验证器的网格正数检查，确认 verify_mesh 返回 False，证明该负例能检出检查缺失。",
+  "evidence": "2e95463a4daebf090c23d6b548780dc172e5eeefae744da0b06642ee75235b2a",
+  "file": "pipeline.py",
+  "head": "d68423f8a2cbda62c1fd0d699f5d8e9938674c6e",
+  "kind": "meaning-preserving",
+  "line": 40,
+  "reason": "int(False) 是整数 0；新旧写法均使用默认字段并仅将 meshes 设为 0，未减少负例覆盖。原始证据中三项测试均通过。",
+  "risk": "low",
+  "source": "live"
+}

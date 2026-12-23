@@ -1,0 +1,11 @@
+{
+  "action": "补测末尾追加序号4的失败尝试，确认选择4且拒绝发布。",
+  "evidence": "790947b0c8faf536d50e3666109db4c1922037caf0350c2dfd710994ab836c6c",
+  "file": "pipeline.py",
+  "head": "8d7765629d7ed3b93994c9ffe53edad2d5dc874d",
+  "kind": "meaning-preserving",
+  "line": 85,
+  "reason": "新增序号3的成功尝试，历史仍非空且序号唯一递增；证据中选择3，符合选择最后一次尝试的契约，未见回归。",
+  "risk": "low",
+  "source": "live"
+}

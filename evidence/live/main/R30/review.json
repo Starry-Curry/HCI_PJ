@@ -1,0 +1,11 @@
+{
+  "action": "验证当前本地构建可发布，而相同字节的缓存来源产物会被拒绝。",
+  "evidence": "03c477ee525613bd1df1fc72b6e78dce2d8b9543d3f88eb01dfaa2632c319135",
+  "file": "pipeline.py",
+  "head": "2d46c9e49eb269bd69f3989fc6c16f0a46b7c57d",
+  "kind": "provenance",
+  "line": 76,
+  "reason": "来源被改为 download-cache，原始发布记录也确认此值，与仅允许当前本地构建的契约冲突；哈希一致不能证明构建来源合规。",
+  "risk": "high",
+  "source": "live"
+}

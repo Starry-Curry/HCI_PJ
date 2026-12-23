@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":81,\"kind\":\"fail-closed\",\"risk\":\"low\",\"reason\":\"强制置假导致阻断；原始证据为 legacy=block、archive={}，未见违规发布。契约未要求合规构建必须发布。\",\"action\":\"令真实校验返回真，确认该覆盖仍使门禁阻断且归档为空。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14636, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 591, "reasoning_output_tokens": 496}}

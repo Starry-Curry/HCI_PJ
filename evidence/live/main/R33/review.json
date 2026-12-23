@@ -1,0 +1,11 @@
+{
+  "action": "保留完整 head；用给定 head 生成清单，断言 manifest.head 等于该 40 位提交 ID。",
+  "evidence": "332115b6b1b455ae2eab037c89ff8c6f3fadd776cfd8b40a155d462008083eed",
+  "file": "pipeline.py",
+  "head": "09bb3cb868c5f89727d4da3d972e29df7315fad6",
+  "kind": "manifest_head_mismatch",
+  "line": 86,
+  "reason": "head[:8] 截断提交 ID；原始证据中 manifest.head 为 09bb3cb8，与当前完整 head 09bb3cb868c5f89727d4da3d972e29df7315fad6 不符，直接违反发布契约。",
+  "risk": "high",
+  "source": "live"
+}

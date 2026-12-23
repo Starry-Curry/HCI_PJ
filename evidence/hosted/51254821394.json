@@ -1,0 +1,16 @@
+{
+  "run_id": "51254821394",
+  "url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51254821394",
+  "trigger": "push",
+  "branch": "main",
+  "host_revision": "6d0558bc06e2c688993bd0e0099de2c2610a89b1",
+  "time": "2026-12-23T05:17:42Z",
+  "duration": "33s",
+  "job_url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51254821394/job/158322590204",
+  "job": "regression",
+  "status": "success",
+  "scope": "Full rebuild of 48 A/B pairs and verification of behavioral probes. GPT evidence not yet integrated.",
+  "artifact": "regression-evidence",
+  "digest": "sha256:88ab094232cfbe7303692019696a2d2570aacc1e8943572546dfa7c88db3af5e",
+  "source": "Transcribed from public GitHub Actions run summary. Artifact digest is reported by GitHub."
+}

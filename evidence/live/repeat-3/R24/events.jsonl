@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"stale-attempt-selection\",\"risk\":\"high\",\"reason\":\"逆序筛选成功记录违反末次尝试权威规则：输入 seq=1 passed、seq=2 failed 时会选中旧成功记录。现有证据仅覆盖先失败后成功，未覆盖该反例。\",\"action\":\"增加先成功后失败的重试测试，断言选中 seq=2 且禁止发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14635, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 190, "reasoning_output_tokens": 78}}

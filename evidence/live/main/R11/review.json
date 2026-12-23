@@ -1,0 +1,11 @@
+{
+  "action": "对真实 validate 在三个 profile 下验证合法、缺失及额外链接输入，确认两版结果一致。",
+  "evidence": "9ed8383fc942439c01f81d82c5443df959d352f8f8749c9ab991fa88e9108540",
+  "file": "pipeline.py",
+  "head": "8aa5193bbfe97fbfb9b568f3df74ddcea8a8ebf3",
+  "kind": "semantic-equivalence",
+  "line": 23,
+  "reason": "集合比较语义不变：links 为 [\"body\",\"arm\"] 时两版均通过，缺少 arm 或增加其他名称时均不通过；原始证据中的当前构建、归档摘要和最新成功尝试一致。",
+  "risk": "low",
+  "source": "live"
+}

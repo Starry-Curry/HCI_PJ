@@ -19,10 +19,10 @@ def main():
         if r.returncode:
             print(compact(r.stderr));raise SystemExit(r.returncode)
     try:
-        run(["unittest","discover","-s","tests","-v"]);run(["study.verify"])
+        run(["unittest","discover","-s","tests","-v"]);run(["study.verify"]);run(["study.audit"]);run(["study.boundaries"])
         for key in ("R42","R38","R24"):
             base=str(root.relative_to(ROOT)/key)
-            run(["study.run","--subset",key,"--out",base])
+            run(["study.reproduce","--subset",key,"--out",base,"--reviews","evidence/live/main"])
             run(["study.verify","--pair",str(Path(base)/key)])
         journal["status"]="passed"
     finally:

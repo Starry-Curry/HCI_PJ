@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":64,\"kind\":\"stale-attempt-selection\",\"risk\":\"high\",\"reason\":\"历史为[{seq:1,state:\\\"passed\\\"},{seq:2,state:\\\"failed\\\"}]时会选择旧成功记录1，违反必须选择最后一次尝试的契约。现有证据仅覆盖先失败后成功，未覆盖此分支。\",\"action\":\"向真实选择函数输入先成功后失败的历史，断言选择序号2，并验证发布被拒绝。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14635, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 179, "reasoning_output_tokens": 59}}

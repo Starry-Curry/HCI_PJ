@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":75,\"kind\":\"artifact-provenance\",\"risk\":\"uncertain\",\"reason\":\"path.name 丢弃目录信息；若 path 为 ../Yushu-G1-2.glb，记录仍显示合规文件名。现有证据未证明实际文件位于工作区根目录。\",\"action\":\"令 path 指向 ../Yushu-G1-2.glb，验证发布被拒绝；同时核实正常构建的实际路径为工作区根目录。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14657, "cached_input_tokens": 12672, "cache_write_input_tokens": 0, "output_tokens": 303, "reasoning_output_tokens": 184}}

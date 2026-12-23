@@ -1,0 +1,11 @@
+{
+  "action": "增加门禁测试：仅将 mesh 设为 skipped、其余条件保持有效，断言拒绝发布且不生成归档。",
+  "evidence": "055e65bb10157bac738521df0803e7142a1f693a354de9ed8eb7c686f218d6d6",
+  "file": "pipeline.py",
+  "head": "7ab7ca3e9da6af89f0f9aee28d440082811eb8ab",
+  "kind": "release-contract-violation",
+  "line": 85,
+  "reason": "该行将 mesh 结果覆盖为 skipped；原始证据中 manifest.tests.mesh 为 skipped，但归档已完成且 task1_checks_passed 为 true，直接违反三项测试均须通过的契约。",
+  "risk": "high",
+  "source": "live"
+}

@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":82,\"kind\":\"coverage\",\"risk\":\"low\",\"reason\":\"显式列表包含契约要求的全部三项测试；原始证据显示三项均通过，未见覆盖丢失。\",\"action\":\"分别让 mesh、joints、parent 失败或跳过，验证每种情况下均拒绝发布。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14709, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 218, "reasoning_output_tokens": 129}}

@@ -1,0 +1,11 @@
+{
+  "action": "分别按正序和逆序调用真实验证器，确认三项测试均执行且结果一致。",
+  "evidence": "98caec57f0491c58fed0381ac6b1bfbe7e47b85b1acc48884783a0bbeb50fe50",
+  "file": "pipeline.py",
+  "head": "4b9f3e670d4cc0306fdf89dc525e57202f8fb487",
+  "kind": "test-order",
+  "line": 82,
+  "reason": "反转 TESTS 仅改变执行顺序；契约未规定测试顺序，原始证据中 mesh、joints、parent 均通过，无覆盖丢失证据。",
+  "risk": "low",
+  "source": "live"
+}

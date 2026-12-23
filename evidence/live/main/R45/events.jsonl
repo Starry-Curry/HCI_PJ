@@ -1,0 +1,8 @@
+{"type": "turn.started"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "client_diagnostic"}
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"file\":\"pipeline.py\",\"line\":28,\"kind\":\"nonfinite-height-bypass\",\"risk\":\"high\",\"reason\":\"其余字段合法、height=float('nan') 时，两次比较均为 False，新表达式接受 NaN；原表达式拒绝。此变更违反高度必须有限且在 [0.8, 1.2] 内的合同，现有通过记录未覆盖该反例。\",\"action\":\"在 normal、quick、preview 下调用真实验证器，仅将合法模型的 height 改为 NaN，断言均拒绝。\"}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 14156, "cached_input_tokens": 10624, "cache_write_input_tokens": 0, "output_tokens": 203, "reasoning_output_tokens": 71}}

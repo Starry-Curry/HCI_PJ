@@ -19,7 +19,7 @@ def build():
         path=E/"frozen"/r["id"];raw=load(path/"evidence.json")
         raw.pop("legacy");raw["archive"].pop("complete",None)
         packets[int(r["split"]=="reserved")].append(dict(id=r["id"],raw=raw,change=(path/"change.diff").read_text("utf8")))
-    data=json.dumps(dict(packets=packets,scenarios=[dict(raw=a,summary=b) for a,b,_ in items]),ensure_ascii=False)
+    data=json.dumps(dict(packets=packets,baseline=(ROOT/'subject/pipeline.py').read_text('utf8'),scenarios=[dict(raw=a,summary=b) for a,b,_ in items]),ensure_ascii=False)
     template=(ROOT/"team/form.html.in").read_text("utf8")
     (ROOT/"team/独立复核.html").write_text(template.replace("__DATA__",data.replace("<","\\u003c")),"utf8",newline="\n")
 def collect(folder):
