@@ -1,0 +1,162 @@
+{
+  "archive_sha256": "bbd849b328674dfcb42d284a9d2b4bd04d11a03c3979c956da4c450b73cde889",
+  "changes": [
+    {
+      "base": "244d9c2efaf55bf07f450df59d305b56c178738a",
+      "date": "2020-01-26",
+      "files": {
+        "base": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "d75a3324a894b2a0c2677fe67001e119853218afd49e5e78763552041131141e",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/cli/pack.py": "be4bd9738fab459c968b073ab078e9a888f3c0344c105e6edc950d53d358fe30",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "fce6d91aba41e77aa57fa6bce199c05e1a67c96ed4d0b7fa698f924d83d03928"
+        },
+        "head": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "d75a3324a894b2a0c2677fe67001e119853218afd49e5e78763552041131141e",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/cli/pack.py": "f81e44469e08aa3aa405db533b1061ed2181affb1b9d8c828c98dc1edfd33dbf",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "fce6d91aba41e77aa57fa6bce199c05e1a67c96ed4d0b7fa698f924d83d03928"
+        }
+      },
+      "goal": "Build: 3 与文件名中的构建号一致",
+      "head": "e47da52e18c4a9473183ea95fb6d006bc831e806",
+      "key": "W01",
+      "title": "重新打包时保留既有构建号",
+      "url": "https://github.com/pypa/wheel/commit/e47da52e18c4a9473183ea95fb6d006bc831e806"
+    },
+    {
+      "base": "b8c4aa055cea0132776e7e53edce3538710d5b68",
+      "date": "2021-08-15",
+      "files": {
+        "base": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "17e6a476b7cb501b301a4d32c2a4f9db3684464227e50884adddde6ff331290b",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/cli/pack.py": "4be275888cb518f0d34c3767fbf4b0c466bb37bdbd878899348d75103142a9f0",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "eca80e2b5ce7ae8f83f007a580d104e2383a7c361763f06ee9cadda8b6f61104"
+        },
+        "head": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "17e6a476b7cb501b301a4d32c2a4f9db3684464227e50884adddde6ff331290b",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/cli/pack.py": "05faba2ab1e27192aba5b92d92b79e47121a5b0068cd43fdf49432d83f3e75d6",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "eca80e2b5ce7ae8f83f007a580d104e2383a7c361763f06ee9cadda8b6f61104"
+        }
+      },
+      "goal": "WHEEL 只有一个头部和一个新构建号",
+      "head": "3f1a73a2b282ed55044541d3c28e0618d8b1de14",
+      "key": "W02",
+      "title": "指定新构建号后元数据重复",
+      "url": "https://github.com/pypa/wheel/commit/3f1a73a2b282ed55044541d3c28e0618d8b1de14"
+    },
+    {
+      "base": "0acd203cd896afec7f715aa2ff5980a403459a3b",
+      "date": "2021-12-22",
+      "files": {
+        "base": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "17e6a476b7cb501b301a4d32c2a4f9db3684464227e50884adddde6ff331290b",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "eca80e2b5ce7ae8f83f007a580d104e2383a7c361763f06ee9cadda8b6f61104"
+        },
+        "head": {
+          "LICENSE.txt": "cca9e20c6af1fcfbf69408f377769286cbeebcded336100c9b4a3f35fbe635e4",
+          "src/wheel/__init__.py": "17e6a476b7cb501b301a4d32c2a4f9db3684464227e50884adddde6ff331290b",
+          "src/wheel/cli/__init__.py": "1964a8194a5169b4dff1b93716c3533eb73916cafc60ebf6757e79898d96ede6",
+          "src/wheel/util.py": "9a73599090a2f431cb23fab8953b9da03d265bdee1fc0a005a5ee9acd3cb5c97",
+          "src/wheel/wheelfile.py": "3721fc55c14bbeeee35301faaf82a82ff538e4e28556953227967b811008fcb7"
+        }
+      },
+      "goal": "可依据 CSV 清单读取原始内容",
+      "head": "5846dacf8d4d48ad9278ded327cbb5f0917a238b",
+      "key": "W03",
+      "title": "文件名含逗号时读取记录",
+      "url": "https://github.com/pypa/wheel/commit/5846dacf8d4d48ad9278ded327cbb5f0917a238b"
+    },
+    {
+      "base": "88f02bc335d5404991e532e7f3b0fc80437bf4e0",
+      "date": "2022-10-20",
+      "files": {
+        "base": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "a0b46a0031e6eac489719156223b8823f8d83b3be903bb63289bfaf2e8879998",
+          "src/wheel/_setuptools_logging.py": "3680a78c9e03144678e44a3ed817572ec5890b01a46a2b75b69ff5ee96a5795c",
+          "src/wheel/cli/__init__.py": "35587cc7bf501b26f06692f954c42042ffb3c1283feae2ac6155db215464a50e",
+          "src/wheel/util.py": "7b48e99ec6db33d42169a312c9aa7efd9814c5cc70a722c393a44772b76e3cb8",
+          "src/wheel/wheelfile.py": "64e26c8b686e9a06b409e935a675d640c92d51005b6a58b42fe45d055f1c64d4"
+        },
+        "head": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "a0b46a0031e6eac489719156223b8823f8d83b3be903bb63289bfaf2e8879998",
+          "src/wheel/_setuptools_logging.py": "3680a78c9e03144678e44a3ed817572ec5890b01a46a2b75b69ff5ee96a5795c",
+          "src/wheel/cli/__init__.py": "35587cc7bf501b26f06692f954c42042ffb3c1283feae2ac6155db215464a50e",
+          "src/wheel/util.py": "7b48e99ec6db33d42169a312c9aa7efd9814c5cc70a722c393a44772b76e3cb8",
+          "src/wheel/wheelfile.py": "77838ebc2cff4d8db3bdfba39c464d6b9576694339576773d0d16ecf4d27aae2"
+        }
+      },
+      "goal": "以时间戳 0 构建时仍能读回文件",
+      "head": "ef6b4027e74a8271d89ee44b38e43e273882ef77",
+      "key": "W04",
+      "title": "归档时间早于 ZIP 支持范围",
+      "url": "https://github.com/pypa/wheel/commit/ef6b4027e74a8271d89ee44b38e43e273882ef77"
+    },
+    {
+      "base": "6f1608dc1a88f00d2390b9044bd655753f39234c",
+      "date": "2022-11-05",
+      "files": {
+        "base": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "3ed8bfac471cc56a7bfea177e55594822c6ec4b075bf5636d8ac41020ac8defc",
+          "src/wheel/_setuptools_logging.py": "3680a78c9e03144678e44a3ed817572ec5890b01a46a2b75b69ff5ee96a5795c",
+          "src/wheel/cli/__init__.py": "35587cc7bf501b26f06692f954c42042ffb3c1283feae2ac6155db215464a50e",
+          "src/wheel/util.py": "7b48e99ec6db33d42169a312c9aa7efd9814c5cc70a722c393a44772b76e3cb8",
+          "src/wheel/wheelfile.py": "77838ebc2cff4d8db3bdfba39c464d6b9576694339576773d0d16ecf4d27aae2"
+        },
+        "head": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "96314ee6826b855826862635e73c8a3e3e97cc5d6ce17e1cea6be8ad34f83008",
+          "src/wheel/_setuptools_logging.py": "3680a78c9e03144678e44a3ed817572ec5890b01a46a2b75b69ff5ee96a5795c",
+          "src/wheel/cli/__init__.py": "35587cc7bf501b26f06692f954c42042ffb3c1283feae2ac6155db215464a50e",
+          "src/wheel/util.py": "7b48e99ec6db33d42169a312c9aa7efd9814c5cc70a722c393a44772b76e3cb8",
+          "src/wheel/wheelfile.py": "f6259639672f5574b1dba61d7caf50a6d440d4e1de4518ea128ecf11beb7d662"
+        }
+      },
+      "goal": "可生成并识别含两个平台标签的包",
+      "head": "44193907eb308930de05deed863fb4d157c5c866",
+      "key": "W05",
+      "title": "多平台标签的包名",
+      "url": "https://github.com/pypa/wheel/commit/44193907eb308930de05deed863fb4d157c5c866"
+    },
+    {
+      "base": "5718957928ece25eb0d1c12023c71dea4fcb5cf9",
+      "date": "2026-04-22",
+      "files": {
+        "base": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "53078abe17b84b23fbcc5c83a18a3c04ebb04c0eaadfefd6a4c998d8d34ee787",
+          "src/wheel/wheelfile.py": "9bf83fed336c129fa3fb19ef4abe720cb1056f59e1c8e6ee7aaf50e7fd7f9410"
+        },
+        "head": {
+          "LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+          "src/wheel/__init__.py": "53078abe17b84b23fbcc5c83a18a3c04ebb04c0eaadfefd6a4c998d8d34ee787",
+          "src/wheel/wheelfile.py": "2ebfa1943eaf95a80ea178c7909b1e37b6ca0f8aac59096c3c1681e509c9ad5b"
+        }
+      },
+      "goal": "能找到规范化目录里的 RECORD 并读回内容",
+      "head": "d5a1763ce927618bfa7d82abe334d0d14a93cc37",
+      "key": "W06",
+      "title": "包名与记录目录大小写不同",
+      "url": "https://github.com/pypa/wheel/commit/d5a1763ce927618bfa7d82abe334d0d14a93cc37"
+    }
+  ],
+  "reachable_commits": 1024,
+  "source": "https://github.com/pypa/wheel",
+  "tip": "f5ccd6db79dd9f1de9497ddb72bc022583a5c51c"
+}

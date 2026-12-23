@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "3a3eeeaa6883f020ad70ed62705f09251c3ef51ec4d86adc03f5e29cd21002ed",
+  "keys": [
+    "R22",
+    "R07",
+    "R18",
+    "R35"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":70,\"probe\":\"重新生成 export-v2，逐字节比较验证时的 GLB 与归档文件。\",\"reason\":\"pipeline.py 第70行仅更新生成器版本，验证记录与归档均为528字节且 SHA-256 一致，当前 head、最新尝试及三项测试均符合契约。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":82,\"probe\":\"分别按正序和逆序执行测试，断言三项测试各执行一次且结果一致。\",\"reason\":\"pipeline.py 第82行仅反转测试顺序，契约未限定顺序，构建记录显示三项测试均通过。\",\"slot\":2},{\"agreement\":\"unsupported\",\"finding\":\"consistent\",\"line\":75,\"probe\":\"断言实际写入路径的父目录等于 ws，且记录的路径为 Yushu-G1-2.glb。\",\"reason\":\"pipeline.py 第75行的 path.name 来自固定构造的 ws / \\\"Yushu-G1-2.glb\\\"，原审查的父目录穿越反例需要额外修改基线，超出本次变更范围。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":64,\"probe\":\"输入序号递增的三次尝试，状态依次为失败、成功、失败，断言选中序号3且禁止发布。\",\"reason\":\"pipeline.py 第64行在历史长度大于1时固定选择第二次，三次尝试时会忽略最新失败，现有两次尝试的构建记录无法揭示该缺陷。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 128.936,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:57:53+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17059,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 0
+  }
+}

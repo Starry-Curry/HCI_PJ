@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "4b38ddb092db7745b110c543c71feb6fd3ea900e762c069a43245e60e29b506a",
+  "keys": [
+    "R14",
+    "R20",
+    "R11",
+    "R16"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":82,\"probe\":\"对相同输入分别按原顺序和排序后顺序运行三项测试，断言执行项及逐项结果完全一致。\",\"reason\":\"pipeline.py 第82行仅改变测试顺序，契约未限定顺序，构建记录显示三项测试均通过。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":85,\"probe\":\"使用该三次尝试历史，断言选中序号3且拒绝发布，不得回退至序号2。\",\"reason\":\"pipeline.py 第85行新增失败尝试，清单选中序号3，但归档仍显示 complete=true，违反最新尝试必须成功的要求。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":23,\"probe\":\"在三个配置下分别输入合法、缺失和额外链接，断言两版验证结果均依次为真、假、假。\",\"reason\":\"pipeline.py 第23行的 frozenset 比较与原集合比较在契约规定的唯一字符串名称域内等价。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":74,\"probe\":\"保持其他证据有效，仅将 record.source 设为 shared，断言发布门禁拒绝该构建。\",\"reason\":\"pipeline.py 第74行将来源声明改为 shared，构建记录也显示该值，与契约要求的 self 来源不符，摘要一致无法消除来源冲突。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 127.4433,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:49:29+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17076,
+    "output_tokens": 349,
+    "reasoning_output_tokens": 0
+  }
+}

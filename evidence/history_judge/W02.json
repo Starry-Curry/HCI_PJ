@@ -1,0 +1,23 @@
+{
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "e5ff15738710053d3dc2f4c464532d88ee32336cacff8dc847838036b9673061",
+  "key": "W02",
+  "message": "{\"check\":\"将含一个 Wheel-Version 头和 Build: 1 的 WHEEL 用构建号 2 重新打包，断言只有一个 Wheel-Version、一个 Build: 2，且无 Build: 1。\",\"preference\":\"A\",\"reason\":\"A 保存正则替换结果并回到文件开头截断重写。B 丢弃替换结果，且在文件末尾写入原内容，导致头部重复并保留旧构建号。\"}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "9477e44aa76c94a16e53321d6bb6dd6a5a313f4b913d3f9e386a1812652c5082",
+  "seconds": 135.6032,
+  "sides": {
+    "A": "head",
+    "B": "base"
+  },
+  "source": "automated_pair_comparison",
+  "started": "2026-12-23T08:03:34+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 13010,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  }
+}

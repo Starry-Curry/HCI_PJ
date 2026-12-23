@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "a3cae0618d3079b0728cbbeed8a674dad4c6602e646820b727f2dab7e3249055",
+  "keys": [
+    "R10",
+    "R17",
+    "R04",
+    "R28"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":75,\"probe\":\"保持其他字段合法，分别检查 backup/Yushu-G1-2.glb 和根目录路径，前者应被拒绝，后者应被接受。\",\"reason\":\"pipeline.py 第75行将记录路径改为 backup/Yushu-G1-2.glb，构建记录确认该值，违反工作区根目录路径限制。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":72,\"probe\":\"使用给定的40位小写 head，断言修改前后的 revision 均与 checkout 完全相同。\",\"reason\":\"pipeline.py 第72行的 strip() 不会改变契约规定的完整小写 Git ID，构建记录中的 head、manifest 和 checkout 也一致。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":24,\"probe\":\"仅将默认模型的 joints 改为 ('shoulder',)，分别调用三种模式的 validate，断言均返回 False。\",\"reason\":\"pipeline.py 第24行仅检查关节集合非空，缺少 elbow 的非空集合仍会被接受，现有空集合测试无法发现该回归。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":27,\"probe\":\"调用 validate(Model(material=False), 'quick')，断言返回 False，当前实现会返回 True。\",\"reason\":\"pipeline.py 第27行使 quick 模式的 material_ok 恒为真，允许其他字段合法但缺少材质的模型通过，违反所有模式的材质要求。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 124.8018,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:53:41+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11904,
+    "input_tokens": 17024,
+    "output_tokens": 358,
+    "reasoning_output_tokens": 0
+  }
+}

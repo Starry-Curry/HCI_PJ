@@ -18,10 +18,18 @@
     "comparison_only": [
       "gpt-6.2-sol",
       "high"
+    ],
+    "machine_judge": [
+      "gpt-6.3-astra",
+      "medium"
     ]
   },
   "rules": "1.1",
   "review_spec": "1.0.0",
   "repeat_seed": 27,
-  "order_seed": 729
+  "order_seed": 729,
+  "review_batch_seed": 2312,
+  "public_pair_seed": 126,
+  "confirmation": "team-v3.1",
+  "upstream_tip": "f5ccd6db79dd9f1de9497ddb72bc022583a5c51c"
 }

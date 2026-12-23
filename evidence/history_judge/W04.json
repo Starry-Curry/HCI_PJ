@@ -1,0 +1,23 @@
+{
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "029ff7e1ed97289a4d0966143cf82d2fe340fe060ff7de89f9be1e2c04e74965",
+  "key": "W04",
+  "message": "{\"check\":\"设置 SOURCE_DATE_EPOCH=0，构建包含已知内容文件的 wheel，重新打开并断言文件内容一致，且 ZIP 条目时间为 1980-01-01 00:00:00。\",\"preference\":\"B\",\"reason\":\"B 将时间戳下限设为 ZIP 支持的 1980 年，避免时间戳 0 转换为 1970 年导致写入失败。A 缺少该保护。\"}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "9477e44aa76c94a16e53321d6bb6dd6a5a313f4b913d3f9e386a1812652c5082",
+  "seconds": 121.1515,
+  "sides": {
+    "A": "base",
+    "B": "head"
+  },
+  "source": "automated_pair_comparison",
+  "started": "2026-12-23T08:05:41+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 13038,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  }
+}

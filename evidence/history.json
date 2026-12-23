@@ -1,0 +1,520 @@
+{
+  "count": 24,
+  "platform": "win32",
+  "project": "https://github.com/pypa/wheel",
+  "python": "3.11.7",
+  "rows": [
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W01",
+        "normal"
+      ],
+      "elapsed": 0.32585,
+      "exit": 0,
+      "key": "W01",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0-py3-none-any.whl | headers=1 builds=0",
+      "revision": "244d9c2efaf55bf07f450df59d305b56c178738a",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W01",
+        "boundary"
+      ],
+      "elapsed": 0.33118,
+      "exit": 0,
+      "key": "W01",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "demo-1.0-py3-none-any.whl | headers=1 builds=1",
+      "revision": "244d9c2efaf55bf07f450df59d305b56c178738a",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W01",
+        "normal"
+      ],
+      "elapsed": 0.32927,
+      "exit": 0,
+      "key": "W01",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0-py3-none-any.whl | headers=1 builds=0",
+      "revision": "e47da52e18c4a9473183ea95fb6d006bc831e806",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W01",
+        "boundary"
+      ],
+      "elapsed": 0.32054,
+      "exit": 0,
+      "key": "W01",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "demo-1.0-3-py3-none-any.whl | headers=1 builds=1",
+      "revision": "e47da52e18c4a9473183ea95fb6d006bc831e806",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W02",
+        "normal"
+      ],
+      "elapsed": 0.31696,
+      "exit": 0,
+      "key": "W02",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0-py3-none-any.whl | headers=1 builds=0",
+      "revision": "b8c4aa055cea0132776e7e53edce3538710d5b68",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W02",
+        "boundary"
+      ],
+      "elapsed": 0.32984,
+      "exit": 0,
+      "key": "W02",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "demo-1.0-3-py3-none-any.whl | headers=2 builds=1",
+      "revision": "b8c4aa055cea0132776e7e53edce3538710d5b68",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W02",
+        "normal"
+      ],
+      "elapsed": 0.30755,
+      "exit": 0,
+      "key": "W02",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0-py3-none-any.whl | headers=1 builds=0",
+      "revision": "3f1a73a2b282ed55044541d3c28e0618d8b1de14",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W02",
+        "boundary"
+      ],
+      "elapsed": 0.31136,
+      "exit": 0,
+      "key": "W02",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "demo-1.0-3-py3-none-any.whl | headers=1 builds=1",
+      "revision": "3f1a73a2b282ed55044541d3c28e0618d8b1de14",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W03",
+        "normal"
+      ],
+      "elapsed": 0.309,
+      "exit": 0,
+      "key": "W03",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "0acd203cd896afec7f715aa2ff5980a403459a3b",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W03",
+        "boundary"
+      ],
+      "elapsed": 0.30433,
+      "exit": 0,
+      "key": "W03",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "WheelError No hash found for file 'demo/part,1.txt'",
+      "revision": "0acd203cd896afec7f715aa2ff5980a403459a3b",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W03",
+        "normal"
+      ],
+      "elapsed": 0.28831,
+      "exit": 0,
+      "key": "W03",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "5846dacf8d4d48ad9278ded327cbb5f0917a238b",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W03",
+        "boundary"
+      ],
+      "elapsed": 0.29438,
+      "exit": 0,
+      "key": "W03",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "5846dacf8d4d48ad9278ded327cbb5f0917a238b",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W04",
+        "normal"
+      ],
+      "elapsed": 0.33824,
+      "exit": 0,
+      "key": "W04",
+      "meets": true,
+      "mode": "normal",
+      "observation": "namever=demo-1.0 year=2021",
+      "revision": "88f02bc335d5404991e532e7f3b0fc80437bf4e0",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W04",
+        "boundary"
+      ],
+      "elapsed": 0.33387,
+      "exit": 0,
+      "key": "W04",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "ValueError ZIP does not support timestamps before 1980",
+      "revision": "88f02bc335d5404991e532e7f3b0fc80437bf4e0",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W04",
+        "normal"
+      ],
+      "elapsed": 0.33326,
+      "exit": 0,
+      "key": "W04",
+      "meets": true,
+      "mode": "normal",
+      "observation": "namever=demo-1.0 year=2021",
+      "revision": "ef6b4027e74a8271d89ee44b38e43e273882ef77",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W04",
+        "boundary"
+      ],
+      "elapsed": 0.32643,
+      "exit": 0,
+      "key": "W04",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "namever=demo-1.0 year=1980",
+      "revision": "ef6b4027e74a8271d89ee44b38e43e273882ef77",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W05",
+        "normal"
+      ],
+      "elapsed": 0.34431,
+      "exit": 0,
+      "key": "W05",
+      "meets": true,
+      "mode": "normal",
+      "observation": "namever=demo-1.0 year=2021",
+      "revision": "6f1608dc1a88f00d2390b9044bd655753f39234c",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W05",
+        "boundary"
+      ],
+      "elapsed": 0.34299,
+      "exit": 0,
+      "key": "W05",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "WheelError Bad wheel filename 'demo-1.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl'",
+      "revision": "6f1608dc1a88f00d2390b9044bd655753f39234c",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W05",
+        "normal"
+      ],
+      "elapsed": 0.3427,
+      "exit": 0,
+      "key": "W05",
+      "meets": true,
+      "mode": "normal",
+      "observation": "namever=demo-1.0 year=2021",
+      "revision": "44193907eb308930de05deed863fb4d157c5c866",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W05",
+        "boundary"
+      ],
+      "elapsed": 0.32987,
+      "exit": 0,
+      "key": "W05",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "namever=demo-1.0 year=2021",
+      "revision": "44193907eb308930de05deed863fb4d157c5c866",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W06",
+        "normal"
+      ],
+      "elapsed": 0.34565,
+      "exit": 0,
+      "key": "W06",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "5718957928ece25eb0d1c12023c71dea4fcb5cf9",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W06",
+        "boundary"
+      ],
+      "elapsed": 0.33329,
+      "exit": 0,
+      "key": "W06",
+      "meets": false,
+      "mode": "boundary",
+      "observation": "WheelError Missing Demo-1.0.dist-info/RECORD file",
+      "revision": "5718957928ece25eb0d1c12023c71dea4fcb5cf9",
+      "side": "base"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W06",
+        "normal"
+      ],
+      "elapsed": 0.32875,
+      "exit": 0,
+      "key": "W06",
+      "meets": true,
+      "mode": "normal",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "d5a1763ce927618bfa7d82abe334d0d14a93cc37",
+      "side": "head"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-S",
+        "-B",
+        "-X",
+        "utf8",
+        "study/wheel_probe.py",
+        "W06",
+        "boundary"
+      ],
+      "elapsed": 0.33921,
+      "exit": 0,
+      "key": "W06",
+      "meets": true,
+      "mode": "boundary",
+      "observation": "demo-1.0.dist-info/RECORD | readback=True",
+      "revision": "d5a1763ce927618bfa7d82abe334d0d14a93cc37",
+      "side": "head"
+    }
+  ],
+  "sample_size": 6,
+  "source_sha256": "bbd849b328674dfcb42d284a9d2b4bd04d11a03c3979c956da4c450b73cde889",
+  "totals": {
+    "base_boundary": 0,
+    "base_normal": 6,
+    "head_boundary": 6,
+    "head_normal": 6
+  }
+}

@@ -23,6 +23,12 @@ jobs:
           python -B -m study.verify
           python -B -m study.audit
           python -B -m study.boundaries
+      - name: Check 6 historical fixes, machine evaluations and prospective form allocation
+        run: |
+          python -B -m study.history
+          python -B -m study.judge
+          python -B -m study.history_judge
+          python -B -m study.confirm
       - name: Rebuild 48 independent commits and compare 96 executions
         run: python -B -m study.reproduce --out runtime/rebuilt --reviews evidence/live/main
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

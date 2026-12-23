@@ -20,6 +20,8 @@ def main():
             print(compact(r.stderr));raise SystemExit(r.returncode)
     try:
         run(["unittest","discover","-s","tests","-v"]);run(["study.verify"]);run(["study.audit"]);run(["study.boundaries"])
+        for module in ("study.history","study.judge","study.history_judge","study.confirm"):
+            run([module])
         for key in ("R42","R38","R24"):
             base=str(root.relative_to(ROOT)/key)
             run(["study.reproduce","--subset",key,"--out",base,"--reviews","evidence/live/main"])

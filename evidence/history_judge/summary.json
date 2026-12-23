@@ -1,0 +1,30 @@
+{
+  "agrees": 6,
+  "n": 6,
+  "pairs": {
+    "W01": {
+      "agrees": true,
+      "selected": "A"
+    },
+    "W02": {
+      "agrees": true,
+      "selected": "A"
+    },
+    "W03": {
+      "agrees": true,
+      "selected": "B"
+    },
+    "W04": {
+      "agrees": true,
+      "selected": "B"
+    },
+    "W05": {
+      "agrees": true,
+      "selected": "A"
+    },
+    "W06": {
+      "agrees": true,
+      "selected": "B"
+    }
+  }
+}

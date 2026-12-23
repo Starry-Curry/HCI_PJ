@@ -1,0 +1,23 @@
+{
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "f45d9c0a0bdda159a7ccbbc63520602d2aa2ea2df6ddf47f04b1876f082a7c2c",
+  "key": "W01",
+  "message": "{\"check\":\"在 WHEEL 中写入 Build: 3 和 Tag: py3-none-any，不指定构建号重新打包，检查文件名是否为 demo-1.0-3-py3-none-any.whl。\",\"preference\":\"A\",\"reason\":\"A 会读取并沿用 WHEEL 中已有的构建号 3，确保文件名与元数据一致。B 仅读取 Tag，未显式传入构建号时文件名会缺少 3。\"}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "9477e44aa76c94a16e53321d6bb6dd6a5a313f4b913d3f9e386a1812652c5082",
+  "seconds": 127.0069,
+  "sides": {
+    "A": "head",
+    "B": "base"
+  },
+  "source": "automated_pair_comparison",
+  "started": "2026-12-23T08:03:34+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 13535,
+    "output_tokens": 126,
+    "reasoning_output_tokens": 8
+  }
+}

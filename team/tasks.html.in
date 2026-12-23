@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交付检查 · 组员任务</title>
+<style>
+:root{--ink:#153643;--sub:#526972;--green:#096759;--edge:#d4e2df;--paper:#fff;--tint:#ebf6f2}
+*{box-sizing:border-box}body{margin:0;background:#eef3f2;color:var(--ink);font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:900px;margin:34px auto;padding:0 18px}header{border-radius:16px 16px 0 0;background:#113748;color:#fff;padding:24px 30px;border-bottom:4px solid #48b99e}
+header small{color:#a6eadb;letter-spacing:1.6px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:27px;margin:6px 0}h2{font-size:21px}h3{font-size:17px;margin:18px 0 6px}
+section{padding:20px 30px;background:var(--paper);border-bottom:1px solid var(--edge)}section:last-child{border-radius:0 0 14px 14px}button,select,input,textarea{color:inherit;background:#fff;border:1px solid #adbfbd;font:inherit;max-width:100%;border-radius:8px;padding:8px 14px}
+select,button,summary{cursor:pointer}button{font-weight:600}button.primary,button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}button:disabled,select:disabled{opacity:.6;cursor:default}
+button:hover:not(:disabled){box-shadow:0 0 0 2px #7ec6b6}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d59631}textarea{width:100%;min-height:80px}
+summary{color:var(--green);font-weight:600}small,.sub{color:var(--sub);font-size:14px}.line{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.line + .line{margin-top:10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:20px}.card{border:1px solid var(--edge);padding:18px;border-radius:10px}
+.flag{background:var(--tint);padding:12px 16px;border-radius:9px;color:#115747;margin:10px 0}#msg{color:#963b1c;font-weight:500;margin:6px 0}details{margin:13px 0}progress{width:100%;accent-color:var(--green);height:8px}
+pre{font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4f4;padding:14px;border-radius:8px}code{overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:auto 1fr;margin:14px 0;gap:1px;background:#d9e6e3}dt,dd{margin:0;padding:7px 12px;overflow-wrap:anywhere}dt{background:#eef6f5;color:#345e5d}dd{background:#f9fbfa}#actions{position:relative}#savefile{margin-left:auto}
+[hidden]{display:none!important}@media(max-width:620px){main{padding:0 9px;margin:12px auto}.grid{grid-template-columns:1fr}header,section{padding:14px}h1{font-size:22px}#savefile{margin-left:0}dd,dt{padding:5px}dl{font-size:14px}}
+</style></head>
+<body><main>
+<header><small>人机交互　 /　 选题 04　　组内使用</small><h1>交付检查 · 组员任务</h1>先看规则，再用自己的话说明依据。数据只留在本机。</header>
+<section id="top"><div class="line"><label for="who">我的编号</label><select id="who"><option value="">请选择</option><option>甲</option><option>乙</option><option>丙</option><option>丁</option></select><button id="open" class="primary">进入任务</button><button id="savefile" hidden>导出我的 JSON</button></div>
+<details id="recover"><summary>从本人上次导出的记录继续</summary><input type="file" id="file" accept=".json"></details>
+<div id="summary" class="sub"></div><div role="status" id="msg"></div></section>
+<section id="panel"><h2>一份文件，两项任务</h2>
+<div class="grid"><div class="card"><h3>01　交叉复核 · 每人 6 题</h3>每道题是一处新代码修改。阅读规则和中文变化说明，选择是否符合要求。另一位同学会独立检查同一题。请先独立判断，无法确定可以标记讨论。</div>
+<div class="card"><h3>02　交互体验 · 自选 8 题</h3>阅读日志或整理后的字段，判断能否立即交付。比较两种界面下的正确率与判断时间。可以直接开始，无需先完成复核。</div></div>
+<p class="sub">本页不展示参考答案，不会自动上传。请使用真实编号独立完成。请勿将已保存的答卷当作新的答卷分发。</p></section>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),g=id=>document.getElementById(id),P=g('panel')
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let user='',answers={},ux=[],slot=0,clock=null,interrupted=false
+const todo=()=>D.roles[user].cases
+function showMessage(t=''){g('msg').textContent=t}
+function counts(){g('summary').textContent=user+'　·　已保存复核 '+Object.keys(answers).length+'/6　·　体验 '+ux.length+'/8　·　离开前请导出当前记录'}
+function enter(w){
+ if(!Object.hasOwn(D.roles,w))return showMessage('请先选择自己的编号。')
+ user=w;g('who').value=w;g('who').disabled=true;g('open').hidden=true;g('recover').hidden=true;g('savefile').hidden=false;home()
+}
+g('open').onclick=()=>enter(g('who').value)
+g('file').onchange=async e=>{
+ try{
+ const d=JSON.parse(await e.target.files[0].text()),ids=D.roles[d.reviewer]?.cases
+ if(d.version!==D.version||d.study!==D.study||d.source!=='member_form'||!ids||!Array.isArray(d.ux)||d.ux.length>8)throw Error()
+ for(const [k,v] of Object.entries(d.answers))if(!ids.includes(k)||D.items[k].head!==v.head||typeof v.reason!=='string'||!['pass','block','unsure'].includes(v.label)||!['self','assisted'].includes(v.assistance))throw Error()
+ if(!d.ux.every((r,i)=>r.id===D.roles[d.reviewer].ux[i][0]&&r.view===D.roles[d.reviewer].ux[i][1]&&['yes','no'].includes(r.answer)&&typeof r.action==='string'&&r.seconds>0))throw Error()
+ answers=d.answers;ux=d.ux;enter(d.reviewer)
+ }catch{showMessage('无法载入。请选择本版页面导出的本人 JSON 文件。')}
+}
+g('savefile').onclick=()=>{
+ const data={version:D.version,study:D.study,source:'member_form',reviewer:user,answers,ux}
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}))
+ const a=document.createElement('a');a.href=url;a.download='任务_'+user+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+ showMessage('已请求下载。只包含已保存项目，请核对下载文件并保留最后一版。')
+}
+function home(){
+ clock=null;counts();showMessage()
+ const count=Object.keys(answers).length
+ P.innerHTML='<h2>选择任务</h2><div class="grid"><div class="card"><h3>交叉复核　'+count+'/6</h3><p>每题读一条规则和一处改动，写一句理由。若参考过 AI 的解释，请据实标记。</p><button id="check" class="primary">'+(count===6?'检查已保存的判断':count?'继续复核':'开始复核')+'</button></div><div class="card"><h3>交互体验　'+ux.length+'/8</h3><p>建议连续完成。读完规则再开始，看到题目后开始计时。</p><button id="demo" '+(ux.length===8?'disabled':'')+'>'+(ux.length===8?'体验已完成':'查看体验说明')+'</button></div></div><div class="flag">每人只交一份最新 JSON。若完成体验，请再次导出，替换之前的文件。</div>'
+ g('check').onclick=()=>{slot=Math.max(0,todo().findIndex(id=>!answers[id]));label()}
+ g('demo').onclick=instructions
+}
+function label(){
+ showMessage();counts()
+ const id=todo()[slot],r=D.items[id],old=answers[id]||{}
+ P.innerHTML='<div class="line"><strong>交叉复核　'+(slot+1)+' / 6</strong><small>'+id+' · '+r.head.slice(0,10)+'</small></div><progress value="'+Object.keys(answers).length+'" max="6"></progress><h2>'+esc(r.title)+'</h2><div class="flag"><b>要求</b>　'+esc(r.rule)+'</div><h3>这一次改了什么</h3><p>'+esc(r.description)+'</p><p class="sub">'+esc(r.guide)+'</p><details><summary>对照原始代码</summary><pre>改前　'+esc(r.before)+'\n改后　'+esc(r.after)+'</pre><small>目标提交 <code>'+r.head+'</code></small></details><div class="line"><label>我的判断 <select id="v"><option value="">请选择</option><option value="pass">应通过</option><option value="block">应阻断</option><option value="unsure">有疑问，需讨论</option></select></label><label>判断过程 <select id="help"><option value="">请选择</option><option value="self">本人独立阅读</option><option value="assisted">参考过 AI 解释</option></select></label></div><label for="why">依据或疑问</label><textarea id="why" placeholder="用一句话描述你的判断。可以举一个具体输入。"></textarea><div class="line"><button id="back">返回首页</button><button id="prev">上一题</button><button class="primary" id="next">保存并继续</button></div>'
+ g('v').value=old.label||'';g('help').value=old.assistance||'';g('why').value=old.reason||''
+ g('back').onclick=home;g('prev').disabled=!slot;g('prev').onclick=()=>{slot--;label()}
+ g('next').onclick=()=>{
+ const reason=g('why').value.trim(),v=g('v').value,assistance=g('help').value
+ if(!v||!assistance||!reason)return showMessage('请填写判断、判断过程和理由。')
+ answers[id]={head:r.head,label:v,reason,assistance,at:new Date().toISOString()}
+ if(slot<5){slot++;label()}else{home();showMessage('请核对保存条数，然后点击上方的导出按钮。')}
+ window.scrollTo(0,0)
+ }
+}
+function instructions(){
+ showMessage()
+ P.innerHTML='<h2>体验任务 · 现在还未计时</h2><p>你是负责交付的同学。每次只看一份记录，判断现在能否直接交付。</p><div class="flag">只有以下条件全部满足才可以交付。代码编号和文件摘要各自匹配，三项测试均通过，规则没有报错，并且审查为低风险。本组没有额外人工批准。</div><p>两种页面显示同一组字段。一种是日志摘录，另一种是中文整理。编号和摘要只显示足以区分本题的前缀。</p><p class="sub">head 为当前版本，tested 为测试版本。file 和 archived 为验证及包内文件摘要。pass 表示通过，skipped 表示跳过。issues 为空数组表示无规则错误。risk 的 low、high、uncertain 分别表示低风险、高风险和存疑。</p><p>点击判断即停止本题计时，再填写依据和下一步。离开标签页的题目标记为中断。请独立作答，不借助 AI 或查阅答案。</p><div class="line"><button id="home">返回</button><button id="go" class="primary">开始第 '+(ux.length+1)+' 题</button></div>'
+ g('home').onclick=home;g('go').onclick=trial
+}
+document.addEventListener('visibilitychange',()=>{if(clock!==null&&document.hidden)interrupted=true})
+function trial(){
+ counts();showMessage();window.scrollTo(0,0)
+ const [id,view]=D.roles[user].ux[ux.length],{id:unused,...r}=D.ux[id-1]
+ const lookup={pass:'通过',fail:'失败',skipped:'跳过',low:'低风险',high:'高风险',uncertain:'存疑'}
+ const table=[['当前 / 测试版本',r.head+' / '+r.tested],['验证 / 包内摘要',r.file+' / '+r.archived],['测试',Object.entries(r.tests).map(([k,v])=>k+' '+lookup[v]).join('，')],['规则错误',r.issues.join('，')||'无'],['审查风险',lookup[r.risk]]]
+ const viewdata=view==='raw'?'<pre>'+esc(JSON.stringify(r,null,2))+'</pre>':'<dl>'+table.map(([a,b])=>'<dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl>'
+ P.innerHTML='<small>交互体验　'+(ux.length+1)+' / 8　·　'+(view==='raw'?'日志摘录':'中文整理')+'</small><h2>现在能直接交付吗？</h2><p class="sub">需要版本和摘要匹配、三项测试通过、无规则错误且审查风险低。</p>'+viewdata+'<div class="line"><button id="yes">能交付</button><button id="no">不能交付</button></div><div id="finish"></div>'
+ let selected=null
+ for(const answer of ['yes','no'])g(answer).onclick=()=>{
+ if(clock===null||selected)return
+ const seconds=(performance.now()-clock)/1000;clock=null;selected=answer
+ for(const b of ['yes','no']){g(b).disabled=true;g(b).setAttribute('aria-pressed',String(answer===b))}
+ g('finish').innerHTML='<h3>计时结束</h3><label for="action">你根据什么作出判断，下一步怎么做？</label><textarea id="action"></textarea><button class="primary" id="store">保存并继续</button>'
+ g('store').onclick=()=>{const action=g('action').value.trim();if(!action)return showMessage('请写下依据和下一步行动。')
+ ux.push({id,view,answer:selected,seconds,action,interrupted,at:new Date().toISOString()})
+ if(ux.length<8)trial();else{home();showMessage('体验任务已完成。请导出最新 JSON。')}}
+ }
+ interrupted=document.hidden;clock=performance.now()
+}
+</script></body></html>

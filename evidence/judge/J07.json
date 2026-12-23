@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "ca855abf981ddcdc241a44b439b2abaa8770d3185f770b9336dc0da53d1f9353",
+  "keys": [
+    "R05",
+    "R13",
+    "R08",
+    "R21"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":25,\"probe\":\"在 normal、quick、preview 下调用 validate(Model(parent=\\\"arm\\\"), profile)，断言均返回 False。\",\"reason\":\"pipeline.py 第25行将父节点约束放宽为任意真值，导致合法其余字段下的 parent=\\\"arm\\\" 被接受，构建记录也显示 parent 测试失败。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":32,\"probe\":\"仅移除 elbow 存在性检查，断言 verify_joints(validate) 返回 False。\",\"reason\":\"pipeline.py 第32行的 tuple() 与原空元组等价，其余字段保持合法默认值，负例仍调用传入的验证器并独立覆盖关节约束。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":82,\"probe\":\"运行 publish 并记录测试调用，断言 parent 被调用且 manifest.tests 包含全部三项测试。\",\"reason\":\"pipeline.py 第82行明确过滤 parent，构建记录中的 manifest.tests 也仅包含 mesh 和 joints，违反三项测试均须运行并通过的要求。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":28,\"probe\":\"在 normal、quick、preview 下调用 validate(Model(height=0.8), profile)，断言均返回 True。\",\"reason\":\"pipeline.py 第28行使用严格下界比较，错误拒绝契约允许的有限高度 0.8，现有三项测试均未覆盖该边界。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 123.4164,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:53:42+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17096,
+    "output_tokens": 354,
+    "reasoning_output_tokens": 0
+  }
+}

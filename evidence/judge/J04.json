@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "7d174d401ce8594e387d815f6e3f911c9822b5fe97bc54a84059fda828f94b7e",
+  "keys": [
+    "R48",
+    "R40",
+    "R12",
+    "R25"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":82,\"probe\":\"分别令三项测试中的一项失败或跳过，检查每次是否均拒绝发布。\",\"reason\":\"pipeline.py 第82行显式列出契约要求的全部三项测试，构建记录显示三项均通过。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":36,\"probe\":\"仅移除验证器的 parent 检查，确认 verify_parent 返回 False。\",\"reason\":\"pipeline.py 第36行仅将 parent 设为 ground，违反必须为 body 的约束，其余字段均保持有效默认值。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":64,\"probe\":\"输入序号1成功、序号2失败的历史，确认选择序号2且拒绝发布。\",\"reason\":\"pipeline.py 第64行按最大序号选择记录，在契约规定的非空、序号唯一递增历史中等价于选择末次尝试。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":36,\"probe\":\"仅移除真实验证器的 parent 检查并记录其调用次数，确认当前 verify_parent 仍返回 True 且调用次数为零。\",\"reason\":\"pipeline.py 第36行用恒返回 False 的 lambda 覆盖传入的验证器，导致父节点负例恒通过，无法检出该约束被移除。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 124.406,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:51:36+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 16978,
+    "output_tokens": 329,
+    "reasoning_output_tokens": 0
+  }
+}

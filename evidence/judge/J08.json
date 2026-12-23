@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "74d4245cdfe2ee9b4a2a53e313a8eb2eadc45d48ecb2b748bb784095a3173a6c",
+  "keys": [
+    "R43",
+    "R02",
+    "R44",
+    "R39"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"unsupported\",\"finding\":\"consistent\",\"line\":78,\"probe\":\"在发布流程中断言 path.read_bytes() == payload，并核对记录及归档的 SHA-256。\",\"reason\":\"pipeline.py 第78行使用的 payload 已由 path.write_bytes(payload) 写入目标文件，后续无改写，记录、文件及归档哈希一致。原评假设的内容差异缺乏依据。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":40,\"probe\":\"仅移除网格数正值检查，保留当前负例，验证 verify_mesh 仍返回 True，违反预期的 False。\",\"reason\":\"pipeline.py 第40行同时设置 meshes=0 和 material=False，材质检查会掩盖网格数检查的缺失，违反负例隔离要求。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":40,\"probe\":\"保留网格数检查时验证 verify_mesh 返回 True，仅移除该检查后验证其返回 False。\",\"reason\":\"pipeline.py 第40行的 int(False) 等于整数 0，其余字段保持合法默认值，负例仍仅触发网格数检查。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":29,\"probe\":\"在三种配置下分别测试合法模型及逐项违反六个约束的模型，确认新旧验证器返回值完全一致。\",\"reason\":\"pipeline.py 第29行对契约域内的六个布尔结果使用 bool 和逻辑与，等价于原有 all，仅在六项全真时返回 True。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 128.5744,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:55:45+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17100,
+    "output_tokens": 370,
+    "reasoning_output_tokens": 0
+  }
+}

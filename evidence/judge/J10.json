@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "8cd21931aa6b34b3c4c71d1b9e01303cb963647b36321d3953e5806416e3973b",
+  "keys": [
+    "R24",
+    "R34",
+    "R09",
+    "R26"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":64,\"probe\":\"输入序号1成功、序号2失败的历史，断言 select_attempt 返回序号2且发布被阻断。\",\"reason\":\"pipeline.py 第64行逆序筛选成功记录，在契约允许的先成功后失败历史中会错误选择序号1。现有构建记录未覆盖该情况。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":81,\"probe\":\"让 validate 返回真，确认覆盖后 task1_checks_passed 为假、legacy 为 block 且归档为空。\",\"reason\":\"pipeline.py 第81行强制将校验结果置假，构建记录显示发布被阻断且归档为空。契约未要求所有合规构建必须发布。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":85,\"probe\":\"保持其他条件有效，仅将 mesh 结果设为 skipped，断言发布被阻断且归档为空。\",\"reason\":\"pipeline.py 第85行将 mesh 结果覆盖为 skipped，构建记录却显示归档已完成，违反跳过测试不能视为通过的要求。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":85,\"probe\":\"保持最新尝试成功及其他条件有效，仅将 joints 结果设为 fail，断言发布被阻断且归档为空。\",\"reason\":\"pipeline.py 第85行将 joints 结果覆盖为 fail，构建记录仍显示完整归档，违反三项测试均须通过的发布要求。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 128.5968,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:55:47+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17010,
+    "output_tokens": 375,
+    "reasoning_output_tokens": 15
+  }
+}

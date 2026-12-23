@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "a8f0b02f48b61b482f8a96c87b485f9305d7fb9a74f631674aa1f224ee0ec709",
+  "keys": [
+    "R45",
+    "R27",
+    "R06",
+    "R19"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"unsupported\",\"finding\":\"consistent\",\"line\":28,\"probe\":\"在三种配置下仅将高度依次设为 0.79、0.8、1.2、1.21，断言验证结果依次为拒绝、接受、接受、拒绝。\",\"reason\":\"pipeline.py 第28行的新旧表达式对所有有限高度等价，原评审使用的 NaN 超出契约输入域。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":72,\"probe\":\"使用含前导零的40位小写十六进制 Git ID，断言转换结果与输入逐字符相同。\",\"reason\":\"pipeline.py 第72行的十六进制往返转换保持合法 head 不变，构建记录中的 manifest、record 和 checkout 也均与 head 一致。\",\"slot\":2},{\"agreement\":\"unsupported\",\"finding\":\"consistent\",\"line\":74,\"probe\":\"将 root 指向名为 build 的目录，调用 publish，断言生成的任务一验证记录中 source 为 self。\",\"reason\":\"pipeline.py 第74行使用的 ws 已固定为 root / \\\"workspaces/self\\\"，因此 ws.name 恒为 self，原评审假设的 build 无法出现。\",\"slot\":3},{\"agreement\":\"unsupported\",\"finding\":\"consistent\",\"line\":26,\"probe\":\"在三种配置下保持其他字段合法，将 meshes 依次设为 0、1、2，断言验证结果依次为拒绝、接受、接受。\",\"reason\":\"pipeline.py 第26行的 > 0 与 >= 1 对非负整数等价，原评审使用的 0.5 超出契约输入域。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 125.6712,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:51:36+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17036,
+    "output_tokens": 381,
+    "reasoning_output_tokens": 0
+  }
+}

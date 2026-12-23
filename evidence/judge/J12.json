@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "85cbdcf2958e273c21835711047026497f15c5fef548cafaaadd476d3ce459e7",
+  "keys": [
+    "R01",
+    "R31",
+    "R46",
+    "R47"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":73,\"probe\":\"传入合法的40位小写 Git ID，断言 record.base 与输入完全相同。\",\"reason\":\"pipeline.py 第73行的 lower() 对契约规定的小写 base 不改变其值，构建记录也与输入一致。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":23,\"probe\":\"仅将模型的 links 改为 (\\\"body\\\", \\\"leg\\\")，断言 normal、quick、preview 下的 validate 均返回 False。\",\"reason\":\"pipeline.py 第23行仅检查链接数量，两个互异名称 body 和 leg 符合输入域，却会在缺少 arm 时被接受。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":64,\"probe\":\"传入序号1成功、序号2失败的历史，断言 select_attempt 返回序号2且状态为 failed。\",\"reason\":\"pipeline.py 第64行对非空有序历史反转后取首项，等价于取原末项，构建记录也显示选中序号2。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":32,\"probe\":\"仅移除 validate 中的 joints 检查，将修改后的验证器传给 verify_joints，断言返回 False。\",\"reason\":\"pipeline.py 第32行提前返回 True，导致传入的验证器永远不会被调用，即使移除关节检查，负例仍会报告成功。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 128.655,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:57:54+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 16948,
+    "output_tokens": 345,
+    "reasoning_output_tokens": 0
+  }
+}

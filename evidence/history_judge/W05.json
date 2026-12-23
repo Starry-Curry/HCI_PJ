@@ -1,0 +1,23 @@
+{
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "6bfd786220c271c9519bcea113207160c6f903f0a0537cffb783987b71a61fb6",
+  "key": "W05",
+  "message": "{\"check\":\"尝试生成并重新打开 demo-1.0-py3-none-linux_x86_64.win_amd64.whl，检查 plat 是否完整解析为 linux_x86_64.win_amd64。A 可匹配，B 无法匹配。\",\"preference\":\"A\",\"reason\":\"A 的平台字段使用 \\\\S+，允许两个平台标签以点分隔。B 使用 [^.]+?，排除了分隔点，无法识别双平台标签的包。\"}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "9477e44aa76c94a16e53321d6bb6dd6a5a313f4b913d3f9e386a1812652c5082",
+  "seconds": 123.9985,
+  "sides": {
+    "A": "head",
+    "B": "base"
+  },
+  "source": "automated_pair_comparison",
+  "started": "2026-12-23T08:05:42+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 13089,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  }
+}

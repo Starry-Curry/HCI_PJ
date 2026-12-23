@@ -1,0 +1,69 @@
+{
+  "all": {
+    "agreement": {
+      "supported": 43,
+      "unsupported": 5
+    },
+    "different_from_first": [
+      "R06",
+      "R18",
+      "R19",
+      "R43",
+      "R45"
+    ],
+    "diverges_from_contract": [
+      "R34",
+      "R41"
+    ],
+    "findings": {
+      "block_consistent": 2,
+      "block_violation": 22,
+      "pass_consistent": 24
+    }
+  },
+  "dev": {
+    "agreement": {
+      "supported": 29,
+      "unsupported": 3
+    },
+    "different_from_first": [
+      "R06",
+      "R18",
+      "R19"
+    ],
+    "diverges_from_contract": [
+      "R34",
+      "R41"
+    ],
+    "findings": {
+      "block_consistent": 2,
+      "block_violation": 14,
+      "pass_consistent": 16
+    }
+  },
+  "items": 48,
+  "reserved": {
+    "agreement": {
+      "supported": 14,
+      "unsupported": 2
+    },
+    "different_from_first": [
+      "R43",
+      "R45"
+    ],
+    "diverges_from_contract": [],
+    "findings": {
+      "block_violation": 8,
+      "pass_consistent": 8
+    }
+  },
+  "scope": "machine evaluation only; prior review visible; post-hoc, no human labels",
+  "tasks": 12,
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11904,
+    "input_tokens": 204586,
+    "output_tokens": 4435,
+    "reasoning_output_tokens": 51
+  }
+}

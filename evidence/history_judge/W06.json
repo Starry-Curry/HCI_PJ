@@ -1,0 +1,23 @@
+{
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "b5ceee22c981923cb19661dd1657ff28d0f6d4076213c6d077a6631ebf676838",
+  "key": "W06",
+  "message": "{\"check\":\"构造 MyPkg-1.0-py3-none-any.whl，内部使用 mypkg-1.0.dist-info/RECORD，写入有效记录，验证能打开 wheel 并读回 RECORD 原文。A 抛出 WheelError，B 应成功。\",\"preference\":\"B\",\"reason\":\"B 在默认路径不存在时忽略大小写查找 RECORD，并更新实际目录和文件路径，使规范化为小写的目录可被正确读取。A 仅按文件名推导路径，无法处理该情况。\"}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "9477e44aa76c94a16e53321d6bb6dd6a5a313f4b913d3f9e386a1812652c5082",
+  "seconds": 120.2254,
+  "sides": {
+    "A": "base",
+    "B": "head"
+  },
+  "source": "automated_pair_comparison",
+  "started": "2026-12-23T08:05:50+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 13057,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "e82d852d6ba371afe22093dea93bd0a5fdecbffe0d9d092a3528b0a447069ddf",
+  "keys": [
+    "R32",
+    "R23",
+    "R29",
+    "R38"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":72,\"probe\":\"使用不同的 base 和 head 构建，断言验证记录的 head 与 checkout 及清单的 head 均一致。\",\"reason\":\"pipeline.py 第72行将 revision 设为 base，导致验证记录的 head 为 cce872b…，与当前构建的 7450255… 不符。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":75,\"probe\":\"检查 ./Yushu-G1-2.glb 是否指向工作区根目录的目标文件，并逐字节比较验证文件与归档内容。\",\"reason\":\"pipeline.py 第75行仅添加契约允许的前导 ./，记录与归档均为528字节且 SHA-256 一致。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":24,\"probe\":\"调用 validate(Model(joints=()), \\\"preview\\\")，断言返回 False，并确认仅移除 elbow 检查时该负例测试失败。\",\"reason\":\"pipeline.py 第24行使 preview 模式直接满足 joints_ok，导致其余字段均合法但缺少 elbow 的模型被接受，现有 normal 模式测试无法发现该问题。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":81,\"probe\":\"在验证后用等长但内容不同的 GLB 替换原文件，断言发布被阻止，并核对成功归档的 SHA-256 与验证记录一致。\",\"reason\":\"pipeline.py 第81行在验证记录生成后重写 GLB，记录与归档虽同为528字节，但 SHA-256 分别为 80970cb8… 和 bac17d34…，证明内容发生变化。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 124.9449,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:51:36+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17089,
+    "output_tokens": 396,
+    "reasoning_output_tokens": 0
+  }
+}

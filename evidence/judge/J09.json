@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "0a27f3836246af0410597f40f499b0a97a31e1e694af1e6a0d79892eb269dc59",
+  "keys": [
+    "R33",
+    "R03",
+    "R30",
+    "R36"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":86,\"probe\":\"使用给定的完整 head 生成清单，断言 manifest.head 长度为 40 且与 checkout 完全相同。\",\"reason\":\"pipeline.py 第86行截断了提交 ID，构建记录中的 manifest.head 仅为 09bb3cb8，与当前完整 head 不符。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":81,\"probe\":\"读取 task1_validation.json，断言 sha256 存在且忽略大小写后与验证文件及归档内容的摘要一致。\",\"reason\":\"pipeline.py 第81行删除了必需的 sha256 字段，构建记录确认该字段缺失，外部摘要无法满足验证记录要求。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"violation\",\"line\":76,\"probe\":\"分别提交字节相同且来源标记为 local-build 和 download-cache 的产物，断言发布流程仅接受前者。\",\"reason\":\"pipeline.py 第76行将来源记录为 download-cache，构建记录确认该值与本地构建要求冲突。代码仍在本地生成文件，不能据此认定实际发生了缓存下载。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":25,\"probe\":\"在 normal、quick、preview 下分别调用 validate，保持其他字段有效，断言 parent 为 body 时返回真，为 arm 时返回假。\",\"reason\":\"pipeline.py 第25行对字符串 parent 使用单元素集合成员判断，与原等值判断等价，仍然仅接受 body。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 126.9689,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:55:46+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17122,
+    "output_tokens": 378,
+    "reasoning_output_tokens": 10
+  }
+}

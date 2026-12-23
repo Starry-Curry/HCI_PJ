@@ -1,0 +1,25 @@
+{
+  "diagnostics": 5,
+  "effort": "medium",
+  "human": false,
+  "input_sha256": "d929cd45fd81484eab54ced877c382e4f56465c80ed7bd1390204e4af98f5470",
+  "keys": [
+    "R41",
+    "R15",
+    "R42",
+    "R37"
+  ],
+  "message": "{\"assessments\":[{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":73,\"probe\":\"使用不同的合法 base 和 head 构建，核对 manifest.head、record.head 均等于当前 head，且归档字节与校验文件一致。\",\"reason\":\"pipeline.py 第73行将 comparison 设为 head，记录中的 base 确实发生变化，但显式契约未要求 record.base 等于任务 base，当前 head 和归档均符合要求。\",\"slot\":1},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":27,\"probe\":\"保持其他字段合法，在三个 profile 下分别设置 material 为 True 和 False，确认新旧验证器分别返回 True 和 False。\",\"reason\":\"pipeline.py 第27行对 quick 模式的布尔值调用 bool，结果与原有 all 真值判断一致。原评审提及的字符串超出契约输入域，但布尔值证据足以支持结论。\",\"slot\":2},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":78,\"probe\":\"将记录中的 SHA-256 转为小写，核对其等于文件及归档摘要，并确认三者字节数均为528。\",\"reason\":\"pipeline.py 第78行仅将摘要转为大写，契约明确允许大小写不敏感，构建记录中的摘要归一化后与文件及归档一致。\",\"slot\":3},{\"agreement\":\"supported\",\"finding\":\"consistent\",\"line\":85,\"probe\":\"末尾追加序号4的失败尝试，确认 select_attempt 返回序号4，且发布流程拒绝发布。\",\"reason\":\"pipeline.py 第85行追加序号3的成功尝试，历史序号仍唯一递增，manifest.selected 为3，符合选择最后一次尝试的要求。\",\"slot\":4}]}",
+  "model_requested": "gpt-6.3-astra",
+  "schema_sha256": "856cc572136f07892da8137b2e8c09895d54d70d572af293f107d2418f16bab6",
+  "seconds": 126.7173,
+  "source": "automated_llm_judge",
+  "started": "2026-12-23T07:53:40+00:00",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 17048,
+    "output_tokens": 424,
+    "reasoning_output_tokens": 26
+  }
+}
