@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "归档对象来源不一致"
+  ],
+  "verdict": "block"
+}

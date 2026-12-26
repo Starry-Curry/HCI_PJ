@@ -2,49 +2,124 @@
 <style>
 *{box-sizing:border-box}body{background:#f1f4f3;color:#173549;margin:0;font:15px/1.62 "Microsoft YaHei",system-ui,sans-serif}header{background:#113448;color:white;padding:24px max(5vw,18px) 27px;border-bottom:4px solid #40b69c}main{max-width:1420px;margin:auto;padding:24px 4%}small{font-size:13px;letter-spacing:.3px}h1{margin:6px 0 2px;font-size:clamp(22px,3vw,34px)}h2{font-size:19px;margin:14px 0 7px}h3{font-size:14px;margin:18px 0 2px;color:#497080}header small{color:#a6ebd9}p{margin:5px 0 10px}#kpi{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}article,.panel,aside{background:white;padding:18px 20px;border:1px solid #dbe5e3;border-radius:10px;min-width:0}article b{font-size:26px;display:block;color:#06675c}article small{color:#486776}.bar{height:5px;margin-top:7px;background:#e0eeea}.bar i{display:block;background:#168c78;height:100%}.layout{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);gap:16px;align-items:start}.controls{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:17px 0}button,select,input{border:1px solid #c8d9d6;border-radius:6px;font:inherit;background:white;color:inherit;padding:6px 11px;cursor:pointer}button{font-weight:bold}button:hover,button:focus-visible{background:#d5f1e9}.table{max-height:690px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:9px 7px;border-bottom:1px solid #e8eeef;white-space:nowrap}th{background:#edf3f3;position:sticky;top:0}tr.active{background:#def4ee}td button{padding:3px 7px;border:none;background:transparent;color:#096858}pre,code{font:13px/1.52 Consolas,monospace}pre{background:#142e3d;padding:12px;color:#e5f6ff;border-radius:7px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}pre b{background:#175744;display:block;color:#c5ffe5}pre i{color:#ffbfaf;font-style:normal}code{overflow-wrap:anywhere}.pass{color:#087060}.block{color:#a4431b}.review{color:#825507}.flag{background:#fff0df;border-left:3px solid #d47e44;padding:9px 13px;font-size:14px;margin:14px 0}.sub{color:#526a76;font-size:13px}#note{padding:12px;background:#eaf6f3;border-radius:5px}summary{color:#12665c;cursor:pointer}#copy{background:#0c675b;color:white}#detail{scroll-margin:12px}.links{margin-top:15px;font-size:13px}a{color:#076554;margin-right:12px}
 @media(max-width:1080px){#kpi{grid-template-columns:repeat(2,1fr)}article:last-child{grid-column:1/-1}.layout{grid-template-columns:1fr}.table{max-height:340px}.panel{padding:9px}article{padding:12px}main{padding:14px}td,th{padding:7px 5px;font-size:12px}}
+[hidden]{display:none!important}.modes{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}.modes button[aria-pressed=true]{background:#105d54;color:white}
+.compare{padding:12px;border-radius:6px;background:#edf6f1;margin:12px 0;color:#165747}.compare.warn{background:#fff3e1;color:#81441d}.fingerprints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:10px 0}.fingerprints>div{display:grid;background:#fff;padding:6px;border-radius:4px;font-size:13px}.fingerprints code{font-size:12px}.compare small{font-size:12px}#detail p{overflow-wrap:anywhere}@media(max-width:490px){.fingerprints{grid-template-columns:1fr}.fingerprints>div{grid-template-columns:1fr 1.4fr 1fr}.modes button{flex:1;font-size:14px}.controls button{font-size:13px}}
 </style>
 <header><small>人机交互　/　项目 04　　·　　Lab2 打包流程</small><h1>交付审查工作台</h1>对照原始打包、确定性规则和 GPT 审查，追踪误阻与漏放</header>
-<main>
+<main><nav class="modes" aria-label="实验组"><button id="openR">工程实验 · 48 项</button><button id="openF">交叉复核后的确认实验 · 12 项</button></nav>
 <div id="kpi"></div>
-<div class="flag">A 为原流程，B 增加规则。C 和 D 分别在 A 和 B 上加入同一条 GPT‑6.1 Sol 审查意见。待复核暂时停止放行，计入拦截。预期来自行为契约，人工签署另行记录。展开右侧的 Astra 复评可查看第二意见，原始四组判定保持不变。</div>
-<div class="controls" aria-label="典型案例"><strong>快速定位</strong><button data-key="R38">R38 规则发现</button><button data-key="R24">R24 重试缺陷</button><button data-key="R06">R06 上文缺失</button><button data-key="R42">R42 规则修正</button><button data-key="R45">R45 输入边界</button><button data-key="R41">R41 规则与模型分歧</button></div>
+<div class="flag" id="intro">A 为原流程，B 增加规则。C 和 D 分别在 A 和 B 上加入同一条 GPT‑6.1 Sol 审查意见。待复核暂时停止放行，计入拦截。预期来自行为契约，人工签署另行记录。展开右侧的 Astra 复评可查看第二意见，原始四组判定保持不变。</div>
+<div class="controls" aria-label="典型案例"><strong>快速定位</strong><button data-key="F10">F10 高度上限</button><button data-key="F11">F11 测试遗漏</button><button data-key="F06">F06 漏跑测试</button><button data-key="F05">F05 冗余转换</button><button data-key="R34">R34 归档缺失</button><button data-key="R38">R38 规则发现</button><button data-key="R24">R24 重试缺陷</button><button data-key="R06">R06 上文缺失</button><button data-key="R42">R42 规则修正</button><button data-key="R45">R45 输入边界</button><button data-key="R41">R41 规则与模型分歧</button></div>
 <div class="controls"><select id="split" aria-label="样本集合"><option value="">全部样例</option><option value="reserved">留出样例</option><option value="dev">开发样例</option></select>
 <select id="status" aria-label="过滤"><option value="">全部判定</option><option value="miss">规则漏放</option><option value="block">规则阻断</option><option value="review">联合待复核</option><option value="fp">联合误阻</option><option value="fn">联合漏放</option><option value="second">两次模型意见不同</option><option value="conflict">复评与预设标签不同</option><option value="rescued">模型补充拦截</option></select>
 <input aria-label="搜索" placeholder="编号、类别或提交号" id="search" size="19"><button id="clear">重置</button><span id="count" aria-live="polite"></span></div>
 <div class="layout"><div class="panel"><div class="table"><table><thead><tr><th>变更</th><th>类别</th><th>预期</th><th>A 原始</th><th>B 规则</th><th>C 审查</th><th>D 联合</th></tr></thead><tbody id="list"></tbody></table></div></div><aside id="detail"></aside></div>
 <div class="links">离线查看不调用外部服务。复跑命令在仓库根目录执行，结果写入新的独立目录。</div></main>
-<script id="payload" type="application/json">__DATA__</script><script>
+<script id="confirmed" type="application/json">__CONFIRM__</script><script id="payload" type="application/json">__DATA__</script><script>
 const rows=JSON.parse(document.getElementById('payload').textContent),el=id=>document.getElementById(id),esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),plain={block:'阻断',pass:'通过',review:'待复核'};
 let active=location.hash.slice(1)||'R38';
 function label(s){return '<b class="'+s+'">'+plain[s]+'</b>'}
+
+function fileEvidence(ev) {
+ const rec=ev.record||{}, file=ev.file_sha, arc=ev.archive||{};
+ const values=[rec.sha256,file,arc.sha], lens=[rec.bytes,ev.size,arc.bytes];
+ const fields=['验证时','工作区','归档内'];
+ const present=values.every(x=>typeof x==='string' && /^[0-9a-f]{64}$/i.test(x));
+ const same=present && new Set(values.map(x=>x.toLowerCase())).size===1;
+ const sameLength=lens.every(Number.isInteger) && new Set(lens).size===1;
+ const missing=!arc.sha && ev.legacy==='block';
+ let title;
+ if(missing)title='未生成完整归档。先核对验证状态与代码改动，修复后重新打包。';
+ else if(!present)title='摘要缺失或格式无效，无法确认交付内容。';
+ else if(!same)title=file===arc.sha?'工作区与包内文件一致，但与验证时的摘要不同。请重新验证当前文件。':'摘要不一致，请展开原始证据定位被替换的文件。';
+ else if(!sameLength)title='摘要一致但长度记录不符，请核对验证时的字节数。';
+ else title=new Set(values).size>1?'摘要仅大小写不同，统一为小写后三者一致。':'三份摘要及文件长度一致。';
+ const warn=missing||!same||!sameLength;
+ return '<div class="compare '+(warn?'warn':'')+'"><b>'+title+'</b><div class="fingerprints">'+fields.map((field,i)=>'<div><span>'+field+'</span><code>'+esc(values[i]?.slice(0,12)||'缺失')+'</code><span>'+(lens[i]===undefined?'无记录':esc(lens[i])+' 字节')+'</span></div>').join('')+'</div><small>仅显示摘要前 12 位，对比使用完整值。下方可展开原始字段。</small></div>';
+}
+function copyCommand(){
+ el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('cmd').textContent);el('copied').textContent='已复制'}catch(e){let sel=getSelection(),range=document.createRange();range.selectNodeContents(el('cmd'));sel.removeAllRanges();sel.addRange(range);el('copied').textContent='已选中，请手动复制'}}
+}
+function showExtra(r) {
+ const problems=r.log.B.issues.map(i=>'<p class="block">'+esc(i.code)+' · '+esc(i.reason)+'</p><small>'+esc(i.action)+'</small>').join('');
+ const changed=r.followup.parent_test_edited_fields.flat().join('、');
+ const after='高度 1.195 的正常模式验证'+(r.followup.accepts_1_195?'接受':'拒绝')+'。父节点测试实际修改 '+changed+'。';
+ const line=r.ev.changed['pipeline.py'].join('、');
+ const tag=r.B!==r.expected?'规则漏放':r.B==='pass'?'正确通过':'正确阻断';
+ el('detail').innerHTML='<small>确认实验　/　'+(r.split==='reserved'?'留出':'开发')+'　·　'+r.order+'　·　规则 1.1</small><h2>'+r.id+'　'+esc(r.family)+'　<span class="'+(r.B===r.expected?'pass':'block')+'">'+tag+'</span></h2>'+
+ '<div class="sub">基线 '+r.base.slice(0,12)+' → 目标 '+r.head.slice(0,12)+'<br>原始 '+r.A_seconds.toFixed(3)+' s　规则 '+r.B_seconds.toFixed(3)+' s　·　pipeline.py 第 '+line+' 行</div>'+
+ '<h3>两份复核结果一致 · 均有 AI 辅助</h3><p>'+esc(r.basis)+'</p><div id="note">要求　'+esc(r.rule)+'</div>'+
+ '<h3>规则结果与行为检查</h3>'+(problems||'未触发确定性规则。')+
+ '<pre>'+esc(r.probe.failures.join('\n')||'行为检查符合约定')+'</pre>'+
+ '<details><summary>事后诊断 · 不计入原判定</summary><p>'+esc(after)+'</p></details>'+
+ '<h3>实际交付物</h3>'+fileEvidence(r.ev)+'<details><summary>文件摘要与来源</summary><pre>'+esc(JSON.stringify(r.ev,null,2))+'</pre></details>'+
+ '<h3>代码变更</h3><pre>'+esc(r.diff)+'</pre><details><summary>配对运行日志</summary><pre>'+esc(JSON.stringify(r.log,null,2))+'</pre></details>'+
+ '<h3>复验全组 12 对</h3><pre id="cmd">python -B -m study.confirmed --replay runtime/verify-'+Date.now()+'</pre><button id="copy">复制命令</button> <span id="copied" aria-live="polite"></span>';
+ copyCommand()
+}
 function detail(r){
  if(!r){el('detail').textContent='没有匹配的记录。可清除筛选后重试。';return}
  const c='python -B -m study.reproduce --reviews evidence/live/main --out runtime/replay-'+r.id+'-'+Date.now()+' --subset '+r.id;
  let evidence=r.ev, diff=r.diff.split('\n').map(s=>s.startsWith('+')?'<b>'+esc(s)+'</b>':s.startsWith('-')?'<i>'+esc(s)+'</i>':esc(s)).join('\n');
  el('detail').innerHTML='<small>规则版本 1.1　·　'+(r.split==='reserved'?'留出':'开发')+'　·　'+r.order+'</small><h2>'+r.id+'　'+esc(r.family)+'　联合'+label(r.D)+'</h2><div class="sub">基线 '+r.base.slice(0,12)+' → 目标 '+r.head.slice(0,12)+'<br>原流程 '+r.A_seconds.toFixed(3)+' s　规则流程 '+r.B_seconds.toFixed(3)+' s　模型进程 '+r.model_seconds.toFixed(1)+' s<br>行为断言 '+r.checks+' 项</div><h3>判定证据</h3>'+
- (r.issues.map(x=>'<p class="block">'+esc(x.code)+' · '+esc(x.reason)+'</p><small>'+esc(x.action)+'</small>').join('')||'没有命中确定性规则。')+
+ fileEvidence(evidence)+(r.issues.filter(x=>!(x.code==='FILE'&&!evidence.archive.sha&&evidence.legacy==='block')).map(x=>'<p class="block">'+esc(x.code)+' · '+esc(x.reason)+'</p><small>'+esc(x.code==='LEGACY'&&!evidence.archive.sha?'先定位验证失败原因，再重建归档。FILE 提示随归档缺失产生。':x.action)+'</small>').join('')||'没有命中确定性规则。')+
  '<div id="note"><b>GPT‑6.1 Sol · '+({low:'低风险',high:'高风险',uncertain:'存疑'})[r.risk]+' · '+esc(r.kind)+'</b><br><code>'+r.file+' · L'+r.line+'</code><p>'+esc(r.reason)+'</p>'+esc(r.action)+'</div>'+(r.boundary?'<div class="flag"><b>扩展输入复测 · '+esc(r.boundary.input)+'</b><br>三个导出模式下，基线都拒绝了这一输入，变更后都接受。该输入超出原实验约定范围，主表保留原标签。</div>':'')+'<details><summary>GPT-6.3 Astra 复评 · '+({consistent:'符合契约',violation:'违反契约',unclear:'信息不足'})[r.second.finding]+'</summary><div class="flag">机器第二意见 · '+(r.second.agreement==='supported'?'支持原意见':'未完全支持原意见')+' · 不构成人工批准</div><p>'+esc(r.second.reason)+'</p><small>建议复验</small><p>'+esc(r.second.probe)+'</p></details><h3>代码变更</h3><pre>'+diff+'</pre>'+
  '<details><summary>文件摘要与来源</summary><pre>'+esc(JSON.stringify(evidence,null,2))+'</pre></details><details><summary>独立行为测试中的反例</summary><pre>'+esc(r.failures.join('\n')||'未发现不符合契约的行为')+'</pre></details><details><summary>原始运行日志</summary><pre>'+esc(JSON.stringify(r.log,null,2))+'</pre></details><details><summary>模型配置、耗时与用量</summary><pre>'+esc(JSON.stringify(r.model_log,null,2))+'</pre></details><h3>本地复跑</h3><pre id="cmd">'+c+'</pre><button id="copy">复制命令</button> <span id="copied" aria-live="polite"></span>';
- el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(c);el('copied').textContent='已复制'}catch(e){let sel=getSelection(),range=document.createRange();range.selectNodeContents(el('cmd'));sel.removeAllRanges();sel.addRange(range);el('copied').textContent='已选中，请手动复制'}}
+ copyCommand();
+}
+
+const extra=JSON.parse(el('confirmed').textContent),rNote=el('intro').textContent;
+const filters=el('status').innerHTML,heads=document.querySelector('thead').innerHTML;
+let isF=null;
+function remember(key) {
+ if(location.hash.slice(1)!==key) history.pushState(null,'','#'+key)
+}
+function mode(f,key,permalink=false){
+ if(isF!==f){
+  isF=f;
+  el('status').innerHTML=f?'<option value="">全部判定</option><option value="miss">规则漏放</option><option value="block">规则阻断</option><option value="safe">正确通过</option>':filters;
+  el('intro').textContent=f?'四名成员复核 12 个新变更，24 份判断均参考 AI。A 与 B 在复核后运行，分别为原流程与增加 1.1 版规则的流程。此组只比较 A/B，每项两份复核，未进行模型审查或发布审批。':rNote;
+  document.querySelector('thead').innerHTML=f?'<tr><th>变更</th><th>检查对象</th><th>预期</th><th>A 原始</th><th>B 规则</th><th>结果</th></tr>':heads;
+  el('openR').setAttribute('aria-pressed',String(!f));el('openF').setAttribute('aria-pressed',String(f));
+  for(const b of document.querySelectorAll('[data-key]')) b.hidden=(b.dataset.key.startsWith('F')!==f);
+ }
+ for(const id of ['search','status','split'])el(id).value='';
+ active=key;
+ if(permalink)remember(active);
+ render();
 }
 function render(){
- let set=rows.filter(r=>!el('split').value||r.split===el('split').value), positives=set.filter(r=>r.expected==='block'),negatives=set.filter(r=>r.expected==='pass');
- let cards=[['A 原流程漏放',positives.filter(r=>r.A==='pass').length,positives.length],['B 规则漏放',positives.filter(r=>r.B==='pass').length,positives.length],['D 联合漏放',positives.filter(r=>r.D==='pass').length,positives.length],['D 联合误阻',negatives.filter(r=>r.D!=='pass').length,negatives.length],['D 联合待复核',set.filter(r=>r.D==='review').length,set.length]];
+ const set=(isF?extra:rows).filter(r=>!el('split').value||r.split===el('split').value);
+ const pos=set.filter(r=>r.expected==='block'),neg=set.filter(r=>r.expected==='pass');
+ const cards=[['A 原流程漏放',pos.filter(r=>r.A==='pass').length,pos.length],['B 规则漏放',pos.filter(r=>r.B==='pass').length,pos.length]];
+ if(isF)cards.push(['B 规则误阻',neg.filter(r=>r.B!=='pass').length,neg.length],['B 正确阻断',pos.filter(r=>r.B==='block').length,pos.length],['B 待复核',set.filter(r=>r.B==='review').length,set.length]);
+ else cards.push(['D 联合漏放',pos.filter(r=>r.D==='pass').length,pos.length],['D 联合误阻',neg.filter(r=>r.D!=='pass').length,neg.length],['D 联合待复核',set.filter(r=>r.D==='review').length,set.length]);
  el('kpi').innerHTML=cards.map(([t,n,d])=>'<article><small>'+t+'</small><b>'+n+' / '+d+'</b><div class="bar"><i style="width:'+n*100/d+'%"></i></div></article>').join('');
  const q=el('search').value.trim().toLowerCase(),st=el('status').value;
- let subset=set.filter(r=>(r.id+r.family+r.head).toLowerCase().includes(q)&&(!st||st==='miss'&&r.B==='pass'&&r.expected==='block'||st==='block'&&r.B==='block'||st==='review'&&r.D==='review'||st==='fp'&&r.D!=='pass'&&r.expected==='pass'||st==='fn'&&r.D==='pass'&&r.expected==='block'||st==='second'&&r.second.agreement!=='supported'||st==='conflict'&&r.second.finding!==(r.expected==='pass'?'consistent':'violation')||st==='rescued'&&r.expected==='block'&&r.B==='pass'&&r.D!=='pass'));
+ const choices={
+  miss:r=>r.B==='pass'&&r.expected==='block',block:r=>r.B==='block',safe:r=>r.expected==='pass'&&r.B==='pass',
+  review:r=>r.D==='review',fp:r=>r.D!=='pass'&&r.expected==='pass',fn:r=>r.D==='pass'&&r.expected==='block',
+  second:r=>r.second.agreement!=='supported',conflict:r=>r.second.finding!==(r.expected==='pass'?'consistent':'violation'),
+  rescued:r=>r.expected==='block'&&r.B==='pass'&&r.D!=='pass'
+ };
+ const subset=set.filter(r=>(r.id+r.family+r.head).toLowerCase().includes(q)&&(!st||choices[st](r)));
  if(!subset.find(r=>r.id===active))active=subset[0]?.id;
  el('count').textContent='匹配 '+subset.length+' 项，顶部按集合统计';
- el('list').innerHTML=subset.map(r=>'<tr class="'+(r.id===active?'active':'')+'"><td><button data-id="'+r.id+'">'+r.id+'</button></td><td>'+r.family+'</td>'+[r.expected,r.A,r.B,r.C,r.D].map(s=>'<td>'+label(s)+'</td>').join('')+'</tr>').join('');
+ el('list').innerHTML=subset.map(r=>'<tr class="'+(r.id===active?'active':'')+'"><td><button data-id="'+r.id+'">'+r.id+'</button></td><td>'+esc(r.family)+'</td>'+
+  (isF?[r.expected,r.A,r.B]:[r.expected,r.A,r.B,r.C,r.D]).map(s=>'<td>'+label(s)+'</td>').join('')+
+  (isF?'<td>'+(r.expected===r.B?'相符':'<b class="block">漏放</b>')+'</td>':'')+'</tr>').join('');
  const picked=el('list').querySelector('tr.active'),box=el('list').closest('.table');
  if(picked){const y=picked.getBoundingClientRect().top-box.getBoundingClientRect().top;if(y<45||y+picked.offsetHeight>box.clientHeight)box.scrollTop+=y-box.clientHeight/2}
- detail(subset.find(r=>r.id===active))
+ const current=subset.find(r=>r.id===active);
+ if(isF&&current)showExtra(current);else detail(current)
 }
-el('list').onclick=e=>{let b=e.target.closest('button');if(b){active=b.dataset.id;location.hash=active;render();if(innerWidth<1080)el('detail').scrollIntoView()}};
+el('list').onclick=e=>{const b=e.target.closest('button');if(b){active=b.dataset.id;remember(active);render();if(innerWidth<1080)el('detail').scrollIntoView()}};
 for(const id of ['search','status','split'])el(id).oninput=render;
-document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>{for(const id of ['search','status','split'])el(id).value='';active=b.dataset.key;location.hash=active;render();if(innerWidth<1080)el('detail').scrollIntoView()});
+document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>{mode(b.dataset.key.startsWith('F'),b.dataset.key,true);if(innerWidth<1080)el('detail').scrollIntoView()});
+el('openR').onclick=()=>mode(false,'R38',true);el('openF').onclick=()=>mode(true,'F10',true);
+el('clear').onclick=()=>mode(isF,isF?'F10':'R38',true);
+function jump(){const k=location.hash.slice(1);if(extra.some(r=>r.id===k))mode(true,k);else mode(false,rows.some(r=>r.id===k)?k:'R38')}
+window.onhashchange=()=>{jump()};
+jump();
 
-window.onhashchange=()=>{if(rows.some(r=>r.id===location.hash.slice(1))){active=location.hash.slice(1);render()}};
-el('clear').onclick=()=>{for(const id of ['search','status','split'])el(id).value='';active='R38';location.hash=active;render()};
-render();
 </script></html>

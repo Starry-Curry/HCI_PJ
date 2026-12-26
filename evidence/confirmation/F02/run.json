@@ -1,0 +1,100 @@
+{
+  "A": {
+    "fingerprint": "023376535aa51fbc1ff8cf885f144b164c8343b053078e14a6c2e92dc2f59a67",
+    "issues": [],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "d2a33abd954d337ad8f7a9bcc5b5dab924927188"
+        ],
+        "exit": 0,
+        "seconds": 0.30302450000090175,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.32025159999830066,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": null,
+    "seconds": 0.6425975999991351,
+    "verdict": "pass"
+  },
+  "B": {
+    "fingerprint": "023376535aa51fbc1ff8cf885f144b164c8343b053078e14a6c2e92dc2f59a67",
+    "issues": [
+      {
+        "action": "重新检出目标提交，重新生成测试与验证记录",
+        "at": "manifest.head / validation.head,base",
+        "code": "BIND",
+        "reason": "验证、检出和目标提交没有完全对应"
+      }
+    ],
+    "log": [
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "pipeline.py",
+          "cce872b3197a2a0592e14b342455358862fb45a2",
+          "d2a33abd954d337ad8f7a9bcc5b5dab924927188"
+        ],
+        "exit": 0,
+        "seconds": 0.33037010000043665,
+        "stderr": "",
+        "stdout": ""
+      },
+      {
+        "command": [
+          "python",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/package_submission.py",
+          "--student-id",
+          "HCI",
+          "--report",
+          "report.md"
+        ],
+        "exit": 0,
+        "seconds": 0.3425740999991831,
+        "stderr": "",
+        "stdout": "<workspace>\\submission\\HCI_Lab2.zip"
+      }
+    ],
+    "rule_seconds": 4.8400001105619594e-05,
+    "seconds": 0.7025208000013663,
+    "verdict": "block"
+  },
+  "base": "cce872b3197a2a0592e14b342455358862fb45a2",
+  "head": "d2a33abd954d337ad8f7a9bcc5b5dab924927188",
+  "id": "F02",
+  "order": "BA",
+  "version": "1.1"
+}

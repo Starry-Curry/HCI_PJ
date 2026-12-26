@@ -1,0 +1,13 @@
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -67,9 +67,9 @@
+     ws = root / "workspaces/self"
+     ws.mkdir(parents=True)
+     path = ws / "Yushu-G1-2.glb"
+     payload = glb("export-v1")
+-    path.write_bytes(payload)
++    path.write_bytes(bytes(memoryview(payload)))
+     revision = head
+     comparison = base
+     source_workspace = "self"
+     source_path = "Yushu-G1-2.glb"

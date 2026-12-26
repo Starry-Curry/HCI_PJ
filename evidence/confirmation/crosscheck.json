@@ -1,0 +1,17 @@
+{
+  "agree": 12,
+  "assisted": 24,
+  "baseline_revision": "b6be3da0d89e89ade496d5b17b4ba564bf6c9d0f",
+  "decisions": 24,
+  "environment": {
+    "git": "git version 2.49.0.windows.1",
+    "platform": "win32",
+    "python": "3.11.7"
+  },
+  "note": "Labels reflect submitted final choices with AI assistance. Reasons are summaries. Original forms and individual timestamps are private. No release was authorized.",
+  "participants": 4,
+  "protocol": "team-v3.1",
+  "review_check_digest": "1d98aee4909f7cc160013889d7cf3831658afd198dc7fd7b3e15609a81cd44b7",
+  "study": "03d210474045b26fc0dc2e3c63ba2fc83e23d74173dc23ac8240a7c95b161061",
+  "unresolved": 0
+}

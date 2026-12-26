@@ -1,0 +1,9 @@
+{
+  "checks": 52,
+  "failures": [
+    "normal {'height': 1.2} 期望 True",
+    "quick {'height': 1.2} 期望 True",
+    "preview {'height': 1.2} 期望 True"
+  ],
+  "verdict": "block"
+}

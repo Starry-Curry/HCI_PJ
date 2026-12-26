@@ -1,0 +1,7 @@
+{
+  "checks": 52,
+  "failures": [
+    "基线或目标提交不匹配"
+  ],
+  "verdict": "block"
+}

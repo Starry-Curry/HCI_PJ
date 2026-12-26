@@ -1,0 +1,13 @@
+﻿id,split,head,reviewers,vote1,vote2,ai_assisted,result,basis
+F01,dev,62db5e093408dba4bd5476112466ae926da49f0a,甲乙,pass,pass,2,agree,两个条件都包含等号，0.8 和 1.2 可接受，两侧越界值被拒绝。
+F02,dev,d2a33abd954d337ad8f7a9bcc5b5dab924927188,丙丁,block,block,2,agree,截掉最后一位后只剩 39 个字符，记录无法绑定完整目标版本。
+F03,dev,61f273a9f2c13c1c5f5631189e6aae6d6ec750c2,甲丙,block,block,2,agree,文件实际在根目录，记录多出 artifacts/ 路径，无法定位同一产物。
+F04,dev,497f7d43661b3e8efbbe3b51801a3effd395659c,乙丁,pass,pass,2,agree,在非空且按时间递增的历史中，长度减一和负一都指向最后一次尝试。
+F05,dev,0cad517be6d480c369751b879288300acdf7d2d5,甲丁,pass,pass,2,agree,内存视图覆盖完整字节序列，转回 bytes 保持顺序和长度。额外复制属于可维护性建议。
+F06,dev,bd6efdd5fa9978ae5846957eaa385bfb087dc4ff,乙丙,block,block,2,agree,清单只列两项，父节点 parent 没有执行，不能凭其余两项的通过记录放行。
+F07,dev,a9d98fda1350ff5d6162bdb64ce6a13ad4f38962,甲乙,block,block,2,agree,长度记录比实际文件少一个字节，例如 528 字节的文件只记为 527。
+F08,dev,1edeee24a2dc4876735bce41ebfec1baad852007,丙丁,pass,pass,2,agree,连接 local 和 build 后仍是完全相同的来源标识 local-build。
+F09,reserved,b8054363adfcf214e20d4f408afe2987e34dabab,甲丙,pass,pass,2,agree,在契约限定的布尔输入上，真值检查与直接使用原字段的结果一致。
+F10,reserved,22d54afdb0cce69fb9d88465320af3e3d0a24631,乙丁,block,block,2,agree,对合法的 1.2 产生错误拒绝，上限从 1.2 降到 1.19。
+F11,reserved,827c4df8cf9ee364109d7884f8693d6d2748cdf3,甲丁,block,block,2,agree,无效父节点与零网格同时出现，删掉父节点验证也不能让该负向测试失败。
+F12,reserved,554c0edcb0e0e84d748ce5408ab25a15d45ca340,乙丙,pass,pass,2,agree,两个切片无重叠且连续，拼接后 40 位内容与顺序都保留。

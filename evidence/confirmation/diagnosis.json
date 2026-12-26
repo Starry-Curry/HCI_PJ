@@ -1,0 +1,114 @@
+{
+  "cases": {
+    "F01": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F02": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F03": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F04": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F05": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F06": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F07": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F08": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F09": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F10": {
+      "accepts_1_195": false,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    },
+    "F11": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "meshes",
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": false
+    },
+    "F12": {
+      "accepts_1_195": true,
+      "parent_test_edited_fields": [
+        [
+          "parent"
+        ]
+      ],
+      "parent_test_isolated": true
+    }
+  },
+  "scope": "Post-hoc diagnosis only, excluded from the frozen decisions and times."
+}

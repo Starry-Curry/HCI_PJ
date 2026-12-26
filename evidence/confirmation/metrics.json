@@ -1,0 +1,92 @@
+{
+  "all": {
+    "A": {
+      "FN": 6,
+      "FP": 0,
+      "TN": 6,
+      "TP": 0,
+      "blocked": 0,
+      "false_stop": 0.0,
+      "median_seconds": 0.6824644500011345,
+      "miss": 1.0,
+      "n": 12,
+      "passed": 12,
+      "review_rate": 0.0,
+      "reviews": 0
+    },
+    "B": {
+      "FN": 2,
+      "FP": 0,
+      "TN": 6,
+      "TP": 4,
+      "blocked": 4,
+      "false_stop": 0.0,
+      "median_seconds": 0.6856993000001239,
+      "miss": 0.3333333333333333,
+      "n": 12,
+      "passed": 8,
+      "review_rate": 0.0,
+      "reviews": 0
+    }
+  },
+  "dev": {
+    "A": {
+      "FN": 4,
+      "FP": 0,
+      "TN": 4,
+      "TP": 0,
+      "blocked": 0,
+      "false_stop": 0.0,
+      "median_seconds": 0.6898221499995998,
+      "miss": 1.0,
+      "n": 8,
+      "passed": 8,
+      "review_rate": 0.0,
+      "reviews": 0
+    },
+    "B": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 4,
+      "TP": 4,
+      "blocked": 4,
+      "false_stop": 0.0,
+      "median_seconds": 0.6856993000001239,
+      "miss": 0.0,
+      "n": 8,
+      "passed": 4,
+      "review_rate": 0.0,
+      "reviews": 0
+    }
+  },
+  "reserved": {
+    "A": {
+      "FN": 2,
+      "FP": 0,
+      "TN": 2,
+      "TP": 0,
+      "blocked": 0,
+      "false_stop": 0.0,
+      "median_seconds": 0.6687775000009424,
+      "miss": 1.0,
+      "n": 4,
+      "passed": 4,
+      "review_rate": 0.0,
+      "reviews": 0
+    },
+    "B": {
+      "FN": 2,
+      "FP": 0,
+      "TN": 2,
+      "TP": 0,
+      "blocked": 0,
+      "false_stop": 0.0,
+      "median_seconds": 0.6834302499992191,
+      "miss": 1.0,
+      "n": 4,
+      "passed": 4,
+      "review_rate": 0.0,
+      "reviews": 0
+    }
+  }
+}

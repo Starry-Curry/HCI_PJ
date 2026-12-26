@@ -1,0 +1,37 @@
+{
+  "complete": 1,
+  "flags": [
+    "single participant",
+    "fixed order",
+    "first explanation assisted after decision",
+    "last click conflicts with wording, original choice retained",
+    "optional manual pause between trials"
+  ],
+  "not_taken": 3,
+  "observations": 8,
+  "scores": {
+    "raw": {
+      "correct": 4,
+      "count": 4,
+      "median_s": 8.246800000000745,
+      "timed": 4
+    },
+    "status": "complete",
+    "summary": {
+      "correct": 3,
+      "count": 4,
+      "median_s": 6.195400000000372,
+      "timed": 4
+    }
+  },
+  "sequence": [
+    "raw",
+    "raw",
+    "raw",
+    "raw",
+    "summary",
+    "summary",
+    "summary",
+    "summary"
+  ]
+}
