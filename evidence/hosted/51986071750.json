@@ -1,0 +1,16 @@
+{
+  "run_id": "51986071750",
+  "url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51986071750",
+  "trigger": "push",
+  "branch": "main",
+  "host_revision": "34f16276ca506cb3b4c985a9901db28568e0d1f4",
+  "time": "2026-12-26T17:57:09Z",
+  "duration": "30s",
+  "job_url": "https://github.com/Starry-Curry/HCI_PJ/actions/runs/51986071750/job/160733332085",
+  "job": "regression",
+  "status": "success",
+  "scope": "39 tests; rebuilt 12 reviewed F pairs, 48 R pairs, 6 upstream fixes; checked 100 archived model tasks. No personal forms in CI.",
+  "artifact": "regression-evidence",
+  "digest": "sha256:86e6e589655188df73448112212c2b8950fecfc62875f30a6d309ff3f9cac5c4",
+  "source": "Transcribed from public GitHub Actions run summary. Artifact digest is reported by GitHub."
+}

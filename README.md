@@ -2,9 +2,15 @@
 
 复旦大学人机交互课程 Final Project 4 · 基于 Coding Agent 的软件工程质量增强 · 自研软件路线
 
-[项目仓库](https://github.com/Starry-Curry/HCI_PJ) · [项目报告 PDF](report/项目报告.pdf) · [可编辑报告](report/项目报告.docx) · [托管 CI](https://github.com/Starry-Curry/HCI_PJ/actions/workflows/release.yml) · [逐条结果](evidence/summary/pairs.csv)
+[项目仓库](https://github.com/Starry-Curry/HCI_PJ) · [项目报告 PDF](report/项目报告.pdf) · [汇报 PDF](report/项目汇报.pdf) · [离线放映](report/项目汇报.html) · [托管 CI](https://github.com/Starry-Curry/HCI_PJ/actions/workflows/release.yml) · [逐条结果](evidence/summary/pairs.csv)
 
 Lab2 的打包器会检查过去的验证状态，再读取工作区中的文件。如果验证后模型被改写，原脚本仍会生成完整包。本项目把提交号、验证记录、测试、归档字节和 GPT 的逐行审查关联到同一变更。
+
+## 材料与版本
+
+- 正式代码标签为 `hci-pj-v4`。公开版报告和展示以甲乙丙丁编号，课程提交包内附署名版。正文、程序和实验结果一致。
+- 离线阅读报告请打开 `report/项目报告.pdf`。演示可用 `report/项目汇报.pdf` 或在浏览器打开 `report/项目汇报.html`，用方向键或 Page Up、Page Down 翻页，F 切换全屏，Home 和 End 跳转首尾。
+- [四人复核后运行的 GitHub Actions](https://github.com/Starry-Curry/HCI_PJ/actions/runs/51986071750) 覆盖 39 项测试、48 对工程变更与 12 对确认变更。详见[托管记录](evidence/hosted/51986071750.json)和[本地 15 步复验](evidence/local-ci.json)。
 
 ## 课程验收入口
 
